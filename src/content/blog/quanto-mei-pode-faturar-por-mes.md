@@ -194,9 +194,9 @@ Não precisa de sistema caro. Uma planilha no Google Sheets resolve:
 | **Total Jan** | | | **3.300,00** | | | |
 
 **Fórmulas úteis:**
-- `=SOMASE(E:E;"Jan/26";D:D)` → total do mês
-- `=SOMA(D:D)` → acumulado do ano
-- `=SE(SOMA(D:D)>81000;"⚠️ ESTOUROU";SE(SOMA(D:D)>72000;"🔴 PERTO";"✅ OK"))` → alerta visual
+- `=SOMASE(G:G;"Jan/26";D:D)` → total do mês
+- `=SOMASE(G:G;"*/26";D:D)` → acumulado do ano
+- `=SE(SOMASE(G:G;"*/26";D:D)>81000;"⚠️ ESTOUROU";SE(SOMASE(G:G;"*/26";D:D)>72000;"🔴 PERTO";"✅ OK"))` → alerta visual
 
 Atualize **toda sexta-feira**. Leva 5 minutos. Evita surpresa de ~R$ 645 de DAS de excesso — e a migração forçada para ME em janeiro.
 
