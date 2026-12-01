@@ -2,7 +2,7 @@
 title: "Como Aumentar o Valor da Aposentadoria pelo INSS em 2026"
 description: "Descubra estratégias legais para aumentar o valor da sua aposentadoria pelo INSS em 2026, desde contribuir mais até escolher a regra certa na hora certa."
 pubDate: "2026-06-29"
-updatedDate: "2026-06-29"
+updatedDate: "2026-11-30"
 tags: ["INSS", "Aposentadoria", "Previdência Social"]
 keywords: ["como aumentar aposentadoria", "aumentar valor aposentadoria", "aposentadoria maior inss", "aumentar beneficio inss", "melhorar aposentadoria 2026"]
 heroImage: "../../assets/como-aumentar-valor-aposentadoria.jpg"
@@ -13,7 +13,7 @@ affiliate_cta:
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
-Você sabia que milhares de brasileiros se aposentam todo mês recebendo menos do que poderiam? Não por erro do INSS, mas porque pedem o benefício antes do momento ideal ou escolhem a regra errada.
+Milhares de brasileiros se aposentam todo mês recebendo menos do que poderiam. Não por erro do INSS, mas porque pedem o benefício antes do momento ideal ou escolhem a regra errada.
 
 O valor da aposentadoria não é fixo. Existem estratégias legais — algumas simples, outras que exigem planejamento — que podem aumentar seu benefício em centenas de reais por mês. A diferença entre se aposentar hoje ou daqui a dois anos pode ser de R$ 800, R$ 1.000 ou até mais.
 
@@ -76,7 +76,7 @@ O INSS calcula a média de **todas** as suas contribuições. Se você tem contr
 
 **Mas atenção: existe um teto**
 
-A contribuição máxima para o INSS em 2026 é de R$ 8.157,41, conforme a [Portaria Interministerial MPS/MF que atualiza a tabela do INSS](https://www.gov.br/previdencia/pt-br). Mesmo que você ganhe R$ 20 mil por mês, sua contribuição e sua média são limitadas a esse teto. Contribuir acima disso não aumenta o valor do INSS — para isso, existe a previdência privada.
+A contribuição máxima para o INSS em 2026 é de R$ 8.475,55, conforme a [Portaria Interministerial MPS/MF que atualiza a tabela do INSS](https://www.gov.br/previdencia/pt-br). Mesmo que você ganhe R$ 20 mil por mês, sua contribuição e sua média são limitadas a esse teto. Contribuir acima disso não aumenta o valor do INSS — para isso, existe a previdência privada.
 
 ## Estratégias para aumentar o valor da aposentadoria
 
@@ -193,7 +193,7 @@ Não. O INSS calcula a média de todas as suas contribuições desde julho de 19
 
 **Mito: contribuir como MEI aumenta o valor igual a contribuir como autônomo**
 
-O MEI contribui com 5% do salário mínimo (cerca de R$ 75,90). Essa contribuição vale apenas para aposentadoria por idade de um salário mínimo. Não adianta ser MEI esperando construir um benefício alto. Se você é MEI, entenda melhor no guia sobre [aposentadoria do MEI](/blog/aposentadoria-do-mei/) como funciona a contagem desse tempo.
+O MEI contribui com 5% do salário mínimo (R$ 81,05). Essa contribuição não conta para tempo de contribuição e limita o benefício ao mínimo. Não adianta ser MEI esperando construir um benefício alto. Se você é MEI, entenda melhor no guia sobre [aposentadoria do MEI](/blog/aposentadoria-do-mei/) como funciona a contagem desse tempo.
 
 **Mito: existe uma fórmula secreta para receber o teto do INSS**
 

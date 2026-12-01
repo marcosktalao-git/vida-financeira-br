@@ -149,6 +149,26 @@
       "source": "/categoria/bancos-digitais/",
       "destination": "/categoria/bancos-e-cartoes/",
       "permanent": true
+    },
+    {
+      "source": "/blog/regras-atuais-inss-2026",
+      "destination": "/blog/como-se-aposentar-pelo-inss-em-2026",
+      "permanent": true
+    },
+    {
+      "source": "/blog/regras-atuais-inss-2026/",
+      "destination": "/blog/como-se-aposentar-pelo-inss-em-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-pagar-inss-por-conta-propria",
+      "destination": "/blog/inss-para-autonomos",
+      "permanent": true
+    },
+    {
+      "source": "/blog/como-pagar-inss-por-conta-propria/",
+      "destination": "/blog/inss-para-autonomos/",
+      "permanent": true
     }
   ]
 }

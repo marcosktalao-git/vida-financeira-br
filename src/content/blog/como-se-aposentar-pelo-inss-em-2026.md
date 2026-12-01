@@ -2,7 +2,7 @@
 title: "Como se Aposentar pelo INSS em 2026: Guia Completo e Atualizado"
 description: "Descubra o passo a passo para se aposentar pelo INSS em 2026. Regras atualizadas, tipos de aposentadoria, documentos necessários e como dar entrada no pedido."
 pubDate: "2026-06-16"
-updatedDate: "2026-09-06"
+updatedDate: "2026-11-30"
 tags: ["INSS", "Aposentadoria", "Previdência Social"]
 keywords: ["aposentadoria", "inss", "como se aposentar", "previdencia social", "regras aposentadoria 2026"]
 heroImage: "../../assets/como-se-aposentar-pelo-inss-em-2026.jpg"
@@ -26,7 +26,7 @@ A Emenda Constitucional 103/2019 não “terminou” em 2019. Ela criou um calen
 - **Regra dos pontos:** mulher precisa de **93 pontos** (idade + tempo de contribuição) e homem de **103 pontos**, com mínimo de 30 anos de contribuição (mulher) ou 35 (homem).
 - **Idade mínima progressiva:** mulher com **59 anos e 6 meses** + 30 anos de contribuição; homem com **64 anos e 6 meses** + 35 anos.
 
-Quem só olha “62 e 65” e ignora a transição perde chance de aposentar mais cedo — ou, no outro extremo, pede pela regra errada e recebe menos. O detalhamento oficial das regras fica no próprio Meu INSS e nas orientações do [gov.br/inss](https://www.gov.br/inss). Para um panorama paralelo das regras atuais, veja também nosso guia das [regras atuais do INSS em 2026](/blog/regras-atuais-inss-2026/).
+Quem só olha “62 e 65” e ignora a transição perde chance de aposentar mais cedo — ou, no outro extremo, pede pela regra errada e recebe menos. O detalhamento oficial das regras fica no próprio Meu INSS e nas orientações do [gov.br/inss](https://www.gov.br/inss).
 
 ## Tipos de aposentadoria que ainda importam
 
@@ -72,6 +72,40 @@ Sobre essa média aplica-se, em regra:
 **Exemplo ilustrativo:** média de R$ 3.000; homem com 25 anos de contribuição → 60% + 2% × 5 = **70%** → benefício ≈ R$ 2.100 (respeitando piso e teto). Mulher com 25 anos sobre a mesma média → 60% + 2% × 10 = **80%** → ≈ R$ 2.400.
 
 No pedágio 100%, o coeficiente pode ser mais favorável. Por isso a simulação no Meu INSS não é “detalhe”: ela compara rotas com o *seu* histórico, não com média de internet.
+
+## Quanto você contribui para o INSS em 2026
+
+O valor do benefício depende do que entrou no sistema — e quanto entra depende do seu vínculo.
+
+**Empregado com carteira assinada (CLT):** o desconto é progressivo por faixa, não uma alíquota única sobre o salário inteiro.
+
+| Faixa de salário | Alíquota |
+|------------------|----------|
+| Até R$ 1.621,00 | 7,5% |
+| De R$ 1.621,01 a R$ 2.902,84 | 9% |
+| De R$ 2.902,85 a R$ 4.354,27 | 12% |
+| De R$ 4.354,28 a R$ 8.475,55 | 14% |
+
+Cada parte do salário paga a alíquota da sua faixa, e a folha de pagamento faz essa conta automaticamente. Acima de R$ 8.475,55 — o teto de 2026 — não há desconto previdenciário.
+
+**Autônomo (contribuinte individual):** 20% sobre o valor escolhido entre o mínimo e o teto (R$ 324,20 a R$ 1.695,11) ou 11% sobre o salário mínimo (R$ 178,31), com benefício limitado ao piso. O detalhamento está em [INSS para autônomos](/blog/inss-para-autonomos/).
+
+**Contribuinte facultativo:** 20%, 11% ou 5% (baixa renda, com CadÚnico). Veja o [guia do contribuinte facultativo](/blog/contribuinte-facultativo-inss/).
+
+**MEI:** contribui pelo DAS, de R$ 82,05 a R$ 87,05 em 2026 conforme a atividade. O caminho está em [como abrir um MEI](/blog/como-abrir-um-mei/).
+
+## Outros benefícios que o INSS paga
+
+Aposentadoria não é o único benefício. O mesmo histórico de contribuições pode dar acesso a:
+
+- **Auxílio por incapacidade temporária (auxílio-doença):** para quem fica temporariamente incapaz de trabalhar, com carência de 12 contribuições na maioria dos casos.
+- **Aposentadoria por incapacidade permanente:** para quem não pode mais trabalhar, após perícia médica.
+- **Pensão por morte:** para dependentes, com valor proporcional ao número de dependentes.
+- **Salário-maternidade:** 120 dias para gestante ou adotante.
+- **Auxílio-reclusão:** para dependentes de segurado de baixa renda preso em regime fechado.
+- **Salário-família:** para trabalhador de baixa renda com filhos pequenos.
+
+Cada um tem regra própria de carência e de renda; os guias específicos estão no blog.
 
 ## Passo a passo para dar entrada sem improviso
 

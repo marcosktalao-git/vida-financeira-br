@@ -1,6 +1,6 @@
 ---
 title: "Cartão com Cashback Vale a Pena? Veja Antes de Escolher"
-description: "Descubra se o cartão de crédito com cashback realmente vale a pena, como funciona o retorno em dinheiro e quando essa opção compensa mais que o cartão tradicional."
+description: "Descubra se o cartão de crédito com cashback realmente vale a pena, como funciona o retorno em dinheiro e quando compensa mais que o cartão tradicional."
 pubDate: "2026-07-07"
 updatedDate: "2026-07-07"
 tags: ["Cartões", "Cashback", "Finanças Pessoais"]

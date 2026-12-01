@@ -1,6 +1,6 @@
 ﻿---
 title: "Como Abrir um MEI em 2026: Passo a Passo Completo e Gratuito"
-description: "Aprenda como abrir seu MEI em 2026 de forma gratuita e em poucos minutos. Requisitos, documentos, custos mensais e tudo que você precisa saber antes de formalizar."
+description: "Aprenda como abrir seu MEI em 2026 de graça e em poucos minutos: requisitos, documentos, custos mensais e o que você precisa saber antes de formalizar."
 pubDate: "2026-06-18"
 updatedDate: "2026-09-06"
 tags: ["MEI", "Empreendedorismo", "Formalização"]

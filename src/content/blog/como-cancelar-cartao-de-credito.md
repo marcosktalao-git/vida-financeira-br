@@ -1,6 +1,6 @@
 ---
 title: "Como Cancelar Cartão de Crédito sem Prejudicar seu Score"
-description: "Veja o passo a passo para cancelar um cartão de crédito com segurança, sem prejudicar seu score de crédito nem deixar pendências."
+description: "Veja o passo a passo para cancelar um cartão de crédito com segurança, sem prejudicar seu score de crédito e sem deixar pendências ou tarifas."
 pubDate: "2026-07-11"
 updatedDate: "2026-07-11"
 tags: ["Cartões", "Cancelamento", "Finanças Pessoais"]

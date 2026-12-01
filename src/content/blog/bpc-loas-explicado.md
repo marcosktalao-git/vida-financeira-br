@@ -1,8 +1,8 @@
 ﻿---
 title: "BPC LOAS Explicado: Quem Tem Direito e Como Solicitar"
-description: "Entenda o que é o BPC LOAS, quem pode receber, o valor do benefício e o passo a passo completo para solicitar em 2026."
+description: "Entenda o que é o BPC LOAS, quem pode receber, o valor do benefício em 2026, o critério de renda e o passo a passo completo para solicitar o benefício."
 pubDate: "2026-07-02"
-updatedDate: "2026-07-02"
+updatedDate: "2026-11-30"
 tags: ["Benefícios Sociais", "BPC LOAS"]
 keywords: ["bpc loas", "bpc loas quem tem direito", "como solicitar bpc loas", "valor bpc loas 2026", "bpc loas requisitos"]
 heroImage: "../../assets/bpc-loas-explicado.jpg"
@@ -13,9 +13,9 @@ affiliate_cta:
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
-Você tem mais de 65 anos ou vive com uma deficiência e não consegue trabalho? A preocupação com as contas no fim do mês aperta, o dinheiro não sobra e a sensação é de que não há saída. Muita gente passa por isso sem saber que existe um benefício do governo pago todo mês — e que não exige ter contribuído para o INSS.
+Ter mais de 65 anos ou viver com uma deficiência e não conseguir trabalho. A preocupação com as contas no fim do mês aperta, o dinheiro não sobra e a sensação é de que não há saída. Muita gente passa por isso sem saber que existe um benefício do governo pago todo mês — e que não exige ter contribuído para o INSS.
 
-O BPC LOAS é um direito garantido pela Constituição para idosos e pessoas com deficiência em situação de baixa renda. Só em 2025, mais de 5 milhões de brasileiros receberam esse benefício, mas ainda há milhares que têm direito e não sabem.
+O BPC LOAS é um direito garantido pela Constituição para idosos e pessoas com deficiência em situação de baixa renda. O benefício atende milhões de brasileiros, mas ainda há quem tenha direito e não saiba.
 
 Neste guia completo, vou explicar o que é o BPC/LOAS, quem pode receber, qual o valor pago em 2026 e o passo a passo para solicitar — seja pelo Meu INSS, pelo CRAS ou pelo telefone.
 
@@ -61,9 +61,9 @@ Pessoas com impedimentos de longo prazo (físicos, mentais, intelectuais ou sens
 
 **Critério de renda**
 
-A renda mensal bruta familiar dividida pelo número de pessoas da casa não pode ultrapassar 1/4 do salário mínimo vigente. Em 2026, com o salário mínimo de R$ 1.518,00, o limite é de R$ 379,50 por pessoa.
+A renda mensal bruta familiar dividida pelo número de pessoas da casa não pode ultrapassar 1/4 do salário mínimo vigente. Em 2026, com o salário mínimo de R$ 1.621,00, o limite é de R$ 405,25 por pessoa.
 
-Exemplo: uma família de 4 pessoas com renda total de R$ 1.500,00 tem renda per capita de R$ 375,00 — está dentro do critério. A mesma família com renda de R$ 1.600,00 já ultrapassa o limite (R$ 400,00 por pessoa).
+Exemplo: uma família de 4 pessoas com renda total de R$ 1.500,00 tem renda per capita de R$ 375,00 — está dentro do critério. A mesma família com renda de R$ 1.700,00 já ultrapassa o limite (R$ 425,00 por pessoa).
 
 **Importante:** existem decisões judiciais que relativizam esse critério de 1/4 do salário mínimo. Se a renda da sua família passar um pouco do limite, vale a pena consultar um advogado ou a Defensoria Pública para avaliar seu caso.
 
@@ -75,7 +75,7 @@ Exemplo: uma família de 4 pessoas com renda total de R$ 1.500,00 tem renda per 
 
 ## Valor do BPC LOAS em 2026 e como é pago
 
-O valor do BPC LOAS em 2026 é de **R$ 1.518,00** — um salário mínimo por mês. O benefício segue o valor do salário mínimo nacional, então ele sobe todo ano conforme o reajuste.
+O valor do BPC LOAS em 2026 é de **R$ 1.621,00** — um salário mínimo por mês. O benefício segue o valor do salário mínimo nacional, então ele sobe todo ano conforme o reajuste.
 
 **Características do pagamento:**
 - Pagamento mensal, sempre no mesmo calendário do INSS
@@ -200,4 +200,4 @@ Se você conhece alguém que pode ter direito ao BPC e ainda não sabe, comparti
 
 Agora que você entende o BPC LOAS, que tal conhecer outros benefícios sociais importantes? Leia nosso guia completo sobre o [Bolsa Família 2026](/blog/bolsa-familia-2026/) com valores, regras e calendário atualizados. E se você perdeu alguém da família, saiba como funciona a [pensão por morte do INSS](/blog/pensao-por-morte-inss/) — outro benefício essencial que muita gente desconhece.
 
-Para entender o panorama completo dos seus direitos previdenciários, confira também as [regras atuais do INSS em 2026](/blog/regras-atuais-inss-2026/) e veja o que mudou na Previdência Social.
+Para entender o panorama completo dos seus direitos previdenciários, confira também [como se aposentar pelo INSS em 2026](/blog/como-se-aposentar-pelo-inss-em-2026/) e veja o que mudou na Previdência Social.

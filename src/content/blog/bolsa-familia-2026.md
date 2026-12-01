@@ -1,6 +1,6 @@
 ﻿---
 title: "Bolsa Família 2026: Valores Atualizados, Regras e Como Consultar"
-description: "Veja os valores atualizados do Bolsa Família em 2026, quem tem direito, como consultar o pagamento e o calendário completo do benefício."
+description: "Veja os valores atualizados do Bolsa Família em 2026, quem tem direito, como consultar o pagamento, as regras de proteção e o calendário do benefício."
 pubDate: "2026-06-24"
 updatedDate: "2026-09-06"
 tags: ["Benefícios Sociais", "Bolsa Família", "Finanças Familiares"]

@@ -129,9 +129,10 @@ Remover e redirecionar 301 → destino:
 8. emprestimo-consignado-vale-a-pena.md  
 (+ CNIS fundido: como-consultar-seu-cnis.md)
 
-## Onda 2 (após 4–8 semanas / ritmo editorial)
+## Onda 2 — executada em 2026-11-30
 
-- Fundir `regras-atuais-inss-2026` → aposentadoria 2026  
-- Fundir `como-pagar-inss-por-conta-propria` → `inss-para-autonomos`  
-- Enxugar ou fundir hub `beneficios-sociais-disponiveis-2026`  
-- Revisar cartões/empréstimos “vale a pena” restantes se aberturas ainda forem template
+- `regras-atuais-inss-2026` fundido em `como-se-aposentar-pelo-inss-em-2026` (tabela de alíquotas e outros benefícios absorvidos; 301 no `vercel.json`)
+- `como-pagar-inss-por-conta-propria` fundido em `inss-para-autonomos` (códigos de complementação, erros de pagamento e FAQ absorvidos; 301 no `vercel.json`)
+- `beneficios-sociais-disponiveis-2026` enxugado (valores 2026, abertura reescrita, link atualizado)
+- Resultado: 44 posts publicados
+- Pendente: revisar cartões/empréstimos “vale a pena” restantes se aberturas ainda forem template

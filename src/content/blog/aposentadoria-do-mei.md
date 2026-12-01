@@ -2,7 +2,7 @@
 title: "Aposentadoria do MEI em 2026: Como Funciona e o que Você Precisa Saber"
 description: "Entenda como funciona a aposentadoria do MEI em 2026, qual o valor do benefício, o que conta como tempo de contribuição e como garantir uma aposentadoria maior."
 pubDate: "2026-07-07"
-updatedDate: "2026-07-07"
+updatedDate: "2026-11-30"
 tags: ["MEI", "Aposentadoria", "INSS"]
 keywords: ["aposentadoria do mei", "mei conta para aposentadoria", "mei aposentadoria valor", "mei inss aposentadoria", "aposentadoria microempreendedor"]
 heroImage: "../../assets/aposentadoria-do-mei.jpg"
@@ -13,9 +13,9 @@ affiliate_cta:
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
-Ter um MEI é a forma mais barata de contribuir para o INSS. Com menos de R$ 81 por mês, você mantém seus direitos previdenciários ativos. Mas essa contribuição reduzida tem um preço: a aposentadoria do MEI tem limitações importantes.
+Ter um MEI é a forma mais barata de contribuir para o INSS. Com R$ 81,05 de contribuição previdenciária dentro do DAS, você mantém seus direitos previdenciários ativos. Mas essa contribuição reduzida tem um preço: a aposentadoria do MEI tem limitações importantes.
 
-O valor que você receberá na aposentadoria será de um salário mínimo — a menos que você complemente a contribuição. Além disso, o tempo como MEI não conta para a aposentadoria por tempo de contribuição. Muitos MEIS só descobrem isso quando vão pedir o benefício.
+O valor que você receberá na aposentadoria será de um salário mínimo — a menos que você complemente a contribuição. Além disso, o tempo como MEI só conta para aposentadoria por tempo de contribuição se a contribuição for complementada. Muitos MEIs só descobrem isso quando vão pedir o benefício.
 
 Neste guia, vou explicar exatamente como funciona a aposentadoria do MEI em 2026, qual o valor que você pode esperar receber e o que fazer para garantir uma aposentadoria maior no futuro.
 
@@ -35,8 +35,8 @@ Compare com outras formas de contribuição:
 |-----------------------|----------|-------------------|
 | MEI | 5% do salário mínimo | R$ 81,05 |
 | Facultativo 5% (CadÚnico) | 5% do salário mínimo | R$ 81,05 |
-| Facultativo 11% | 11% do salário mínimo | R$ 166,98 |
-| Autônomo 20% | 20% do salário mínimo ao teto | De R$ 303,60 a R$ 1.631,48 |
+| Facultativo 11% | 11% do salário mínimo | R$ 178,31 |
+| Autônomo 20% | 20% do salário mínimo ao teto | De R$ 324,20 a R$ 1.695,11 |
 | CLT | 7,5% a 14% (progressivo) | Descontado em folha |
 
 **Onde o INSS do MEI é registrado**
@@ -69,7 +69,7 @@ Sim, desde que você complemente a contribuição. Explico como na seção "Como
 
 **Valor da aposentadoria em 2026**
 
-Com o salário mínimo de R$ 1.518,00 em 2026, a aposentadoria do MEI que contribuiu apenas com o DAS será de R$ 1.518,00 por mês.
+Com o salário mínimo de R$ 1.621,00 em 2026, a aposentadoria do MEI que contribuiu apenas com o DAS será de R$ 1.621,00 por mês.
 
 **Reajuste anual**
 
@@ -77,7 +77,7 @@ O valor da aposentadoria é reajustado todo ano pelo INPC (inflação). Acompanh
 
 **Exemplo prático**
 
-João foi MEI por 25 anos, pagou o DAS em dia todos os meses e nunca complementou a contribuição. Aos 65 anos, pediu a aposentadoria. O INSS calculou a média de todos os salários de contribuição (sempre um salário mínimo). O benefício de João ficou em R$ 1.518,00 por mês.
+João foi MEI por 25 anos, pagou o DAS em dia todos os meses e nunca complementou a contribuição. Aos 65 anos, pediu a aposentadoria. O INSS calculou a média de todos os salários de contribuição (sempre um salário mínimo). O benefício de João ficou em R$ 1.621,00 por mês.
 
 Maria foi MEI por 15 anos e depois contribuiu como autônoma por 10 anos sobre R$ 3.000. Na aposentadoria, o cálculo considera a média de todo o período. Maria receberá mais que um salário mínimo, pois os 10 anos de contribuição maior elevam a média.
 
@@ -89,7 +89,7 @@ O MEI tem acesso a alguns tipos de aposentadoria, mas não a todos.
 
 É a principal forma de aposentadoria do MEI. Requisitos em 2026:
 
-- Homem: 65 anos de idade + 15 anos de contribuição (180 meses)
+- Homem: 65 anos de idade + 20 anos de contribuição na regra permanente (15 anos para quem já era segurado antes de 13/11/2019)
 - Mulher: 62 anos de idade + 15 anos de contribuição (180 meses)
 
 O valor é de 60% da média de todos os salários de contribuição, mais 2% para cada ano que exceder 20 (homem) ou 15 (mulher). Para o MEI que contribuiu sempre sobre o mínimo, o valor é um salário mínimo.
@@ -104,7 +104,7 @@ O MEI não tem direito à aposentadoria especial (atividades insalubres ou perig
 
 **Aposentadoria por tempo de contribuição**
 
-O MEI não tem direito a este tipo de aposentadoria. A contribuição de 5% sobre o mínimo só dá direito à aposentadoria por idade. Explico em detalhes na seção específica abaixo.
+O MEI não tem direito a este tipo de aposentadoria com a contribuição de 5% sobre o mínimo. Esse plano dá direito a aposentadoria por idade, auxílio-doença, salário-maternidade, pensão e auxílio-reclusão, mas não conta para tempo de contribuição. Explico em detalhes na seção específica abaixo.
 
 **Tabela resumo**
 
@@ -133,10 +133,10 @@ O código 1910 é a Guia da Previdência Social para complementação do MEI. Fu
 **Exemplo prático**
 
 Você quer contribuir sobre R$ 3.000 por mês:
-- DAS normal: R$ 81,05 (5% de R$ 1.518)
-- Complemento: 15% de R$ 1.482 (diferença entre R$ 3.000 e R$ 1.518)
-- Complemento: R$ 222,30 via GPS 1910
-- Total mensal: R$ 298,20
+- DAS normal: R$ 81,05 (5% de R$ 1.621)
+- Complemento: 15% de R$ 1.379 (diferença entre R$ 3.000 e R$ 1.621)
+- Complemento: R$ 206,85 via GPS 1910
+- Total mensal: R$ 287,90
 
 **Quando fazer o complemento**
 
@@ -160,16 +160,16 @@ Use a seguinte lógica:
 
 **Cuidado: não ultrapasse o teto do INSS**
 
-O teto do INSS em 2026 é R$ 8.157,41. Contribuir sobre valores acima do teto não aumenta o benefício.
+O teto do INSS em 2026 é R$ 8.475,55. Contribuir sobre valores acima do teto não aumenta o benefício.
 
 **Tabela de complemento**
 
 | Valor desejado | INSS do DAS | Complemento 1910 | Total mensal |
 |---------------|-------------|-----------------|-------------|
 | 1 salário mínimo | R$ 81,05 | R$ 0 | R$ 81,05 |
-| R$ 2.000 | R$ 81,05 | R$ 72,30 | R$ 148,20 |
-| R$ 3.000 | R$ 81,05 | R$ 222,30 | R$ 298,20 |
-| R$ 5.000 | R$ 81,05 | R$ 522,30 | R$ 598,20 |
+| R$ 2.000 | R$ 81,05 | R$ 56,85 | R$ 137,90 |
+| R$ 3.000 | R$ 81,05 | R$ 206,85 | R$ 287,90 |
+| R$ 5.000 | R$ 81,05 | R$ 506,85 | R$ 587,90 |
 
 ## MEI conta para aposentadoria por tempo de contribuição?
 
@@ -244,11 +244,11 @@ Se o INSS não for suficiente, a previdência privada (PGBL ou VGBL) pode comple
 
 ### MEI se aposenta com quantos anos?
 
-Homem MEI se aposenta aos 65 anos. Mulher MEI se aposenta aos 62 anos. Os dois precisam de no mínimo 15 anos de contribuição (180 meses).
+Homem MEI se aposenta aos 65 anos. Mulher MEI se aposenta aos 62 anos. A mulher precisa de 15 anos de contribuição; o homem, de 20 anos na regra permanente (15 anos para quem já era segurado antes de 13/11/2019).
 
 ### Qual o valor da aposentadoria do MEI?
 
-Em 2026, o valor é de R$ 1.518,00 (um salário mínimo). Se você complementou a contribuição com o código 1910, o valor pode ser maior.
+Em 2026, o valor é de R$ 1.621,00 (um salário mínimo). Se você complementou a contribuição com o código 1910, o valor pode ser maior.
 
 ### MEI pode se aposentar por tempo de contribuição?
 

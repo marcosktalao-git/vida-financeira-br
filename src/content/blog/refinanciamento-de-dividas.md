@@ -13,7 +13,7 @@ affiliate_cta:
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
-Você tem três dívidas: um cartão de crédito que não fecha, um empréstimo pessoal do ano passado e o cheque especial que entrou no vermelho mês passado. Nenhuma delas é inviável sozinha, mas juntas consomem metade do seu salário. Aí aparece uma proposta: "Refinancie tudo em uma parcela só, com valor menor!"
+Três dívidas: um cartão de crédito que não fecha, um empréstimo pessoal do ano passado e o cheque especial que entrou no vermelho mês passado. Nenhuma delas é inviável sozinha, mas juntas consomem metade do seu salário. Aí aparece uma proposta: "Refinancie tudo em uma parcela só, com valor menor!"
 
 Parece a solução perfeita. E pode ser — nos casos certos. Mas refinanciamento também é uma das maiores armadilhas financeiras quando mal avaliado. Trocar uma dívida cara por outra mais barata é inteligente. Trocar uma dívida de 12 meses por outra de 60 meses só para reduzir a parcela é empurrar o problema para frente — com juros extras.
 

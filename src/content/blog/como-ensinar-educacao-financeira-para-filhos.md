@@ -1,6 +1,6 @@
 ---
 title: "Como Ensinar Educação Financeira para os Filhos (Por Idade)"
-description: "Seus filhos vão repetir seus erros financeiros? Aprenda como ensinar educação financeira para crianças com dicas práticas separadas por idade, dos 6 aos 17 anos."
+description: "Filhos vão repetir seus erros financeiros? Aprenda como ensinar educação financeira para crianças com dicas práticas por idade, dos 6 aos 17 anos."
 pubDate: "2026-06-26"
 updatedDate: "2026-06-26"
 tags: ["Finanças Familiares", "Educação Financeira Infantil"]

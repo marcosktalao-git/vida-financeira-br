@@ -39,7 +39,7 @@ Se você abriu o MEI, mas o negócio não vingou e você não pretende mais atua
 
 **Você vai se aposentar**
 
-Se você já tem idade para se aposentar e não pretende mais trabalhar, pode encerrar. Mas lembre-se: você pode continuar contribuindo como facultativo se quiser manter os direitos. Veja nosso guia sobre [como contribuir por conta própria ao INSS](/blog/como-pagar-inss-por-conta-propria/) para entender as opções.
+Se você já tem idade para se aposentar e não pretende mais trabalhar, pode encerrar. Mas lembre-se: você pode continuar contribuindo como facultativo se quiser manter os direitos. Veja nosso guia sobre [INSS para autônomos](/blog/inss-para-autonomos/) para entender as opções.
 
 **Mudança de país**
 

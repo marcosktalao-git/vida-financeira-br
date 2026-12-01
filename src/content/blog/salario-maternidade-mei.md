@@ -2,7 +2,7 @@
 title: "Salário-Maternidade MEI em 2026: Como Funciona e Como Pedir"
 description: "Entenda como funciona o salário-maternidade para MEI em 2026, quem tem direito, qual o valor, a carência exigida e o passo a passo para solicitar o benefício."
 pubDate: "2026-07-08"
-updatedDate: "2026-07-08"
+updatedDate: "2026-11-30"
 tags: ["MEI", "Salário-Maternidade", "INSS"]
 keywords: ["salario maternidade mei", "mei salario maternidade", "maternidade microempreendedor", "mei gravidez beneficio", "como pedir salario maternidade mei"]
 heroImage: "../../assets/salario-maternidade-mei.jpg"
@@ -57,25 +57,25 @@ O pedido pode ser feito a partir de 28 dias antes do parto e até 90 dias depois
 
 ## Qual o valor do salário-maternidade para MEI em 2026
 
-O valor do salário-maternidade para a MEI é de **um salário mínimo**: R$ 1.518,00 em 2026.
+O valor do salário-maternidade para a MEI é de **um salário mínimo**: R$ 1.621,00 em 2026.
 
 **Por que apenas um salário mínimo?**
 
-A MEI contribui para o INSS com 5% do salário mínimo (R$ 75,90 via DAS). O benefício calculado pelo INSS leva em conta essa contribuição. Como a base de contribuição é o salário mínimo, o valor do benefício também é o salário mínimo.
+A MEI contribui para o INSS com 5% do salário mínimo (R$ 81,05 via DAS). O benefício calculado pelo INSS leva em conta essa contribuição. Como a base de contribuição é o salário mínimo, o valor do benefício também é o salário mínimo.
 
 **Duração do benefício**
 
-O salário-maternidade é pago por 120 dias corridos. Você recebe quatro parcelas mensais de R$ 1.518,00.
+O salário-maternidade é pago por 120 dias corridos. Você recebe quatro parcelas mensais de R$ 1.621,00.
 
 **Tabela de parcelas**
 
 | Mês | Valor |
 |-----|-------|
-| 1º mês | R$ 1.518,00 |
-| 2º mês | R$ 1.518,00 |
-| 3º mês | R$ 1.518,00 |
-| 4º mês | R$ 1.518,00 |
-| Total | R$ 6.072,00 |
+| 1º mês | R$ 1.621,00 |
+| 2º mês | R$ 1.621,00 |
+| 3º mês | R$ 1.621,00 |
+| 4º mês | R$ 1.621,00 |
+| Total | R$ 6.484,00 |
 
 **Adoção**
 
@@ -234,7 +234,7 @@ Muitas mulheres comparam o benefício do MEI com o da CLT. As diferenças são i
 
 **Valor do benefício**
 
-- MEI: R$ 1.518,00 (salário mínimo)
+- MEI: R$ 1.621,00 (salário mínimo)
 - CLT: valor integral do salário (pode ser maior que o mínimo)
 
 A MEI recebe um valor fixo de salário mínimo, independentemente do quanto faturava. A CLT recebe o valor exato do seu salário registrado em carteira.
@@ -311,7 +311,7 @@ Para parto, não. A certidão de nascimento já é suficiente. Para adoção, o 
 
 ## Conclusão
 
-O salário-maternidade é um direito da MEI que muitas desconhecem. Com 10 contribuições pagas em dia, você recebe R$ 1.518 por mês durante 120 dias. O pedido é feito online pelo Meu INSS, sem sair de casa.
+O salário-maternidade é um direito da MEI que muitas desconhecem. Com 10 contribuições pagas em dia, você recebe R$ 1.621 por mês durante 120 dias. O pedido é feito online pelo Meu INSS, sem sair de casa.
 
 O segredo é planejar: mantenha o DAS em dia, não atrase contribuições e faça o pedido assim que possível. Isso evita surpresas e garante que você receba o benefício sem problemas.
 

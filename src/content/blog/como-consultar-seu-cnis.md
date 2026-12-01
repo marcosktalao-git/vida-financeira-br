@@ -1,6 +1,6 @@
 ﻿---
 title: "Como Consultar e Corrigir seu CNIS em 2026: Passo a Passo Completo"
-description: "Aprenda a consultar seu extrato CNIS pelo Meu INSS e descubra como corrigir erros que podem atrasar ou negar sua aposentadoria."
+description: "Aprenda a consultar seu extrato CNIS pelo Meu INSS e descubra como corrigir erros e vínculos que podem atrasar ou negar a sua aposentadoria."
 pubDate: "2026-06-17"
 updatedDate: "2026-09-06"
 tags: ["INSS", "CNIS", "Aposentadoria"]

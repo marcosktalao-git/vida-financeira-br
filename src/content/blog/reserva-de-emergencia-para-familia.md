@@ -1,6 +1,6 @@
 ---
 title: "Reserva de Emergência para Família: Quanto Guardar e Onde Deixar"
-description: "Descubra quanto sua família precisa guardar de reserva de emergência e onde deixar esse dinheiro para não perder rendimento."
+description: "Descubra quanto sua família precisa guardar de reserva de emergência em 2026 e onde deixar esse dinheiro com segurança para não perder rendimento."
 pubDate: "2026-06-24"
 updatedDate: "2026-06-24"
 tags: ["Finanças Familiares", "Reserva de Emergência"]

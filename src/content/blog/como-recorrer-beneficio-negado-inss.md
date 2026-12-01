@@ -1,6 +1,6 @@
 ﻿---
 title: "Como Recorrer de Benefício Negado pelo INSS (Passo a Passo)"
-description: "Teve seu benefício do INSS negado? Veja o passo a passo completo para recorrer da decisão, os prazos, os motivos de indeferimento e quando buscar ajuda jurídica."
+description: "Teve seu benefício do INSS negado? Veja o passo a passo para recorrer da decisão, os prazos, os motivos de indeferimento e quando buscar ajuda jurídica."
 pubDate: "2026-07-06"
 updatedDate: "2026-07-06"
 tags: ["Benefícios Sociais", "Recurso INSS"]
@@ -13,7 +13,7 @@ affiliate_cta:
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
-Você esperou semanas ou meses pela resposta do INSS. Acompanhou o processo pelo aplicativo, conferiu cada atualização, torceu para dar certo. Até que veio a notícia: **benefício indeferido**. A frustração é enorme — e o desespero vem junto, porque você conta com aquele dinheiro para viver.
+Semanas ou meses esperando a resposta do INSS. Acompanhou o processo pelo aplicativo, conferiu cada atualização, torceu para dar certo. Até que veio a notícia: **benefício indeferido**. A frustração é enorme — e o desespero vem junto, porque você conta com aquele dinheiro para viver.
 
 A primeira coisa que você precisa saber é: **não desista**. A negativa administrativa não é o fim da linha. Milhares de benefícios são negados no primeiro pedido e concedidos na fase de recurso ou na Justiça. O segredo é entender por que foi negado e agir rápido.
 

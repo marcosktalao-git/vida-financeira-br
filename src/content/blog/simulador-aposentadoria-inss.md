@@ -2,7 +2,7 @@
 title: "Simulador de Aposentadoria INSS 2026: Como Usar e o Que Observar"
 description: "Aprenda a usar o simulador de aposentadoria do Meu INSS em 2026, entenda os resultados e saiba como se planejar para pedir o benefício no momento certo."
 pubDate: "2026-06-28"
-updatedDate: "2026-06-28"
+updatedDate: "2026-11-30"
 tags: ["INSS", "Aposentadoria", "Previdência Social"]
 keywords: ["simulador aposentadoria", "simular aposentadoria inss", "calcular aposentadoria online", "simulador meu inss", "quando vou me aposentar"]
 heroImage: "../../assets/simulador-aposentadoria-inss.jpg"
@@ -131,7 +131,7 @@ Exige 65 anos para homens e 62 anos para mulheres, com no mínimo 15 anos de con
 
 **Regra de Transição da Idade Mínima Progressiva**
 
-Exige idade mínima que aumenta 6 meses por ano. Em 2026, a idade é de 58 anos e 6 meses para mulheres e 63 anos e 6 meses para homens, com no mínimo 30 anos (mulheres) e 35 anos (homens) de contribuição.
+Exige idade mínima que aumenta 6 meses por ano. Em 2026, a idade é de 59 anos e 6 meses para mulheres e 64 anos e 6 meses para homens, com no mínimo 30 anos (mulheres) e 35 anos (homens) de contribuição.
 
 **Regra de Transição do Pedágio 50%**
 
@@ -139,11 +139,11 @@ Para quem estava a menos de 2 anos de se aposentar por tempo de contribuição q
 
 **Regra de Transição do Pedágio 100%**
 
-Exige idade mínima de 55 anos (mulheres) e 60 anos (homens), com pedágio de 100% sobre o tempo que faltava. O valor é integral: 100% da média de contribuições.
+Exige idade mínima de 57 anos (mulheres) e 60 anos (homens), com pedágio de 100% sobre o tempo que faltava. O valor é integral: 100% da média de contribuições.
 
 **Regra de Transição por Pontos**
 
-Soma da idade com o tempo de contribuição. Em 2026, a pontuação necessária é 91 pontos para mulheres e 101 pontos para homens, com tempo mínimo de contribuição de 30 anos (mulheres) e 35 anos (homens).
+Soma da idade com o tempo de contribuição. Em 2026, a pontuação necessária é 93 pontos para mulheres e 103 pontos para homens, com tempo mínimo de contribuição de 30 anos (mulheres) e 35 anos (homens).
 
 **Aposentadoria Especial**
 

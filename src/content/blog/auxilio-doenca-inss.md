@@ -2,7 +2,7 @@
 title: "Auxílio-Doença INSS: Como Solicitar e Quem Tem Direito"
 description: "Saiba como funciona o auxílio-doença do INSS, quem pode solicitar, a documentação necessária e os erros mais comuns que levam ao indeferimento."
 pubDate: "2026-07-03"
-updatedDate: "2026-07-03"
+updatedDate: "2026-11-30"
 tags: ["Benefícios Sociais", "Auxílio-Doença"]
 keywords: ["auxilio doenca inss", "como solicitar auxilio doenca", "auxilio doenca quem tem direito", "pericia inss auxilio doenca"]
 heroImage: "../../assets/auxilio-doenca-inss.jpg"
@@ -13,7 +13,7 @@ affiliate_cta:
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
-Você acordou hoje e não conseguiu levantar da cama. Ou está há semanas com uma dor que não passa, um problema de saúde que te impede de trabalhar. O médico falou em afastamento, mas a conta de luz não espera, o aluguel não espera, e o medo de ficar sem renda aperta junto com a doença.
+Acordar sem conseguir levantar da cama, ou passar semanas com uma dor que não passa — um problema de saúde que impede de trabalhar. O médico falou em afastamento, mas a conta de luz não espera, o aluguel não espera, e o medo de ficar sem renda aperta junto com a doença.
 
 Se você está passando por isso, saiba que existe um benefício do INSS que pode te ajudar: o auxílio-doença. Ele é pago para quem precisa se afastar do trabalho por mais de 15 dias por motivo de doença ou acidente. E você pode ter direito mesmo sem nunca ter pedido antes.
 
@@ -179,7 +179,7 @@ No formulário do Meu INSS, existem opções diferentes: auxílio-doença previd
 
 ### Qual o valor do auxílio-doença?
 
-O valor do auxílio-doença é **91% da média de todos os seus salários de contribuição** desde julho de 1994. O cálculo considera 100% dos salários (diferente da aposentadoria, que descarta os 20% menores). O valor não pode ser menor que 1 salário mínimo nem maior que o teto do INSS (R$ 8.157,41 em 2026).
+O valor do auxílio-doença é **91% da média de todos os seus salários de contribuição** desde julho de 1994. O cálculo considera 100% dos salários (diferente da aposentadoria, que descarta os 20% menores). O valor não pode ser menor que 1 salário mínimo nem maior que o teto do INSS (R$ 8.475,55 em 2026).
 
 ### Quanto tempo dura o auxílio-doença?
 

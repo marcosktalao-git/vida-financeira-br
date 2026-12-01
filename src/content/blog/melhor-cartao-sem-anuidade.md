@@ -1,6 +1,6 @@
 ﻿---
 title: "Melhor Cartão sem Anuidade em 2026: Comparativo Completo"
-description: "Veja os melhores cartões de crédito sem anuidade em 2026, como escolher o ideal para seu perfil e como aumentar suas chances de aprovação."
+description: "Veja os melhores cartões de crédito sem anuidade em 2026, como escolher o ideal para o seu perfil e como aumentar suas chances de aprovação."
 pubDate: "2026-06-19"
 updatedDate: "2026-09-06"
 tags: ["Cartões", "Cartão sem Anuidade", "Finanças Pessoais"]

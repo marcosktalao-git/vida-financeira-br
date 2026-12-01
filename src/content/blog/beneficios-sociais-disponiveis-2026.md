@@ -1,8 +1,8 @@
 ﻿---
 title: "Benefícios Sociais Disponíveis em 2026: Guia Completo"
-description: "Veja todos os benefícios sociais disponíveis em 2026 no Brasil, quem pode receber cada um e como solicitar."
+description: "Veja todos os benefícios sociais de 2026 no Brasil: Bolsa Família, BPC/LOAS, Auxílio Gás e previdenciários, com regras de renda e como solicitar cada um."
 pubDate: "2026-07-05"
-updatedDate: "2026-07-05"
+updatedDate: "2026-11-30"
 tags: ["Benefícios Sociais", "Guia Geral"]
 keywords: ["beneficios sociais 2026", "beneficios sociais disponiveis", "quais beneficios posso receber", "guia beneficios sociais brasil"]
 heroImage: "../../assets/beneficios-sociais-disponiveis-2026.jpg"
@@ -13,7 +13,7 @@ affiliate_cta:
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
-Você já se perguntou se existe algum benefício do governo que você ou sua família poderiam receber? A oferta de programas sociais no Brasil é ampla, mas também confusa. São auxílios federais, estaduais e municipais, cada um com regras próprias, siglas diferentes e portas de entrada distintas.
+A oferta de programas sociais no Brasil é ampla, mas também confusa: são auxílios federais, estaduais e municipais, cada um com regras próprias, siglas diferentes e portas de entrada distintas.
 
 O resultado é que milhões de brasileiros deixam de receber o que é deles por direito — não por falta de necessidade, mas por falta de informação.
 
@@ -41,7 +41,7 @@ O principal programa de transferência de renda do Brasil. Em 2026, paga um valo
 
 ### BPC LOAS (Benefício de Prestação Continuada)
 
-Benefício assistencial que paga **1 salário mínimo (R$ 1.518,00 em 2026)** para idosos com 65 anos ou mais e pessoas com deficiência de qualquer idade que comprovem renda familiar per capita de até 1/4 do salário mínimo.
+Benefício assistencial que paga **1 salário mínimo (R$ 1.621,00 em 2026)** para idosos com 65 anos ou mais e pessoas com deficiência de qualquer idade que comprovem renda familiar per capita de até 1/4 do salário mínimo.
 
 **Quem pode receber:** idosos com 65+ e pessoas com deficiência (física, mental, intelectual ou sensorial) de baixa renda.
 
@@ -53,7 +53,7 @@ Benefício assistencial que paga **1 salário mínimo (R$ 1.518,00 em 2026)** pa
 
 Programa que paga o valor de um botijão de gás de 13kg a cada dois meses para as famílias inscritas no Cadastro Único com renda per capita de até meio salário mínimo.
 
-**Quem pode receber:** famílias do CadÚnico com renda per capita de até R$ 759,00 (meio salário mínimo em 2026). As famílias do Bolsa Família recebem automaticamente.
+**Quem pode receber:** famílias do CadÚnico com renda per capita de até R$ 810,50 (meio salário mínimo em 2026). As famílias do Bolsa Família recebem automaticamente.
 
 **Como solicitar:** não precisa solicitar — o pagamento é automático para quem está no CadÚnico e se enquadra nos critérios.
 
@@ -69,13 +69,13 @@ Os benefícios previdenciários exigem que o trabalhador tenha contribuído para
 
 ### Aposentadoria por Idade
 
-**Quem tem direito:** homens com 65 anos e mulheres com 62 anos, com pelo menos 15 anos de contribuição.
+**Quem tem direito:** homens com 65 anos e 20 anos de contribuição (15 para quem já era segurado antes de 13/11/2019); mulheres com 62 anos e 15 anos de contribuição.
 
 **Valor:** 60% da média de todos os salários de contribuição, com acréscimo de 2% ao ano que exceder 20 anos (homem) ou 15 anos (mulher) de contribuição.
 
 ### Aposentadoria por Tempo de Contribuição (Regras de Transição)
 
-Para quem já contribuía antes da Reforma de 2019. Inclui a **regra dos pontos** (91 pontos para mulher, 101 para homem em 2026), a **idade mínima progressiva** e os **pedágios de 50% e 100%**.
+Para quem já contribuía antes da Reforma de 2019. Inclui a **regra dos pontos** (93 pontos para mulher, 103 para homem em 2026), a **idade mínima progressiva** e os **pedágios de 50% e 100%**.
 
 ### Aposentadoria por Incapacidade Permanente (antiga Aposentadoria por Invalidez)
 
@@ -109,13 +109,13 @@ Pago por **120 dias** à segurada gestante ou adotante. O valor é igual à sua 
 
 ### Auxílio-Reclusão
 
-Benefício pago aos dependentes do segurado preso em regime fechado. Exige que o segurado tenha baixa renda (renda de até R$ 1.518,00 em 2026).
+Benefício pago aos dependentes do segurado preso em regime fechado. Exige que o segurado tenha baixa renda (renda de até R$ 1.621,00 em 2026).
 
 **Valor:** não pode ultrapassar 1 salário mínimo. É dividido entre os dependentes.
 
 ### Salário-Família
 
-Valor pago ao trabalhador de baixa renda com filhos menores de 14 anos ou inválidos. Em 2026, o valor é de **R$ 62,04 por filho** para quem ganha até R$ 1.754,18.
+Valor pago ao trabalhador de baixa renda com filhos menores de 14 anos ou inválidos. A cota e o limite de renda são reajustados anualmente — confira a tabela vigente no portal gov.br antes de solicitar.
 
 <!-- ADSENSE MEIO -->
 
@@ -239,4 +239,4 @@ Não deixe de conferir os guias completos que já publiquei aqui no blog:
 - [Bolsa Família 2026: valores, regras e calendário →](/blog/bolsa-familia-2026/)
 - [Pensão por Morte INSS: quem tem direito e como solicitar →](/blog/pensao-por-morte-inss/)
 
-E para entender o panorama completo dos seus direitos previdenciários, veja também as [regras atuais do INSS em 2026](/blog/regras-atuais-inss-2026/) — essencial para quem está perto de se aposentar ou quer planejar o futuro.
+E para entender o panorama completo dos seus direitos previdenciários, veja também [como se aposentar pelo INSS em 2026](/blog/como-se-aposentar-pelo-inss-em-2026/) — essencial para quem está perto de se aposentar ou quer planejar o futuro.

@@ -1,6 +1,6 @@
 ---
 title: "Como Migrar do Banco Tradicional para o Banco Digital"
-description: "Veja o passo a passo seguro para migrar do banco tradicional para uma conta digital sem perder histórico, evitar tarifas e manter todos os débitos automáticos organizados."
+description: "Veja o passo a passo para migrar do banco tradicional para uma conta digital sem perder histórico, evitar tarifas e manter os débitos automáticos organizados."
 pubDate: "2026-07-16"
 updatedDate: "2026-07-16"
 tags: ["Bancos Digitais", "Migração Bancária", "Contas Digitais"]

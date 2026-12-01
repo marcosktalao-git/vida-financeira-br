@@ -2,7 +2,7 @@
 title: "INSS para Autônomos em 2026: Como Funciona e Como Contribuir"
 description: "Entenda como funciona o INSS para trabalhadores autônomos em 2026, quais alíquotas pagar, como contribuir e quais benefícios você tem direito."
 pubDate: "2026-06-30"
-updatedDate: "2026-06-30"
+updatedDate: "2026-11-30"
 tags: ["INSS", "Autônomo", "Previdência Social"]
 keywords: ["inss para autonomos", "contribuição autonomo inss", "autonomo inss 2026", "como pagar inss autonomo", "aliquota inss autonomo"]
 heroImage: "../../assets/inss-para-autonomos.jpg"
@@ -50,31 +50,27 @@ O autônomo pode escolher entre duas alíquotas principais.
 
 **Plano de 20% (alíquota integral)**
 
-Você contribui com 20% sobre o valor que escolher, entre o salário mínimo (R$ 1.518 em 2026) e o teto do INSS (R$ 8.157,41).
+Você contribui com 20% sobre o valor que escolher, entre o salário mínimo (R$ 1.621 em 2026) e o teto do INSS (R$ 8.475,55).
 
-- Valor mínimo: R$ 303,60 por mês
-- Valor máximo: R$ 1.631,48 por mês
+- Valor mínimo: R$ 324,20 por mês
+- Valor máximo: R$ 1.695,11 por mês
 
-Esse plano garante acesso a **todos os benefícios** do INSS: aposentadoria por idade, aposentadoria por tempo de contribuição, aposentadoria especial, auxílio-doença, salário-maternidade, pensão por morte e auxílio-reclusão.
+Esse plano garante acesso a **todos os benefícios** do INSS: aposentadoria por idade, aposentadoria por tempo de contribuição (pelas regras de transição, para quem já contribuía antes de 13/11/2019), aposentadoria especial, auxílio-doença, salário-maternidade, pensão por morte e auxílio-reclusão.
 
 **Plano de 11% (alíquota reduzida)**
 
 Você contribui com 11% sobre o salário mínimo. O valor é fixo.
 
-- Valor: R$ 166,98 por mês
+- Valor: R$ 178,31 por mês
 
-Esse plano é mais barato, mas tem limitações importantes:
-- Só dá direito à **aposentadoria por idade** no valor de um salário mínimo
-- Não dá direito a auxílio-doença
-- Não dá direito a aposentadoria especial
-- Não dá direito a aposentadoria por tempo de contribuição
+Esse plano é mais barato, mas o valor do benefício fica limitado a **um salário mínimo**. Ele dá direito a aposentadoria por idade, auxílio-doença, aposentadoria por invalidez, salário-maternidade, pensão por morte e auxílio-reclusão. O que ele **não** faz é contar para aposentadoria por tempo de contribuição (nem para emissão de CTC) — e o benefício nunca passa do mínimo.
 
 **Qual escolher?**
 
 Escolha o plano de 20% se:
 - Você quer se aposentar por tempo de contribuição ou regras de transição
 - Você quer um benefício maior que o salário mínimo
-- Você quer ter direito a auxílio-doença
+- Você precisa de um auxílio-doença acima do piso, já que no plano de 11% ele fica limitado ao mínimo
 - Você já tem contribuições altas anteriores e quer manter o padrão
 
 Escolha o plano de 11% se:
@@ -84,7 +80,7 @@ Escolha o plano de 11% se:
 
 **Autônomo que presta serviço para empresa**
 
-Se você presta serviço para uma empresa como pessoa física, a empresa é obrigada a reter 11% do valor do seu serviço e recolher ao INSS. Você fica com os 89% restantes. Mas a contribuição é calculada apenas sobre o valor do serviço prestado naquele mês — se você quer garantir uma média mais alta, pode complementar com uma guia complementar de 9,5% (que somados aos 11% retidos totalizam 20,5%, ou perto dos 20%).
+Se você presta serviço para uma empresa como pessoa física, a empresa é obrigada a reter 11% do valor do seu serviço e recolher ao INSS. Você fica com os 89% restantes. Mas a contribuição é calculada apenas sobre o valor do serviço prestado naquele mês — se você quer garantir uma média mais alta, pode complementar com uma guia de 9% (que, somada aos 11% retidos, totaliza os 20% do plano integral), acrescida de juros.
 
 ## Como pagar o INSS sendo autônomo passo a passo
 
@@ -96,7 +92,7 @@ Acesse o Meu INSS (site ou aplicativo) com sua conta Gov.br. Vá em "Inscrever-s
 
 **Passo 2 — Calcule o valor da contribuição**
 
-Defina a alíquota (11% ou 20%) e o valor sobre o qual quer contribuir. Para o plano de 20%, o valor pode variar entre R$ 303,60 e R$ 1.631,48 por mês. Para o plano de 11%, é fixo em R$ 166,98.
+Defina a alíquota (11% ou 20%) e o valor sobre o qual quer contribuir. Para o plano de 20%, o valor pode variar entre R$ 324,20 e R$ 1.695,11 por mês. Para o plano de 11%, é fixo em R$ 178,31.
 
 **Passo 3 — Emita a Guia da Previdência Social (GPS)**
 
@@ -131,6 +127,27 @@ Depois de alguns dias, acesse o Meu INSS e veja se a contribuição apareceu no 
 
 Se você atrasar o pagamento, pode pagar depois com juros e multa. O sistema calcula os acréscimos automaticamente na emissão da guia. Mas lembre-se: o mês atrasado só conta para carência e tempo de contribuição depois que for pago.
 
+## Códigos de complementação e erros no pagamento
+
+**Códigos de complementação**
+
+- **1907** — para quem teve 11% retido pela empresa e quer completar os 20% do plano integral
+- **1910** — para o MEI que quer reforçar a contribuição e melhorar o benefício
+
+O complemento é calculado sobre a diferença, com os acréscimos legais, e o mês passa a contar no plano integral depois do processamento.
+
+**Atraso no pagamento**
+
+A guia emitida com a data de pagamento correta já inclui multa de 0,33% ao dia (limitada a 20% do valor) e juros pela taxa Selic acumulada. Não existe “pagar sem multa” depois do vencimento.
+
+**Código ou valor errado**
+
+Código trocado pode fazer o pagamento ser processado no plano errado ou ficar retido sem vínculo. Confira o extrato CNIS; se o mês não aparecer ou aparecer no plano incorreto, peça reclassificação pelo 135. Valor a menor pode ser completado com uma guia da diferença; valor a maior pode ser compensado ou restituído.
+
+**Pagamento que não aparece no CNIS**
+
+Guarde o comprovante e aguarde até 30 dias. Se a contribuição não aparecer, ligue para o 135 e solicite o processamento manual com base no comprovante. Para entender o extrato em detalhe, veja [como consultar seu CNIS](/blog/como-consultar-seu-cnis/).
+
 <!-- ADSENSE MEIO -->
 
 ## Quais benefícios o autônomo tem direito ao contribuir para o INSS
@@ -139,13 +156,13 @@ Contribuir como autônomo não é só garantir a aposentadoria lá na frente. Vo
 
 **Aposentadoria por idade**
 
-Homens se aposentam aos 65 anos e mulheres aos 62, com pelo menos 15 anos de contribuição. O valor varia conforme o plano escolhido e seu histórico de contribuições.
+Homens se aposentam aos 65 anos e mulheres aos 62. Pela regra permanente, o homem precisa de 20 anos de contribuição e a mulher de 15. Quem já era segurado antes de 13/11/2019 pode se enquadrar na regra de 15 anos para ambos. O valor varia conforme o plano escolhido e seu histórico de contribuições.
 
-**Aposentadoria por tempo de contribuição (apenas plano de 20%)**
+**Aposentadoria por tempo de contribuição (regra de transição)**
 
-Homens com 35 anos de contribuição e mulheres com 30 anos, dentro das regras de transição vigentes. Esse benefício só está disponível para quem contribui com a alíquota de 20%.
+Homens com 35 anos de contribuição e mulheres com 30 anos, dentro das regras de transição. Esse benefício só existe para quem já era filiado ao INSS antes de 13/11/2019 — não é uma porta que se abre apenas pagando 20% hoje. Além disso, é preciso contribuir pela alíquota integral (ou complementar os 9% dos meses pagos a 11%, com juros).
 
-**Auxílio-doença (apenas plano de 20%)**
+**Auxílio-doença**
 
 Se você ficar doente ou sofrer um acidente que o impeça de trabalhar, pode pedir o auxílio-doença. Exige carência de 12 meses de contribuição. O valor é calculado com base na sua média de contribuições.
 
@@ -159,7 +176,7 @@ Se o autônomo falecer, os dependentes (cônjuge, filhos menores, pais) têm dir
 
 **Auxílio-reclusão**
 
-Se o autônomo for preso, os dependentes podem receber auxílio-reclusão. A última contribuição precisa ter sido no plano de 20%.
+Se o autônomo for preso em regime fechado, os dependentes podem receber auxílio-reclusão. O benefício vale para os dois planos, respeitada a carência e o limite de renda.
 
 **Reabilitação profissional**
 
@@ -180,24 +197,24 @@ Muita gente confunde esses três regimes. Vou deixar claro.
 - Quem é: trabalhador que exerce atividade remunerada por conta própria
 - É obrigado a contribuir? Sim, por exercer atividade remunerada
 - Alíquotas: 11% sobre o salário mínimo ou 20% sobre qualquer valor até o teto
-- Benefícios: depende da alíquota (20% dá todos os benefícios, 11% só aposentadoria por idade)
-- Valor mínimo: R$ 166,98 (11%) ou R$ 303,60 (20%)
+- Benefícios: depende da alíquota (20% permite benefício acima do mínimo; 11% limita ao piso e não conta para tempo de contribuição)
+- Valor mínimo: R$ 178,31 (11%) ou R$ 324,20 (20%)
 
 **MEI (Microempreendedor Individual)**
 
 - Quem é: autônomo formalizado com CNPJ, faturamento até R$ 81 mil/ano
 - É obrigado a contribuir? Sim, é obrigatório
-- Alíquota: 5% do salário mínimo (R$ 75,90) + R$ 5 de ISS + R$ 1 de ICMS
-- Benefícios: aposentadoria por idade (um salário mínimo), auxílio-doença, salário-maternidade, pensão por morte
+- Alíquota: 5% do salário mínimo (R$ 81,05) + R$ 1 de ICMS (comércio) ou R$ 5 de ISS (serviços), resultando em R$ 82,05 a R$ 87,05 no DAS
+- Benefícios: aposentadoria por idade (um salário mínimo), auxílio-doença, salário-maternidade, pensão por morte e auxílio-reclusão
 - Vantagem: emite notas fiscais, tem CNPJ, custa pouco
 
 **Contribuinte facultativo**
 
-- Quem é: pessoa sem atividade remunerada que contribui por vontade própria (dona de casa, estudante, desempregado)
+- Quem é: pessoa sem atividade remunerada que contribui por vontade própria (dona de casa, estudante, desempregado). Veja o [guia completo do contribuinte facultativo](/blog/contribuinte-facultativo-inss/)
 - É obrigado a contribuir? Não
 - Alíquotas: 5% (baixa renda), 11% sobre o salário mínimo ou 20% sobre qualquer valor até o teto
 - Benefícios: depende da alíquota
-- Valor mínimo: R$ 75,90 (plano de 5%, com CadÚnico)
+- Valor mínimo: R$ 81,05 (plano de 5%, com CadÚnico)
 
 **Qual escolher?**
 
@@ -214,7 +231,7 @@ Essa é a pergunta que todo autônomo faz. A resposta curta é: **sim, na maiori
 - **Proteção contra imprevistos**: um auxílio-doença pode ser a diferença entre passar aperto ou não se você ficar doente
 - **Futuro garantido**: a aposentadoria por idade chega para todo mundo que vive o bastante. Ter uma renda na velhice é essencial
 - **Proteção da família**: pensão por morte ampara seus dependentes se você falecer
-- **Custo baixo quando bem planejado**: R$ 166,98 por mês pelo plano de 11% é um valor acessível para a maioria
+- **Custo baixo quando bem planejado**: R$ 178,31 por mês pelo plano de 11% é um valor acessível para a maioria
 
 **Quando pode não valer a pena**
 
@@ -226,7 +243,7 @@ Essa é a pergunta que todo autônomo faz. A resposta curta é: **sim, na maiori
 
 Calcule quanto tempo falta para você se aposentar, quanto você vai pagar de contribuição até lá e quanto vai receber de benefício depois. Na maioria das situações, o retorno é muito superior ao investimento.
 
-Exemplo simples: contribuir por 15 anos pelo plano de 11% custa cerca de R$ 30.000 no total. Depois, você recebe um salário mínimo por mês pelo resto da vida. Se viver 20 anos após se aposentar, recebe R$ 364.000 (considerando o salário mínimo de 2026). O retorno é de mais de 10 vezes o valor investido.
+Exemplo simples: contribuir por 20 anos pelo plano de 11% custa cerca de R$ 42.794 no total (R$ 178,31 × 12 × 20). Depois, você recebe um salário mínimo por mês pelo resto da vida. Se viver 20 anos após se aposentar, recebe R$ 389.040 (20 anos × 12 × R$ 1.621, sem contar os reajustes anuais). O retorno é de mais de 9 vezes o valor investido. Para a mulher, a carência cai para 15 anos; para o homem que já era segurado antes da reforma, também.
 
 <!-- ADSENSE FINAL -->
 
@@ -248,7 +265,15 @@ Você perde a qualidade de segurado após 12 meses sem contribuir (o período de
 
 ### Autônomo pode se aposentar por tempo de contribuição?
 
-Sim, desde que contribua com a alíquota de 20%. O plano de 11% só dá direito à aposentadoria por idade. Se você quer somar tempo para uma regra de transição, precisa do plano integral.
+Só quem já era filiado ao INSS antes de 13/11/2019 ainda tem acesso às regras de transição da aposentadoria por tempo de contribuição. Para esse tempo contar, é preciso contribuir com 20% ou complementar com 9% (mais juros) os meses pagos a 11%. O plano de 11%, sozinho, não conta para tempo de contribuição.
+
+### Posso pagar a GPS pelo aplicativo do banco?
+
+Sim. A maioria dos bancos aceita a GPS pelo app, usando o código de barras, como qualquer boleto. Também dá para pagar em lotérica, agência ou correspondente bancário.
+
+### O que é a competência da guia?
+
+É o mês a que a contribuição se refere, não o mês do pagamento. A competência 05/2026, paga em junho, conta como maio. Pagar competência antiga é possível, com os acréscimos devidos.
 
 ### Como comprovar atividade de autônomo para o INSS?
 

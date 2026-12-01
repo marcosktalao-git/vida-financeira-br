@@ -13,7 +13,7 @@ affiliate_cta:
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
-Você fez um empréstimo de R$ 2.000, já pagou R$ 4.000 e ainda deve R$ 3.500. Parece absurdo? Pois é a realidade de milhares de brasileiros que caem na armadilha dos juros abusivos. O pior: muitos só percebem quando já pagaram mais que o dobro do que pegaram.
+Um empréstimo de R$ 2.000, R$ 4.000 já pagos e ainda R$ 3.500 em dívida. Parece absurdo? Pois é a realidade de milhares de brasileiros que caem na armadilha dos juros abusivos. O pior: muitos só percebem quando já pagaram mais que o dobro do que pegaram.
 
 Juros abusivos não são apenas "juros altos". Eles são taxas muito acima da média do mercado, muitas vezes disfarçadas em contratos cheios de letras miúdas. Eles aparecem no cartão de crédito rotativo, no cheque especial, em financeiras duvidosas e até em contratos de bancos tradicionais que se aproveitam da pressa ou desinformação do consumidor.
 

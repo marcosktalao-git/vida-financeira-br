@@ -13,7 +13,7 @@ affiliate_cta:
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
-Você abre o aplicativo do banco, digita um valor, e em 30 segundos aparece: "Empréstimo aprovado! R$ 500,00 em 12x de R$ 52,30." Parece pouco. Mas quanto você vai pagar no total? Qual a taxa de juros real? Tem seguro embutido? Se você não sabe responder, está assinando no escuro.
+Abrir o aplicativo do banco, digitar um valor e, em 30 segundos, ver: "Empréstimo aprovado! R$ 500,00 em 12x de R$ 52,30." Parece pouco. Mas quanto você vai pagar no total? Qual a taxa de juros real? Tem seguro embutido? Se você não sabe responder, está assinando no escuro.
 
 Simular um empréstimo não é só digitar um valor e ver a parcela. É comparar CET, identificar tarifas escondidas, testar prazos diferentes e entender o custo total. A diferença entre a simulação mais cara e a mais barata para o mesmo valor pode ultrapassar R$ 5.000 — e você só descobre isso se souber simular direito.
 
