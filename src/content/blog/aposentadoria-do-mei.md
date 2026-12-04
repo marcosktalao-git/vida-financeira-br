@@ -2,7 +2,7 @@
 title: "Aposentadoria do MEI em 2026: Como Funciona e o que Você Precisa Saber"
 description: "Entenda como funciona a aposentadoria do MEI em 2026, qual o valor do benefício, o que conta como tempo de contribuição e como garantir uma aposentadoria maior."
 pubDate: "2026-07-07"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-02"
 tags: ["MEI", "Aposentadoria", "INSS"]
 keywords: ["aposentadoria do mei", "mei conta para aposentadoria", "mei aposentadoria valor", "mei inss aposentadoria", "aposentadoria microempreendedor"]
 heroImage: "../../assets/aposentadoria-do-mei.jpg"
@@ -27,7 +27,7 @@ Sim, o MEI contribui para o INSS todos os meses através do DAS. Essa contribui�
 
 **Quanto vai para o INSS**
 
-Do total do DAS, R$ 81,05 (5% do salário mínimo) são destinados à Previdência Social. Esse valor é fixo, independentemente do seu faturamento mensal.
+Do total do DAS, [R$ 81,05 (5% do salário mínimo)](https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal) são destinados à Previdência Social. Esse valor é fixo, independentemente do seu faturamento mensal.
 
 Compare com outras formas de contribuição:
 
@@ -87,7 +87,7 @@ O MEI tem acesso a alguns tipos de aposentadoria, mas não a todos.
 
 **Aposentadoria por idade**
 
-É a principal forma de aposentadoria do MEI. Requisitos em 2026:
+É a principal forma de aposentadoria do MEI. [Requisitos em 2026](https://www.gov.br/inss/pt-br/noticias/o-que-voce-precisa-saber-sobre-a-aposentadoria-do-mei):
 
 - Homem: 65 anos de idade + 20 anos de contribuição na regra permanente (15 anos para quem já era segurado antes de 13/11/2019)
 - Mulher: 62 anos de idade + 15 anos de contribuição (180 meses)

@@ -2,7 +2,7 @@
 title: "Como Recorrer de Benefício Negado pelo INSS (Passo a Passo)"
 description: "Teve seu benefício do INSS negado? Veja o passo a passo para recorrer da decisão, os prazos, os motivos de indeferimento e quando buscar ajuda jurídica."
 pubDate: "2026-07-06"
-updatedDate: "2026-07-06"
+updatedDate: "2026-12-02"
 tags: ["Benefícios Sociais", "Recurso INSS"]
 keywords: ["beneficio negado inss", "como recorrer inss", "recurso inss negado", "beneficio inss indeferido", "recurso administrativo inss"]
 heroImage: "../../assets/como-recorrer-beneficio-negado-inss.jpg"
@@ -21,7 +21,7 @@ Neste guia, vou mostrar os motivos mais comuns de indeferimento, o passo a passo
 
 ## Qual o prazo para recorrer de um benefício negado pelo INSS
 
-**O prazo para entrar com recurso administrativo contra a negativa do INSS é de 30 dias corridos a contar da data em que você tomou ciência da decisão. O recurso é gratuito e pode ser protocolado diretamente pelo Meu INSS, sem advogado. Se o recurso for negado, ainda cabe ação judicial — sem prazo de prescrição para a maioria dos benefícios, mas o ideal é não demorar.**
+**O prazo para entrar com recurso administrativo contra a negativa do INSS é de [30 dias corridos](https://www.gov.br/inss/pt-br/direitos-e-deveres/recurso/recurso-administrativo-de-beneficio-previdenciario) a contar da data em que você tomou ciência da decisão. O recurso é gratuito e pode ser protocolado diretamente pelo Meu INSS, sem advogado. Se o recurso for negado, ainda cabe ação judicial — sem prazo de prescrição para a maioria dos benefícios, mas o ideal é não demorar.**
 
 O primeiro passo é ler a carta de indeferimento que o INSS enviou ou acessar a decisão no Meu INSS. Ela diz exatamente o motivo da negativa. É a partir dessa informação que você vai preparar seu recurso.
 
@@ -99,7 +99,7 @@ Você também pode protocolar presencialmente em uma **Agência da Previdência 
 
 ### Passo 4: Acompanhe o julgamento
 
-O recurso é analisado pelas **Juntas de Recursos do CRPS (Conselho de Recursos da Previdência Social)**. O prazo médio de julgamento varia de 3 a 6 meses, mas pode ser mais rápido ou mais lento dependendo da complexidade e da região.
+O recurso é analisado pelas **[Juntas de Recursos do CRPS (Conselho de Recursos da Previdência Social)](https://www.gov.br/inss/pt-br/direitos-e-deveres/recurso/duvidas-frequentes)**. O prazo médio de julgamento varia de 3 a 6 meses, mas pode ser mais rápido ou mais lento dependendo da complexidade e da região.
 
 Você acompanha tudo pelo Meu INSS, em "Meus Pedidos" > "Recursos".
 

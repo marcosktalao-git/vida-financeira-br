@@ -2,7 +2,7 @@
 title: "Auxílio-Doença INSS: Como Solicitar e Quem Tem Direito"
 description: "Saiba como funciona o auxílio-doença do INSS, quem pode solicitar, a documentação necessária e os erros mais comuns que levam ao indeferimento."
 pubDate: "2026-07-03"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-02"
 tags: ["Benefícios Sociais", "Auxílio-Doença"]
 keywords: ["auxilio doenca inss", "como solicitar auxilio doenca", "auxilio doenca quem tem direito", "pericia inss auxilio doenca"]
 heroImage: "../../assets/auxilio-doenca-inss.jpg"
@@ -21,7 +21,7 @@ Neste guia, vou explicar quem pode solicitar, como funciona a perícia médica, 
 
 ## Quem tem direito ao auxílio-doença do INSS
 
-**O auxílio-doença (hoje chamado de auxílio por incapacidade temporária) é um benefício pago pelo INSS ao trabalhador que fica temporariamente incapaz de exercer sua atividade habitual por mais de 15 dias consecutivos. Para ter direito, é preciso ter qualidade de segurado, cumprir a carência de 12 contribuições mensais e comprovar a incapacidade por meio de perícia médica.**
+**O auxílio-doença (hoje chamado de auxílio por incapacidade temporária) é um benefício pago pelo INSS ao trabalhador que fica temporariamente incapaz de exercer sua atividade habitual por mais de 15 dias consecutivos. Para ter direito, é preciso ter qualidade de segurado, cumprir a [carência de 12 contribuições mensais](https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-por-incapacidade/auxilio-por-incapacidade-temporaria) e comprovar a incapacidade por meio de perícia médica.**
 
 Não confunda: não é qualquer problema de saúde que dá direito. Precisa ser uma incapacidade que impeça você de fazer o seu trabalho específico. Um digitador com tendinite pode ter direito. Um pedreiro com a mesma tendinite, talvez não — depende de como a doença afeta sua função.
 
@@ -179,7 +179,7 @@ No formulário do Meu INSS, existem opções diferentes: auxílio-doença previd
 
 ### Qual o valor do auxílio-doença?
 
-O valor do auxílio-doença é **91% da média de todos os seus salários de contribuição** desde julho de 1994. O cálculo considera 100% dos salários (diferente da aposentadoria, que descarta os 20% menores). O valor não pode ser menor que 1 salário mínimo nem maior que o teto do INSS (R$ 8.475,55 em 2026).
+O valor do auxílio-doença é **[91% da média de todos os seus salários de contribuição](https://www.gov.br/inss/pt-br/noticias/como-e-calculado-o-auxilio-por-incapacidade-temporaria)** desde julho de 1994. O cálculo considera 100% dos salários (diferente da aposentadoria, que descarta os 20% menores). O valor não pode ser menor que 1 salário mínimo nem maior que o teto do INSS (R$ 8.475,55 em 2026).
 
 ### Quanto tempo dura o auxílio-doença?
 

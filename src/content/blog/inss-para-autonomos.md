@@ -2,7 +2,7 @@
 title: "INSS para Autônomos em 2026: Como Funciona e Como Contribuir"
 description: "Entenda como funciona o INSS para trabalhadores autônomos em 2026, quais alíquotas pagar, como contribuir e quais benefícios você tem direito."
 pubDate: "2026-06-30"
-updatedDate: "2026-11-30"
+updatedDate: "2026-12-02"
 tags: ["INSS", "Autônomo", "Previdência Social"]
 keywords: ["inss para autonomos", "contribuição autonomo inss", "autonomo inss 2026", "como pagar inss autonomo", "aliquota inss autonomo"]
 heroImage: "../../assets/inss-para-autonomos.jpg"
@@ -50,7 +50,7 @@ O autônomo pode escolher entre duas alíquotas principais.
 
 **Plano de 20% (alíquota integral)**
 
-Você contribui com 20% sobre o valor que escolher, entre o salário mínimo (R$ 1.621 em 2026) e o teto do INSS (R$ 8.475,55).
+Você contribui com [20%](https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/contribuicao-dos-segurados-facultativo-e-contribuinte-individual) sobre o valor que escolher, entre o salário mínimo (R$ 1.621 em 2026) e o teto do INSS (R$ 8.475,55).
 
 - Valor mínimo: R$ 324,20 por mês
 - Valor máximo: R$ 1.695,11 por mês
@@ -59,7 +59,7 @@ Esse plano garante acesso a **todos os benefícios** do INSS: aposentadoria por 
 
 **Plano de 11% (alíquota reduzida)**
 
-Você contribui com 11% sobre o salário mínimo. O valor é fixo.
+Você contribui com [11% sobre o salário mínimo](https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal). O valor é fixo.
 
 - Valor: R$ 178,31 por mês
 
