@@ -78,6 +78,23 @@ import { SITE_TITLE } from '../consts';
 						placeholder="seu@email.com"
 					/>
 				</div>
+				<div class="flex items-start gap-3 text-left">
+					<input
+						type="checkbox"
+						id="consentimento"
+						name="consentimento_lgpd"
+						value="sim"
+						required
+						class="mt-1 h-4 w-4 shrink-0 rounded border-border accent-accent"
+					/>
+					<label for="consentimento" class="text-xs text-muted">
+						Li e aceito a
+						<a href="/politica-de-privacidade/" class="text-accent underline underline-offset-2"
+							>Política de Privacidade</a
+						>
+						e o uso dos meus dados para receber o guia.
+					</label>
+				</div>
 				<button
 					id="lead-form-submit"
 					type="submit"

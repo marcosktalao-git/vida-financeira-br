@@ -1,7 +1,7 @@
 ---
 import type { ImageMetadata } from 'astro';
 import FallbackImage from '../assets/blog-placeholder-1.jpg';
-import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import { SITE_AUTHOR, SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 import {
 	absoluteUrl,
 	buildArticleJsonLd,
@@ -58,7 +58,9 @@ if (type === 'article' && article) {
 			canonicalUrl,
 			pubDate: article.pubDate,
 			updatedDate: article.updatedDate,
+			author: SITE_AUTHOR,
 			authorUrl,
+			site: Astro.site,
 		}),
 	);
 }

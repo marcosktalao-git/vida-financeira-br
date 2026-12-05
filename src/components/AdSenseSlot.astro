@@ -33,7 +33,16 @@ const showAd = adsenseEnabled && adsenseClient && slots[position];
 			data-full-width-responsive="true"
 		></ins>
 		<script is:inline>
-			(adsbygoogle = window.adsbygoogle || []).push({});
+			(function () {
+				try {
+					var raw = localStorage.getItem('vf_cookie_consent');
+					var consent = raw ? JSON.parse(raw) : null;
+					if (!consent || !consent.ads) return;
+				} catch (e) {
+					return;
+				}
+				(adsbygoogle = window.adsbygoogle || []).push({});
+			})();
 		</script>
 	</div>
 ) : null}

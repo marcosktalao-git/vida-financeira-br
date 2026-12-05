@@ -29,11 +29,6 @@ import { SITE_TITLE } from '../consts';
 				</p>
 			</div>
 
-			<!--
-				Formulário estático — para receber mensagens de verdade, conecte a um serviço como
-				Formspree, Basin ou Netlify Forms. Exemplo com Formspree:
-				action="https://formspree.io/f/xjywrlzw"
-			-->
 			<form
 				class="space-y-5 rounded-xl border border-border bg-bg-card p-6 sm:p-8"
 				method="POST"
@@ -71,6 +66,23 @@ import { SITE_TITLE } from '../consts';
 						class="w-full resize-y rounded-lg border border-border bg-bg-elevated px-4 py-2.5 text-fg outline-none transition-colors focus:border-accent"
 						placeholder="Como posso ajudar?"
 					></textarea>
+				</div>
+				<div class="flex items-start gap-3">
+					<input
+						type="checkbox"
+						id="consentimento"
+						name="consentimento_lgpd"
+						value="sim"
+						required
+						class="mt-1 h-4 w-4 shrink-0 rounded border-border accent-accent"
+					/>
+					<label for="consentimento" class="text-sm text-muted">
+						Li e aceito a
+						<a href="/politica-de-privacidade/" class="text-accent underline underline-offset-2"
+							>Política de Privacidade</a
+						>
+						e o uso dos meus dados para responder a esta mensagem.
+					</label>
 				</div>
 				<button
 					type="submit"

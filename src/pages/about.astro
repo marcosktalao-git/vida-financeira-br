@@ -1,6 +1,14 @@
-﻿---
+---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { SITE_TITLE } from '../consts';
+import { SITE_AUTHOR, SITE_AUTHOR_URL, SITE_TITLE } from '../consts';
+import { buildPersonJsonLd } from '../utils/seo';
+
+const personJsonLd = buildPersonJsonLd({
+	name: SITE_AUTHOR,
+	url: new URL(SITE_AUTHOR_URL, Astro.site ?? Astro.url).href,
+	description:
+		'Editor e criador independente do Vida Financeira BR, focado em explicar INSS, MEI e finanças práticas sem economês.',
+});
 ---
 <BaseLayout
 	title={`Sobre | ${SITE_TITLE}`}
@@ -13,7 +21,7 @@ import { SITE_TITLE } from '../consts';
 		</header>
 		<div class="prose-custom space-y-6 text-muted">
 			<p class="text-lg leading-relaxed text-fg">
-				Meu nome é Marcos, e eu criei o Vida Financeira BR depois de ver de perto quanta gente
+				Meu nome é Marcos Oliveira, e eu criei o Vida Financeira BR depois de ver de perto quanta gente
 				próxima de mim — família, amigos, colegas de trabalho — se perdia tentando entender
 				regras de INSS, MEI e organização financeira que deveriam ser simples, mas são
 				explicadas de um jeito cheio de juridiquês.
@@ -60,4 +68,5 @@ import { SITE_TITLE } from '../consts';
 			</p>
 		</div>
 	</section>
+	<script type="application/ld+json" set:html={JSON.stringify(personJsonLd)} />
 </BaseLayout>

@@ -1,0 +1,159 @@
+---
+// Banner de consentimento LGPD. Guarda a escolha em localStorage e permite
+// reabrir as preferências pelo botão "Gerenciar cookies" no rodapé.
+---
+
+<div
+	id="cookie-consent"
+	class="fixed inset-x-0 bottom-0 z-50 hidden p-4 sm:p-6"
+	role="dialog"
+	aria-modal="false"
+	aria-label="Preferências de cookies"
+>
+	<div class="mx-auto max-w-3xl rounded-xl border border-border bg-bg-elevated p-5 shadow-xl">
+		<p class="font-serif text-lg font-semibold text-fg">Sua privacidade</p>
+		<p class="mt-2 text-sm leading-relaxed text-muted">
+			Usamos cookies essenciais para o site funcionar e, com o seu consentimento, cookies de
+			medição e publicidade. Saiba mais na
+			<a href="/politica-de-cookies/" class="text-accent underline underline-offset-2"
+				>Política de Cookies</a
+			>.
+		</p>
+
+		<div
+			id="cookie-consent-preferences"
+			class="mt-4 hidden space-y-3 rounded-lg border border-border-subtle bg-bg-card p-4"
+		>
+			<label class="flex items-start gap-3 text-sm text-muted">
+				<input type="checkbox" checked disabled class="mt-1" />
+				<span><strong class="text-fg">Essenciais</strong> — necessários, sempre ativos.</span>
+			</label>
+			<label class="flex items-start gap-3 text-sm text-muted">
+				<input type="checkbox" data-consent="analytics" class="mt-1" />
+				<span><strong class="text-fg">Medição</strong> — ajudam a melhorar o conteúdo.</span>
+			</label>
+			<label class="flex items-start gap-3 text-sm text-muted">
+				<input type="checkbox" data-consent="ads" class="mt-1" />
+				<span><strong class="text-fg">Publicidade</strong> — exibem e medem anúncios.</span>
+			</label>
+		</div>
+
+		<div class="mt-4 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:justify-end">
+			<button
+				type="button"
+				data-consent-action="preferences"
+				class="rounded-lg border border-border px-4 py-2 text-sm font-medium text-muted transition-colors hover:text-fg"
+			>
+				Preferências
+			</button>
+			<button
+				type="button"
+				data-consent-action="reject"
+				class="rounded-lg border border-border px-4 py-2 text-sm font-medium text-muted transition-colors hover:text-fg"
+			>
+				Recusar não essenciais
+			</button>
+			<button
+				type="button"
+				data-consent-action="accept"
+				class="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-bg transition-colors hover:bg-accent-hover"
+			>
+				Aceitar todos
+			</button>
+			<button
+				type="button"
+				data-consent-action="save"
+				class="hidden rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-bg transition-colors hover:bg-accent-hover"
+			>
+				Salvar preferências
+			</button>
+		</div>
+	</div>
+</div>
+
+<script>
+	const STORAGE_KEY = 'vf_cookie_consent';
+
+	interface Consent {
+		necessary: true;
+		analytics: boolean;
+		ads: boolean;
+		ts: number;
+	}
+
+	const banner = document.getElementById('cookie-consent');
+	const panel = document.getElementById('cookie-consent-preferences');
+	const preferencesBtn = document.querySelector<HTMLButtonElement>(
+		'[data-consent-action="preferences"]',
+	);
+	const saveBtn = document.querySelector<HTMLButtonElement>('[data-consent-action="save"]');
+	const checkboxes = document.querySelectorAll<HTMLInputElement>('[data-consent]');
+
+	function readConsent(): Consent | null {
+		try {
+			return JSON.parse(localStorage.getItem(STORAGE_KEY) ?? 'null');
+		} catch {
+			return null;
+		}
+	}
+
+	function saveConsent(consent: Consent) {
+		localStorage.setItem(STORAGE_KEY, JSON.stringify(consent));
+		window.dispatchEvent(new CustomEvent('vf:consent', { detail: consent }));
+		banner?.classList.add('hidden');
+	}
+
+	function openBanner(withPreferences: boolean) {
+		if (!banner) return;
+		banner.classList.remove('hidden');
+		if (withPreferences) {
+			panel?.classList.remove('hidden');
+			saveBtn?.classList.remove('hidden');
+			preferencesBtn?.classList.add('hidden');
+		}
+	}
+
+	function syncCheckboxes(consent: Consent | null) {
+		checkboxes.forEach((input) => {
+			const key = input.dataset.consent as 'analytics' | 'ads' | undefined;
+			if (key) input.checked = Boolean(consent?.[key]);
+		});
+	}
+
+	document.querySelectorAll('[data-consent-action]').forEach((el) => {
+		el.addEventListener('click', () => {
+			const action = (el as HTMLElement).dataset.consentAction;
+			if (action === 'accept') {
+				saveConsent({ necessary: true, analytics: true, ads: true, ts: Date.now() });
+			} else if (action === 'reject') {
+				saveConsent({ necessary: true, analytics: false, ads: false, ts: Date.now() });
+			} else if (action === 'preferences') {
+				openBanner(true);
+			} else if (action === 'save') {
+				saveConsent({
+					necessary: true,
+					analytics: Boolean(
+						document.querySelector<HTMLInputElement>('[data-consent="analytics"]')?.checked,
+					),
+					ads: Boolean(document.querySelector<HTMLInputElement>('[data-consent="ads"]')?.checked),
+					ts: Date.now(),
+				});
+			}
+		});
+	});
+
+	document.addEventListener('click', (event) => {
+		const trigger = (event.target as Element | null)?.closest('[data-cookie-manage]');
+		if (!trigger) return;
+		event.preventDefault();
+		syncCheckboxes(readConsent());
+		openBanner(true);
+	});
+
+	const stored = readConsent();
+	if (!stored) {
+		openBanner(false);
+	} else {
+		window.dispatchEvent(new CustomEvent('vf:consent', { detail: stored }));
+	}
+</script>

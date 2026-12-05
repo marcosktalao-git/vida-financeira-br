@@ -4,7 +4,9 @@
 export const SITE_TITLE = 'Vida Financeira BR';
 export const SITE_DESCRIPTION =
 	'Aprenda sobre INSS, aposentadoria, MEI, cartões, bancos digitais e organização financeira de forma simples e prática.';
-export const SITE_AUTHOR = 'Vida Financeira BR';
+export const SITE_AUTHOR = 'Marcos Oliveira';
+export const SITE_AUTHOR_URL = '/about/';
+export const SITE_LOGO = '/logo.png';
 
 export const NAV_LINKS = [
 	{ href: '/', label: 'Home' },

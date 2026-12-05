@@ -6,7 +6,7 @@ import AffiliateCTA from '../components/AffiliateCTA.astro';
 import EbookBanner from '../components/EbookBanner.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import BaseLayout from './BaseLayout.astro';
-import { CATEGORIES, SITE_TITLE, tagToSlug } from '../consts';
+import { CATEGORIES, SITE_AUTHOR, SITE_TITLE, tagToSlug } from '../consts';
 import type { FaqItem } from '../utils/seo';
 
 interface Props extends CollectionEntry<'blog'>['data'] {
@@ -74,6 +74,10 @@ class="rounded-full bg-accent-subtle px-3 py-1 text-xs font-medium text-accent n
 			</h1>
 			<p class="mt-4 text-lg leading-relaxed text-muted">{description}</p>
 			<div class="mt-6 flex flex-wrap items-center justify-center gap-3 text-sm text-subtle">
+				<span>
+					Por <a href="/about/" class="font-medium text-muted no-underline hover:text-accent">{SITE_AUTHOR}</a>
+				</span>
+				<span>·</span>
 				<FormattedDate date={pubDate} />
 				{
 					updatedDate && (
@@ -101,6 +105,12 @@ class="rounded-full bg-accent-subtle px-3 py-1 text-xs font-medium text-accent n
 				</div>
 			)
 		}
+
+		<p class="mx-auto mt-6 max-w-3xl rounded-lg border border-border-subtle bg-bg-card/60 px-4 py-3 text-xs leading-relaxed text-subtle">
+			<strong class="font-semibold text-muted">Conteúdo educativo.</strong> Este artigo não substitui a
+			orientação de um contador, advogado ou consultor financeiro. Confira sempre as regras e fontes
+			oficiais para o seu caso.
+		</p>
 
 		<div class="mx-auto mt-10 max-w-3xl">
 			<AdSenseSlot position="header" />

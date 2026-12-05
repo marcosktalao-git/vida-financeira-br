@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_TITLE } from '../consts';
+---
+
+<BaseLayout
+  title={`Política de Cookies | ${SITE_TITLE}`}
+  description="Saiba quais cookies o Vida Financeira BR utiliza, para que servem e como gerenciar suas preferências de consentimento."
+>
+  <section class="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+    <header class="mb-12">
+      <p class="text-sm font-semibold tracking-widest text-accent uppercase">Legal</p>
+      <h1 class="mt-3 font-serif text-3xl font-semibold text-fg sm:text-4xl">Política de Cookies</h1>
+      <p class="mt-4 text-lg text-muted">Última atualização: dezembro de 2026</p>
+    </header>
+
+    <div class="space-y-8 text-muted">
+
+      <div>
+        <h2 class="font-serif text-xl font-semibold text-fg mb-3">1. O que são cookies</h2>
+        <p>Cookies são pequenos arquivos de texto armazenados no seu navegador quando você visita um site. Eles ajudam o site a funcionar e, quando autorizado, a medir audiência e exibir publicidade.</p>
+      </div>
+
+      <div>
+        <h2 class="font-serif text-xl font-semibold text-fg mb-3">2. Categorias de cookies que usamos</h2>
+        <ul class="mt-3 list-disc pl-6 space-y-2">
+          <li><strong>Essenciais:</strong> necessários para o funcionamento do site e para guardar suas preferências de consentimento. Não podem ser desativados.</li>
+          <li><strong>Medição:</strong> ajudam a entender como os leitores usam o site, para melhorar o conteúdo. Só são ativados com o seu consentimento.</li>
+          <li><strong>Publicidade:</strong> permitem exibir e medir anúncios, incluindo do Google AdSense. Só são ativados com o seu consentimento.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="font-serif text-xl font-semibold text-fg mb-3">3. Consentimento e gerenciamento</h2>
+        <p>No primeiro acesso, um banner permite aceitar todos os cookies, recusar os não essenciais ou escolher preferências por categoria. Sua escolha fica salva no armazenamento local do navegador (<em>localStorage</em>).</p>
+        <p class="mt-3">Você pode revisar ou alterar sua escolha a qualquer momento clicando em <strong>Gerenciar cookies</strong> no rodapé do site.</p>
+      </div>
+
+      <div>
+        <h2 class="font-serif text-xl font-semibold text-fg mb-3">4. Cookies de terceiros</h2>
+        <p>Alguns serviços usados pelo site podem definir cookies próprios:</p>
+        <ul class="mt-3 list-disc pl-6 space-y-2">
+          <li><strong>Formspree:</strong> processa o envio dos formulários de contato e de captura do guia.</li>
+          <li><strong>Google AdSense:</strong> quando ativado e autorizado, pode usar cookies para exibir e medir anúncios.</li>
+        </ul>
+        <p class="mt-3">Consulte também a <a href="/politica-de-privacidade/" class="text-accent hover:underline">Política de Privacidade</a> para saber como tratamos dados pessoais.</p>
+      </div>
+
+      <div>
+        <h2 class="font-serif text-xl font-semibold text-fg mb-3">5. Como desativar cookies no navegador</h2>
+        <p>Você pode configurar seu navegador para bloquear ou apagar cookies. Isso pode afetar o funcionamento de algumas partes do site e não impede cookies já gravados por terceiros antes da alteração.</p>
+      </div>
+
+      <div>
+        <h2 class="font-serif text-xl font-semibold text-fg mb-3">6. Alterações e contato</h2>
+        <p>Esta política pode ser atualizada periodicamente. Dúvidas? Escreva para <a href="mailto:contato@vidafinanceirabr.com.br" class="text-accent hover:underline">contato@vidafinanceirabr.com.br</a>.</p>
+      </div>
+
+    </div>
+  </section>
+</BaseLayout>
