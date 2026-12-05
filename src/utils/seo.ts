@@ -1,5 +1,5 @@
 import type { ImageMetadata } from 'astro';
-import { SITE_AUTHOR, SITE_TITLE } from '../consts';
+import { SITE_AUTHOR, SITE_LOGO, SITE_TITLE } from '../consts';
 
 export type SeoType = 'website' | 'article';
 
@@ -36,6 +36,7 @@ export function buildArticleJsonLd(options: {
 	updatedDate?: Date;
 	author?: string;
 	authorUrl?: string;
+	site?: URL | string;
 }) {
 	const {
 		title,
@@ -46,7 +47,11 @@ export function buildArticleJsonLd(options: {
 		updatedDate,
 		author = SITE_AUTHOR,
 		authorUrl,
+		site,
 	} = options;
+
+	const publisherUrl = site ? absoluteUrl('/', site) : undefined;
+	const logoUrl = absoluteUrl(SITE_LOGO, site);
 
 	return {
 		'@context': 'https://schema.org',
@@ -64,11 +69,32 @@ export function buildArticleJsonLd(options: {
 		publisher: {
 			'@type': 'Organization',
 			name: SITE_TITLE,
+			...(publisherUrl ? { url: publisherUrl } : {}),
+			logo: {
+				'@type': 'ImageObject',
+				url: logoUrl,
+				width: 512,
+				height: 512,
+			},
 		},
 		mainEntityOfPage: {
 			'@type': 'WebPage',
 			'@id': canonicalUrl,
 		},
+	};
+}
+
+export function buildPersonJsonLd(options: {
+	name: string;
+	url?: string;
+	description?: string;
+}) {
+	return {
+		'@context': 'https://schema.org',
+		'@type': 'Person',
+		name: options.name,
+		...(options.url ? { url: options.url } : {}),
+		...(options.description ? { description: options.description } : {}),
 	};
 }
 
