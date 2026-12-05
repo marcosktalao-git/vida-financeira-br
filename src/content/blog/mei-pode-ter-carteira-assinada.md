@@ -1,15 +1,15 @@
-﻿---
+---
 title: "MEI pode ter carteira assinada ao mesmo tempo?"
 description: "Sim, pode. Entenda as regras de ter MEI com carteira assinada em 2026: INSS duplo, imposto de renda, FGTS, seguro-desemprego e os riscos que ninguém te conta."
 pubDate: "2026-09-28"
-updatedDate: "2026-09-28"
-tags: ["MEI", "CLT", "Renda Extra"]
+updatedDate: "2026-12-05"
+tags: ["MEI", "Finanças Familiares"]
 keywords: ["mei com carteira assinada", "posso ter mei e trabalhar de carteira assinada", "mei e clt ao mesmo tempo", "clt pode ter mei", "renda extra com mei", "mei sem sair do emprego"]
 heroImage: "../../assets/mei-pode-ter-carteira-assinada.jpg"
 affiliate_cta:
-  title: "CLT e MEI ao mesmo tempo: faça as duas contribuições trabalharem a seu favor"
-  description: "Consultoria previdenciária para quem tem carteira assinada e CNPJ. Aprenda a somar os períodos, escolher o melhor benefício e evitar surpresas na hora de pedir o INSS."
-  buttonText: "Quero revisar minha previdência"
+  title: "CLT e MEI ao mesmo tempo? Organize suas duas rendas no mês"
+  description: "O Manual do Dinheiro mostra como controlar salário e faturamento sem misturar contas, fugir de dívidas e montar sua reserva."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
@@ -44,9 +44,9 @@ Ou seja: a sua carteira assinada não some, não é cancelada e não precisa ser
 
 A maior parte da confusão vem da palavra "MEI" ser usada como se fosse um tipo de emprego. Não é.
 
-**Carteira assinada (CLT)** significa que você tem um empregador: ele dirige sua jornada, paga seu salário, recolhe seu INSS, deposita seu FGTS, paga seu 13º e suas férias. Você é empregado.
+**Carteira assinada (CLT)** significa que você tem um empregador: ele dirige sua rotina de trabalho, paga seu salário, recolhe seu INSS, deposita seu FGTS, paga seu 13º e suas férias. Você é empregado.
 
-**MEI** significa que você é o próprio empresário trabalhando por conta própria: tem CNPJ, emite nota, paga um DAS fixo por mês e responde pelo próprio negócio. Não tem chefe, não tem jornada imposta, não tem FGTS e não tem 13º do MEI.
+**MEI** significa que você é o próprio empresário trabalhando por conta própria: tem CNPJ, emite nota, paga um DAS fixo por mês e responde pelo próprio negócio. Não tem chefe, não tem horário imposto, não tem FGTS e não tem 13º do MEI.
 
 Por isso a pergunta "posso ter duas carteiras assinadas?" não descreve bem o que acontece. O que você terá é **um vínculo empregatício + um CNPJ próprio**. São dois regimes que convivem, um ao lado do outro, sem se atropelar.
 
@@ -58,7 +58,7 @@ Por isso a pergunta "posso ter duas carteiras assinadas?" não descreve bem o qu
 | 13º e férias | Sim | Não |
 | Seguro-desemprego | Sim (com requisitos) | Pode ser negado se o CNPJ estiver ativo |
 | Limite de faturamento | Não tem | R$ 81.000 por ano |
-| Obrigações | Ficar dentro da jornada e das normas internas | DAS todo dia 20 + DASN-SIMEI em maio |
+| Obrigações | Ficar dentro do expediente e das normas internas | DAS todo dia 20 + DASN-SIMEI em maio |
 
 Ou seja: o MEI não substitui seu emprego nem acrescenta os mesmos direitos. Ele abre uma segunda fonte de renda com regras próprias.
 
@@ -163,13 +163,13 @@ O critério não é o horário: é se a sua atividade compete, usa informação 
 
 ### 2. Prestar serviço como MEI para o próprio empregador
 
-Essa é a pegadinha mais cara. Se você continua fazendo a mesma função, com a mesma jornada, na mesma equipe — só que agora "faturando" pelo CNPJ —, a Justiça do Trabalho pode reconhecer vínculo de emprego, com multas para a empresa e, para você, a perda de todos os direitos trabalhistas daquele período (FGTS, férias, 13º, horas extras).
+Essa é a pegadinha mais cara. Se você continua fazendo a mesma função, com o mesmo horário de trabalho, na mesma equipe — só que agora "faturando" pelo CNPJ —, a Justiça do Trabalho pode reconhecer vínculo de emprego, com multas para a empresa e, para você, a perda de todos os direitos trabalhistas daquele período (FGTS, férias, 13º, horas extras).
 
 É o que se chama de pejotização forçada. E o risco não é só da empresa: se o objetivo for burlar encargos, quem participa também responde.
 
 Prestar serviço como MEI para o seu empregador **pode** ser legítimo — desde que seja uma atividade diferente da sua função contratual, com autonomia real, outros clientes e preço de mercado. Na dúvida, converse com o RH ou peça orientação de um advogado trabalhista antes de emitir a primeira nota.
 
-### 3. Sobreposição de jornada
+### 3. Sobreposição de horários
 
 Não é proibido trabalhar mais horas fora do expediente. Mas o seu contrato de trabalho e as normas internas continuam valendo: faltar, chegar atrasado ou entregar menos por causa do negócio paralelo é problema disciplinar, e em casos extremos pode configurar abandono de emprego.
 
@@ -190,7 +190,7 @@ Por isso a ordem das verificações importa:
 1. Compatibilidade da atividade com o seu contrato
 2. Ausência de conflito com o ramo do empregador
 3. Nenhum uso de bem, informação ou cliente da empresa
-4. Cumprimento normal da sua jornada
+4. Cumprimento normal do seu expediente
 
 Feito isso, a descoberta do CNPJ raramente muda qualquer coisa. Na prática, muita gente nem comenta — e comenta quando faz sentido, como quando o negócio cresce e passa a exigir disponibilidade.
 
@@ -235,13 +235,11 @@ Nesses casos, o caminho pode ser outro regime (ME, Simples com sócios), uma con
 
 <!-- ADSENSE FINAL -->
 
-<!-- AFILIADO: consultoria previdenciaria -->
-
 ## Perguntas frequentes sobre MEI com carteira assinada
 
 ### Posso abrir um MEI sem pedir demissão do meu emprego CLT?
 
-Sim — e não é preciso esperar um dos dois acabar. O CNPJ é emitido em minutos pelo Portal do Empreendedor e não altera, suspende nem condiciona o seu contrato de trabalho: jornada, salário, reajuste e benefícios seguem como estão. O que muda do seu lado é a organização: uma conta separada, um DAS todo dia 20 e a compatibilidade da atividade com o que você já faz na empresa.
+Sim — e não é preciso esperar um dos dois acabar. O CNPJ é emitido em minutos pelo Portal do Empreendedor e não altera, suspende nem condiciona o seu contrato de trabalho: horário de trabalho, salário, reajuste e benefícios seguem como estão. O que muda do seu lado é a organização: uma conta separada, um DAS todo dia 20 e a compatibilidade da atividade com o que você já faz na empresa.
 
 ### Preciso avisar o meu empregador que abri um MEI?
 
@@ -261,7 +259,7 @@ Pode influenciar, mas não decide sozinho. O benefício é analisado caso a caso
 
 ### Posso abrir MEI para prestar serviço para a minha própria empresa?
 
-Só se a atividade for realmente diferente da sua função contratual, com autonomia e outros clientes. Prestar o mesmo serviço, na mesma jornada, com subordinação, é pejotização — pode gerar reconhecimento de vínculo empregatício e autuação trabalhista.
+Só se a atividade for realmente diferente da sua função contratual, com autonomia e outros clientes. Prestar o mesmo serviço, no mesmo horário, com subordinação, é pejotização — pode gerar reconhecimento de vínculo empregatício e autuação trabalhista.
 
 ### Qual o limite de faturamento do MEI em 2026?
 

@@ -1,15 +1,15 @@
 ---
-title: "Como Encerrar um MEI em 2026: Passo a Passo para Fechar Sem Dívidas"
+title: "Como Encerrar um MEI em 2026: Guia Para Fechar Sem Dívidas"
 description: "Aprenda como encerrar um MEI em 2026 de forma correta, evite multas, regularize pendências e feche o CNPJ sem deixar dívidas na Receita Federal."
 pubDate: "2026-07-10"
-updatedDate: "2026-07-10"
-tags: ["MEI", "Encerramento", "Empreendedorismo"]
+updatedDate: "2026-12-05"
+tags: ["MEI", "Finanças Familiares"]
 keywords: ["como encerrar um mei", "fechar mei", "cancelar mei", "encerrar cnpj mei", "baixa mei 2026"]
 heroImage: "../../assets/como-encerrar-um-mei.jpg"
 affiliate_cta:
-  title: "Antes de fechar o MEI, veja se não vale continuar"
-  description: "Conta PJ gratuita sem mensalidade pode ser o que faltava para o seu MEI se tornar viável. Compare antes de encerrar."
-  buttonText: "Abrir conta PJ grátis"
+  title: "Feche o MEI com as finanças organizadas"
+  description: "O Manual do Dinheiro reúne orientações práticas para quitar pendências, organizar as contas e planejar o próximo passo depois do encerramento."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
@@ -27,7 +27,7 @@ Nem sempre encerrar o MEI é a melhor decisão. Mas em alguns casos, faz sentido
 
 **Você parou de trabalhar por conta própria**
 
-Se você arrumou um emprego CLT e não pretende mais trabalhar como autônomo, pode encerrar o MEI. Mas avalie antes: manter o MEI ativo custa de R$ 71,60 a R$ 76,60 mensais (dependendo da atividade) e mantém seus direitos previdenciários ativos. Muita gente mantém o MEI mesmo tendo emprego CLT.
+Se você arrumou um emprego CLT e não pretende mais trabalhar como autônomo, pode encerrar o MEI. Mas avalie antes: manter o MEI ativo custa de R$ 82,05 a R$ 87,05 mensais (dependendo da atividade) e mantém seus direitos previdenciários ativos. Muita gente mantém o MEI mesmo tendo emprego CLT.
 
 **O faturamento ultrapassou o teto**
 
@@ -68,7 +68,7 @@ Pague todos os boletos de DAS em aberto. Se você tem meses atrasados, pode paga
 
 **Declaração anual (DASN-SIMEI)**
 
-Entregue todas as declarações anuais pendentes. Se você não declarou anos anteriores, ainda dá tempo. A multa por atraso é de R$ 50 por ano.
+Entregue todas as declarações anuais pendentes. Se você não declarou anos anteriores, ainda dá tempo. A multa por atraso é de no mínimo R$ 50,00 (2% ao mês sobre o valor declarado, até o limite de 20%), com redução de 50% — para R$ 25,00 — se a declaração for entregue espontaneamente antes de qualquer notificação da Receita.
 
 **Verifique seu extrato**
 
@@ -91,14 +91,14 @@ Você pode parcelar o DAS em atraso em até 60 vezes. O valor mínimo da parcela
 
 **E a declaração anual de anos anteriores?**
 
-Muitos MEIs não sabem, mas a declaração anual é obrigatória mesmo que você não tenha faturado nada. Se você não declarou, regularize antes de encerrar. A multa é pequena (R$ 50) e pode ser paga junto com o parcelamento.
+Muitos MEIs não sabem, mas a declaração anual é obrigatória mesmo que você não tenha faturado nada. Se você não declarou, regularize antes de encerrar pela página da [Declaração Anual de Faturamento](https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/declaracao-anual-de-faturamento). A multa mínima é de R$ 50,00, cai para R$ 25,00 se a entrega for espontânea, e pode ser paga junto com o parcelamento.
 
 **Resumo da regularização**
 
 | Pendência | Como regularizar | Custo |
 |-----------|-----------------|-------|
 | DAS atrasado | Pagar ou parcelar | Valor + multa + juros |
-| Declaração anual | Entregar no portal | R$ 50 de multa (se atrasou) |
+| Declaração anual | Entregar no portal | Multa mínima de R$ 50,00 (R$ 25,00 se espontânea) |
 | Dados cadastrais | Atualizar no portal | Gratuito |
 
 ## Como encerrar o MEI pelo Portal do Empreendedor passo a passo
@@ -107,7 +107,7 @@ O processo é todo online. Você não precisa ir a nenhum órgão público.
 
 **Passo 1 — Acesse o Portal do Empreendedor**
 
-Entre no site [www.gov.br/empreendedor](https://www.gov.br/empreendedor). Clique em "Já sou MEI".
+Entre no site [www.gov.br/empreendedor](https://www.gov.br/empreendedor) ou acesse diretamente a página de [Baixa de MEI](https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/baixa-de-mei). Clique em "Já sou MEI".
 
 **Passo 2 — Faça login**
 
@@ -190,7 +190,7 @@ Mesmo depois de encerrado, você pode:
 
 **Dica importante**
 
-Nunca encerre o MEI sem pagar as dívidas. O valor parece pequeno, mas com juros e multa pode crescer rápido. Um DAS de R$ 80 atrasado por 2 anos pode virar R$ 200 ou mais.
+Nunca encerre o MEI sem pagar as dívidas. O valor parece pequeno, mas com juros e multa pode crescer rápido. Um DAS de R$ 82,05 a R$ 87,05 atrasado por 2 anos pode virar R$ 200 ou mais.
 
 ## Consequências de não encerrar o MEI corretamente
 
@@ -219,7 +219,7 @@ Enquanto houver pendências no seu CPF ou no CNPJ do MEI, você não pode abrir 
 
 **Multa por omissão de declaração**
 
-Se você não entregar a declaração anual, a multa é de R$ 50 por ano. Parece pouco, mas pode se acumular.
+Se você não entregar a declaração anual, a multa mínima é de R$ 50,00 (2% ao mês sobre o valor declarado, até 20%), reduzida a R$ 25,00 se a entrega for espontânea antes de notificação. Parece pouco, mas pode se acumular.
 
 **Cancelamento do CNPJ pela Receita Federal**
 
@@ -238,7 +238,7 @@ Sem certidão negativa, você não pode:
 | Situação | Consequência imediata | Consequência futura |
 |----------|----------------------|-------------------|
 | Parar de pagar sem baixar | Dívida acumula juros | CPF negativado |
-| Não declarar por anos | Multa de R$ 50/ano | CNPJ cancelado de ofício |
+| Não declarar por anos | Multa mínima de R$ 50,00 | CNPJ cancelado de ofício |
 | Dívida em atraso | Impede baixa | Ação judicial |
 
 ## Posso reabrir o MEI depois de encerrar?
@@ -278,8 +278,6 @@ Se você vai voltar a trabalhar por conta própria, sim. O custo é baixo e os b
 Depende. Se você vai ficar um período curto sem atividade (alguns meses), manter ativo pagando DAS pode ser mais prático. Se o período for longo (mais de um ano), encerre e reabra depois.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: conta PJ MEI -->
 
 ## Perguntas frequentes sobre encerramento de MEI
 

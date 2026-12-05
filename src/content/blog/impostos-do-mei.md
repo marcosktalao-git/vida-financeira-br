@@ -1,21 +1,21 @@
-﻿---
-title: "Quais Impostos o MEI Paga em 2026: Guia Completo e Atualizado"
+---
+title: "Impostos do MEI em 2026: Valores do DAS e Regras Atuais"
 description: "Descubra quais impostos o MEI paga em 2026, os valores atualizados do DAS, como calcular e quando pagar para evitar multas e problemas com a Receita Federal."
 pubDate: "2026-07-04"
-updatedDate: "2026-10-13"
-tags: ["MEI", "Impostos", "DAS"]
+updatedDate: "2026-12-05"
+tags: ["MEI", "Finanças Familiares"]
 keywords: ["impostos do mei", "quanto mei paga de imposto", "das mei 2026", "imposto mei mensal", "mei paga imposto"]
 heroImage: "../../assets/impostos-do-mei.jpg"
 affiliate_cta:
-  title: "Organize as finanças do seu MEI sem complicação"
-  description: "Conta PJ gratuita com controle financeiro integrado. Emita notas, pague DAS e organize tudo em um só lugar."
-  buttonText: "Abrir conta PJ grátis"
+  title: "Organize o DAS e o orçamento do seu MEI"
+  description: "O Manual do Dinheiro traz orientações práticas para controlar o fluxo de caixa, separar as despesas do negócio e planejar o pagamento dos impostos."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
 Uma das maiores dúvidas de quem pensa em abrir um MEI é sobre os impostos. "Quanto vou pagar por mês?", "É caro?", "O que está incluído nesse valor?". A resposta é mais simples do que parece.
 
-O MEI tem a menor carga tributária entre todos os regimes de empresa no Brasil. Em 2026, o valor mensal fica entre R$ 82,05 e R$ 86,05, e com ele você paga INSS, imposto municipal e imposto estadual em uma guia única. Não existe cálculo complicado, não existe contador obrigatório, não existe surpresa no fim do mês.
+O MEI tem a menor carga tributária entre todos os regimes de empresa no Brasil. Em 2026, o valor mensal fica entre R$ 82,05 e R$ 87,05, e com ele você paga INSS, imposto municipal e imposto estadual em uma guia única. Não existe cálculo complicado, não existe contador obrigatório, não existe surpresa no fim do mês.
 
 Neste guia, vou te mostrar exatamente quais impostos o MEI paga em 2026, como funciona cada um, o que fazer para não atrasar e o que acontece se você esquecer de pagar.
 
@@ -101,7 +101,7 @@ O DAS não precisa ser calculado manualmente. O próprio sistema gera a guia com
 
 **Passo 1 — Acesse o Portal do Empreendedor**
 
-Entre no site [www.gov.br/empreendedor](https://www.gov.br/empreendedor). Você vai precisar do seu CNPJ e da senha da sua conta Gov.br.
+Entre no site [www.gov.br/empreendedor](https://www.gov.br/empreendedor) ou acesse a página de [pagamento de contribuição mensal](https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/pagamento-de-contribuicao-mensal). Você vai precisar do seu CNPJ e da senha da sua conta Gov.br.
 
 **Passo 2 — Vá até a opção de pagamento**
 
@@ -208,7 +208,7 @@ Empresas de outros regimes precisam de contador legalmente. O MEI não. Isso eco
 | COFINS | Isento | 1,65% do faturamento |
 | CSLL | Isento | 1% a 2% do faturamento |
 | INSS patronal | 0% | 20% sobre folha |
-| Total aproximado | R$ 80/mês | De R$ 200 a R$ 1.000/mês |
+| Total aproximado | R$ 82,05 a R$ 87,05/mês | De R$ 200 a R$ 1.000/mês |
 
 ## Declaração anual do MEI: o que é e como fazer
 
@@ -233,7 +233,7 @@ Todo ano, até o dia **31 de maio**.
 
 Passo a passo:
 
-1. Acesse o Portal do Empreendedor
+1. Acesse o Portal do Empreendedor ou a página da [Declaração Anual de Faturamento](https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/declaracao-anual-de-faturamento)
 2. Clique em "Já sou MEI" e depois em "Declaração Anual"
 3. Informe o faturamento total do ano anterior
 4. Confirme os dados e envie
@@ -249,8 +249,6 @@ A soma de todas as notas fiscais emitidas mais o dinheiro recebido sem nota (den
 Não. O formulário é simples e leva menos de 15 minutos.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: conta PJ MEI -->
 
 ## Perguntas frequentes sobre os impostos do MEI
 
@@ -276,7 +274,7 @@ Não. O valor do DAS é fixo, independentemente do seu faturamento mensal. Você
 
 ## Conclusão
 
-O MEI paga muito pouco imposto comparado a qualquer outro regime tributário. Menos de R$ 81 por mês por tudo — INSS, ISS ou ICMS incluídos. Nenhuma outra forma de empresa no Brasil paga tão pouco.
+O MEI paga muito pouco imposto comparado a qualquer outro regime tributário. Entre R$ 82,05 e R$ 87,05 por mês por tudo — INSS, ISS ou ICMS incluídos. Nenhuma outra forma de empresa no Brasil paga tão pouco.
 
 A única exigência real é manter o pagamento do DAS em dia e fazer a declaração anual até maio. São duas obrigações simples que garantem seus direitos previdenciários e mantêm seu CNPJ regular.
 

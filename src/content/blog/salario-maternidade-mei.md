@@ -1,21 +1,21 @@
-﻿---
+---
 title: "Salário-Maternidade MEI em 2026: Como Funciona e Como Pedir"
-description: "Entenda como funciona o salário-maternidade para MEI em 2026, quem tem direito, qual o valor, a carência exigida e o passo a passo para solicitar o benefício."
+description: "Entenda como funciona o salário-maternidade para MEI em 2026, quem tem direito, qual o valor, a contribuição mínima e o passo a passo para solicitar o benefício."
 pubDate: "2026-07-08"
-updatedDate: "2026-11-30"
-tags: ["MEI", "Salário-Maternidade", "INSS"]
+updatedDate: "2026-12-05"
+tags: ["MEI", "INSS"]
 keywords: ["salario maternidade mei", "mei salario maternidade", "maternidade microempreendedor", "mei gravidez beneficio", "como pedir salario maternidade mei"]
 heroImage: "../../assets/salario-maternidade-mei.jpg"
 affiliate_cta:
-  title: "MEI: organize suas finanças antes e depois da maternidade"
-  description: "Conta PJ gratuita para MEI com controle de receitas e despesas. Ideal para quem precisa planejar o período de afastamento."
-  buttonText: "Abrir conta PJ grátis"
+  title: "MEI: organize suas finanças para o período da maternidade"
+  description: "O Manual do Dinheiro ajuda você a planejar o caixa, separar contas e montar reserva para o período de afastamento."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
 Muitas mulheres que abrem um MEI não sabem que têm direito ao salário-maternidade. Acham que esse benefício é só para quem tem carteira assinada. Não é verdade. A MEI contribui para o INSS todo mês via DAS e, com isso, garante direitos previdenciários — incluindo o salário-maternidade.
 
-O benefício é pago pelo INSS por 120 dias e o valor é de um salário mínimo. Mas existem requisitos que você precisa cumprir antes de solicitar. Não basta estar grávida e ser MEI: é preciso ter carência, estar com o DAS em dia e fazer o pedido dentro do prazo.
+O benefício é pago pelo INSS por 120 dias e o valor é de um salário mínimo. Mas existem requisitos que você precisa cumprir antes de solicitar. Não basta estar grávida e ser MEI: é preciso ter pelo menos uma contribuição paga em dia e fazer o pedido dentro do prazo.
 
 Neste guia, vou explicar tudo que você precisa saber sobre o salário-maternidade para MEI em 2026: quem tem direito, qual o valor, como pedir e o que pode fazer você perder o benefício.
 
@@ -37,8 +37,8 @@ Sim. A MEI tem direito ao salário-maternidade. Esse é um benefício previdenci
 Para ter direito, a MEI precisa:
 
 1. Estar com o CNPJ ativo e regular
-2. Ter pago o DAS nos meses exigidos (carência)
-3. Estar em dia com as contribuições no momento do parto
+2. Ter pelo menos 1 contribuição (DAS) paga em dia
+3. Manter a qualidade de segurada no momento do parto
 4. Fazer o pedido dentro do prazo
 
 **A MEI precisa parar de trabalhar?**
@@ -93,44 +93,33 @@ Na prática, poucas MEIs fazem esse complemento exclusivamente para o salário-m
 
 ## Qual a carência exigida para a MEI receber
 
-A carência é o número mínimo de contribuições mensais que a MEI precisa ter pagado antes de solicitar o benefício.
+A regra antiga do INSS exigia 10 contribuições mensais da MEI para liberar o salário-maternidade. Essa exigência não vale mais: o **Supremo Tribunal Federal (STF), nas ADIs 2110 e 2111**, declarou inconstitucional cobrar carência de 10 meses da contribuinte individual — categoria em que a MEI se encaixa. A regra foi derrubada para equiparar o benefício ao da empregada CLT.
 
-**Carência do salário-maternidade**
+**Como funciona hoje**
 
-A MEI precisa de **10 contribuições mensais** pagas em dia antes do parto ou da adoção.
-
-**Como contar as 10 contribuições**
-
-- Contam os meses em que o DAS foi pago dentro do prazo
-- Não contam meses em atraso (até que sejam pagos e processados)
-- A contagem é feita a partir do primeiro pagamento até o mês anterior ao parto
+- Basta **1 contribuição mensal (DAS) paga em dia** para ter direito ao salário-maternidade
+- É preciso manter a **qualidade de segurada** na data do parto, da adoção, da guarda ou do aborto não criminoso
+- A contribuição precisa estar dentro do prazo; DAS atrasado só conta depois de pago e processado
+- Se a MEI já recebeu o benefício antes, não é necessário cumprir novas 10 contribuições entre um parto e outro — vale a mesma regra de 1 contribuição
 
 **Exemplo prático**
 
-Maria abriu o MEI em janeiro de 2025 e pagou o DAS todo mês.
-Ela engravidou e o parto está previsto para agosto de 2026.
-Em agosto de 2026, Maria terá pago 19 meses de DAS.
-Ela cumpre a carência de 10 contribuições.
+Maria abriu o MEI em janeiro de 2026 e pagou o DAS de janeiro. Engravidou e o parto está previsto para agosto de 2026. Como ela tem pelo menos 1 contribuição paga em dia e mantém a qualidade de segurada, já pode pedir o salário-maternidade — sem esperar 10 meses.
 
-**E se a MEI não tiver 10 contribuições?**
+**E se o DAS estiver atrasado?**
 
-Se você ainda não tem 10 meses de DAS pagos, não tem direito ao salário-maternidade. Você precisa esperar completar a carência.
+Pague antes de dar entrada no pedido. A contribuição em atraso é registrada, mas a qualidade de segurada precisa estar mantida na data do fato gerador (parto, adoção, guarda ou aborto). Se o atraso for longo, o INSS pode negar o benefício — regularize e, se necessário, procure a Central 135.
 
-**Exceção: parto antecipado**
+**Aplicação administrativa**
 
-Se o parto ocorrer antes de completar 10 contribuições, a MEI ainda pode ter direito, desde que já tenha pago pelo menos 5 contribuições. É uma exceção prevista em lei para casos de parto prematuro.
+O STF garantiu o direito, mas a análise final é feita pelo INSS. Antes de pedir, confirme no **Meu INSS** ou pelo **135** como a autarquia está aplicando a regra no seu caso. O reconhecimento pode exigir pedido administrativo ou, em alguns casos, ação judicial.
 
-**O DAS em atraso conta para carência?**
+**Onde pedir e tirar dúvidas**
 
-Só depois que você pagar. O mês pago em atraso é registrado, mas a data do processamento é a data do pagamento. Se você pagou o DAS de janeiro em março, ele conta como contribuição de março para fins de carência.
+- [Solicitar salário-maternidade urbano — gov.br](https://www.gov.br/pt-br/servicos/solicitar-salario-maternidade-urbano)
+- [Central de Atendimento 135 — INSS](https://www.gov.br/inss/pt-br/canais_atendimento/central-135)
 
-**Intervalo entre partos**
-
-Se você já recebeu salário-maternidade antes, precisa de novas 10 contribuições entre o fim do benefício anterior e o novo parto.
-
-**A carência para adoção é a mesma**
-
-Para adoção, também são exigidas 10 contribuições.
+O direito vale para parto, adoção e guarda por 120 dias. No caso de aborto não criminoso, o benefício é de 14 dias, com valor proporcional.
 
 <!-- ADSENSE MEIO -->
 
@@ -200,9 +189,9 @@ Se você está com o DAS atrasado no momento do parto, o INSS pode negar o benef
 
 O salário-maternidade exige afastamento total das atividades. Se você emitir nota fiscal, prestar serviço ou exercer qualquer atividade remunerada durante os 120 dias, perde o benefício.
 
-**Não cumprir a carência**
+**Não manter a qualidade de segurada**
 
-Se você não tem 10 contribuições pagas, o pedido é negado. Não adianta tentar pagar tudo de uma vez — a carência exige meses consecutivos ou alternados, mas com pagamento comprovado.
+Se o DAS está atrasado há muito tempo e a qualidade de segurada não está mantida na data do parto, o pedido pode ser negado. Não adianta tentar pagar tudo de uma vez: regularize a contribuição e confirme a situação no Meu INSS antes de pedir.
 
 **Pedir fora do prazo**
 
@@ -253,10 +242,10 @@ A duração é a mesma.
 
 **Carência**
 
-- MEI: 10 contribuições mensais
-- CLT: 10 contribuições mensais
+- MEI: 1 contribuição em dia, com qualidade de segurada mantida (STF, ADIs 2110/2111)
+- CLT: sem carência mínima; basta o vínculo de emprego na data do fato gerador
 
-A carência é a mesma.
+A exigência de 10 meses não se aplica mais à MEI.
 
 **Afastamento**
 
@@ -279,13 +268,11 @@ A MEI não tem estabilidade porque não tem empregador. Mas também não pode se
 | Valor | Salário mínimo | Salário integral |
 | Quem paga | INSS | Empregador (depois compensa) |
 | Duração | 120 dias | 120 dias |
-| Carência | 10 meses | 10 meses |
+| Carência | 1 contribuição em dia | Sem carência mínima |
 | Estabilidade | Não tem | Sim (gestação + 5 meses) |
 | Precisa parar de trabalhar | Sim | Sim (no emprego) |
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: conta PJ MEI -->
 
 ## Perguntas frequentes sobre salário-maternidade MEI
 
@@ -311,7 +298,7 @@ Para parto, não. A certidão de nascimento já é suficiente. Para adoção, o 
 
 ## Conclusão
 
-O salário-maternidade é um direito da MEI que muitas desconhecem. Com 10 contribuições pagas em dia, você recebe R$ 1.621 por mês durante 120 dias. O pedido é feito online pelo Meu INSS, sem sair de casa.
+O salário-maternidade é um direito da MEI que muitas desconhecem. Com pelo menos 1 contribuição paga em dia e a qualidade de segurada mantida, você recebe R$ 1.621 por mês durante 120 dias. O pedido é feito online pelo Meu INSS, sem sair de casa.
 
 O segredo é planejar: mantenha o DAS em dia, não atrase contribuições e faça o pedido assim que possível. Isso evita surpresas e garante que você receba o benefício sem problemas.
 

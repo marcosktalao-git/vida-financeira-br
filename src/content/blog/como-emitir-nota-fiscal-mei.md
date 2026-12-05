@@ -2,14 +2,14 @@
 title: "Como Emitir Nota Fiscal MEI em 2026: Passo a Passo Completo"
 description: "Aprenda como emitir nota fiscal sendo MEI em 2026, quais tipos de nota existem, quando você é obrigado a emitir e como fazer pelo portal gratuito."
 pubDate: "2026-07-09"
-updatedDate: "2026-07-09"
-tags: ["MEI", "Nota Fiscal", "Empreendedorismo"]
+updatedDate: "2026-12-05"
+tags: ["MEI"]
 keywords: ["como emitir nota fiscal mei", "nota fiscal mei", "nfse mei", "mei emite nota fiscal", "nota fiscal microempreendedor"]
 heroImage: "../../assets/como-emitir-nota-fiscal-mei.jpg"
 affiliate_cta:
-  title: "Gerencie suas notas fiscais e finanças do MEI em um só lugar"
-  description: "Conta PJ gratuita com emissão de notas, controle financeiro e Pix sem custo. Ideal para MEI que quer profissionalizar o negócio."
-  buttonText: "Abrir conta PJ grátis"
+  title: "Organize a emissão de notas e as finanças do MEI"
+  description: "O Manual do Dinheiro traz orientações práticas para controlar o faturamento, organizar as notas emitidas e planejar o caixa do seu MEI."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
@@ -150,7 +150,7 @@ Você pode baixar o PDF e enviar por e-mail, WhatsApp ou imprimir e entregar.
 
 **Dica: sistema nacional da NFS-e**
 
-Em 2026, muitos municípios já aderiram ao sistema nacional da NFS-e, unificado pela Receita Federal. Se sua cidade aderiu, você emite pelo site [www.gov.br/nfse](https://www.gov.br/nfse). É mais simples e não precisa de cadastro municipal.
+Em 2026, muitos municípios já aderiram ao sistema nacional da NFS-e, unificado pela Receita Federal. Se sua cidade aderiu, você emite pelo site [www.gov.br/nfse](https://www.gov.br/nfse). É mais simples e não precisa de cadastro municipal. As regras de formalização e os serviços disponíveis estão no [Portal do Empreendedor](https://www.gov.br/empresas-e-negocios/pt-br/empreendedor).
 
 **Quanto tempo leva para habilitar?**
 
@@ -276,8 +276,6 @@ Algumas empresas oferecem emissão de nota fiscal para MEI com cadastro rápido.
 Assim que seu CNPJ for aprovado, habilite-se na prefeitura e na SEFAZ. Isso evita correria quando o primeiro cliente pedir nota.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: conta PJ MEI -->
 
 ## Perguntas frequentes sobre nota fiscal MEI
 
