@@ -1,16 +1,11 @@
-﻿---
+---
 title: "BPC LOAS Explicado: Quem Tem Direito e Como Solicitar"
 description: "Entenda o que é o BPC LOAS, quem pode receber, o valor do benefício em 2026, o critério de renda e o passo a passo completo para solicitar o benefício."
 pubDate: "2026-07-02"
-updatedDate: "2026-11-30"
-tags: ["Benefícios Sociais", "BPC LOAS"]
+updatedDate: "2026-12-05"
+tags: ["Benefícios Sociais", "INSS"]
 keywords: ["bpc loas", "bpc loas quem tem direito", "como solicitar bpc loas", "valor bpc loas 2026", "bpc loas requisitos"]
 heroImage: "../../assets/bpc-loas-explicado.jpg"
-affiliate_cta:
-  title: "Quer entender melhor seus direitos previdenciários?"
-  description: "Orientação especializada pode te ajudar a entender exatamente o que você tem direito a receber."
-  buttonText: "Saiba mais"
-  url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
 Ter mais de 65 anos ou viver com uma deficiência e não conseguir trabalho. A preocupação com as contas no fim do mês aperta, o dinheiro não sobra e a sensação é de que não há saída. Muita gente passa por isso sem saber que existe um benefício do governo pago todo mês — e que não exige ter contribuído para o INSS.
@@ -88,7 +83,7 @@ O valor do BPC LOAS em 2026 é de **R$ 1.621,00** — um salário mínimo por m�
 
 O BPC segue o mesmo calendário do INSS, baseado no número final do benefício (NB), desconsiderando o dígito. O pagamento acontece nos últimos dias úteis do mês.
 
-O benefício é pago até o falecimento do titular. Se a pessoa morre, a família pode solicitar o auxílio-reclusão ou a pensão por morte se houver contribuição ao INSS — o BPC por si só não gera esses direitos.
+O benefício é pago até o falecimento do titular. O BPC não gera pensão por morte aos dependentes após o falecimento do titular (a pensão por morte exige qualidade de segurado com contribuições ao INSS).
 
 <!-- ADSENSE MEIO -->
 
@@ -122,14 +117,14 @@ O jeito mais prático é pelo Meu INSS:
 
 1. Acesse [meu.inss.gov.br](https://meu.inss.gov.br) ou baixe o aplicativo "Meu INSS"
 2. Faça login com seu CPF e senha (se não tem conta, crie uma)
-3. Clique em "Agendamento/Solicitação"
-4. Escolha "Benefício Assistencial (BPC/LOAS)"
+3. Clique em "Novo Pedido"
+4. Escolha o serviço oficial para [idoso](https://www.gov.br/pt-br/servicos/solicitar-beneficio-assistencial-ao-idoso) ou [pessoa com deficiência](https://www.gov.br/pt-br/servicos/solicitar-beneficio-assistencial-a-pessoa-com-deficiencia)
 5. Preencha os dados e anexe os documentos digitalizados
 6. Acompanhe o andamento pelo próprio aplicativo
 
 ### 4. Peça pelo telefone 135
 
-Se você não tem acesso à internet, ligue para a **Central 135** do INSS. O atendimento é gratuito, de segunda a sábado, das 7h às 22h. Tenha em mãos seus documentos pessoais e o número do Cadastro Único.
+Se você não tem acesso à internet, ligue para a **[Central 135](https://www.gov.br/inss/pt-br/canais_atendimento/central-135)** do INSS. O atendimento é gratuito, de segunda a sábado, das 7h às 22h. Tenha em mãos seus documentos pessoais e o número do Cadastro Único.
 
 ### 5. Vá ao CRAS presencialmente
 
@@ -162,8 +157,6 @@ Em muitos casos, a via judicial é a única forma de garantir o benefício, espe
 
 <!-- ADSENSE FINAL -->
 
-<!-- AFILIADO: bpc loas -->
-
 ## Perguntas frequentes sobre o BPC LOAS
 
 ### BPC LOAS é a mesma coisa que aposentadoria?
@@ -172,7 +165,7 @@ Não. O BPC é um benefício assistencial, não previdenciário. Ele não exige 
 
 ### Quem recebe BPC pode trabalhar?
 
-Sim, mas com cuidado. Se você começar a trabalhar e a renda da sua família ultrapassar o limite de 1/4 do salário mínimo por pessoa, o benefício pode ser suspenso. Existe um programa de retorno voluntário: se o trabalho não der certo em até 4 meses, você pode pedir a volta do benefício sem passar por nova perícia.
+Sim, mas com cuidado. Se você começar a trabalhar e a renda da sua família ultrapassar o limite de 1/4 do salário mínimo por pessoa, o benefício pode ser suspenso. Para pessoas com deficiência que entram em trabalho formal com salário de até 2 salários mínimos, existe o **Auxílio-Inclusão** (R$ 810,50 em 2026, equivalente a 50% do salário mínimo): o BPC fica suspenso e, se o vínculo terminar, pode ser reativado sem nova perícia médica.
 
 ### O BPC LOAS paga 13º salário?
 

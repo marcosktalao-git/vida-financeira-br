@@ -1,16 +1,11 @@
-﻿---
+---
 title: "Auxílio-Doença INSS: Como Solicitar e Quem Tem Direito"
 description: "Saiba como funciona o auxílio-doença do INSS, quem pode solicitar, a documentação necessária e os erros mais comuns que levam ao indeferimento."
 pubDate: "2026-07-03"
-updatedDate: "2026-12-04"
-tags: ["Benefícios Sociais", "Auxílio-Doença"]
+updatedDate: "2026-12-05"
+tags: ["INSS", "Benefícios Sociais"]
 keywords: ["auxilio doenca inss", "como solicitar auxilio doenca", "auxilio doenca quem tem direito", "pericia inss auxilio doenca"]
 heroImage: "../../assets/auxilio-doenca-inss.jpg"
-affiliate_cta:
-  title: "Quer entender melhor seus direitos previdenciários?"
-  description: "Orientação especializada pode te ajudar a entender exatamente o que você tem direito a receber."
-  buttonText: "Saiba mais"
-  url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
 Acordar sem conseguir levantar da cama, ou passar semanas com uma dor que não passa — um problema de saúde que impede de trabalhar. O médico falou em afastamento, mas a conta de luz não espera, o aluguel não espera, e o medo de ficar sem renda aperta junto com a doença.
@@ -85,11 +80,11 @@ A incapacidade é avaliada por um perito médico federal do INSS. O pedido pode 
 
 ## Como funciona o pedido do auxílio-doença e como se preparar
 
-O pedido do auxílio-doença pode ser feito totalmente online, por análise de documentos (ATESTMED). O INSS avalia o atestado, os exames e os laudos enviados, sem necessidade de perícia presencial. A perícia presencial só acontece em algumas situações previstas em lei. Quando o segurado está internado ou acamado, o INSS pode realizar perícia hospitalar ou domiciliar. Em caso de internação ou restrição ao leito, o representante vai a uma agência do INSS na data marcada com documentos que comprovem a condição; se aprovados, a perícia muda para hospitalar ou domiciliar.
+Quando o segurado está internado ou acamado, o INSS pode realizar perícia hospitalar ou domiciliar (confira também a [página oficial do Auxílio por Incapacidade Temporária](https://www.gov.br/inss/pt-br/direitos-e-deveres/beneficios-por-incapacidade/auxilio-por-incapacidade-temporaria)). Em caso de internação ou restrição ao leito, o representante vai a uma agência do INSS na data marcada com documentos que comprovem a condição; se aprovados, a perícia muda para hospitalar ou domiciliar.
 
 ### Como solicitar o benefício
 
-1. Acesse o site ou aplicativo Meu INSS e faça login pelo Gov.br
+1. Acesse o site ou aplicativo [Meu INSS](https://meu.inss.gov.br) e faça login pelo Gov.br
 2. Solicite o auxílio por incapacidade temporária
 3. Anexe o atestado médico, exames e laudos que comprovem sua condição
 4. Aguarde a análise do perito médico federal
@@ -183,13 +178,11 @@ No formulário do Meu INSS, existem opções diferentes: auxílio-doença previd
 
 <!-- ADSENSE FINAL -->
 
-<!-- AFILIADO: auxilio doenca inss -->
-
 ## Perguntas frequentes sobre o auxílio-doença
 
 ### Qual o valor do auxílio-doença?
 
-O valor do auxílio-doença é **[91% da média de todos os seus salários de contribuição](https://www.gov.br/inss/pt-br/noticias/como-e-calculado-o-auxilio-por-incapacidade-temporaria)** desde julho de 1994. O cálculo considera 100% dos salários (diferente da aposentadoria, que descarta os 20% menores). O valor não pode ser menor que 1 salário mínimo nem maior que o teto do INSS (R$ 8.475,55 em 2026).
+O valor do auxílio-doença é **[91% da média de todos os seus salários de contribuição](https://www.gov.br/inss/pt-br/noticias/como-e-calculado-o-auxilio-por-incapacidade-temporaria)** desde julho de 1994 (desde a Reforma de 2019, tanto ele quanto a aposentadoria consideram 100% dos salários, sem descarte automático dos 20% menores). Pela regra legal, o valor não pode ultrapassar a média simples dos últimos 12 salários de contribuição, nem ficar abaixo de 1 salário mínimo (R$ 1.621,00) ou acima do teto do INSS (R$ 8.475,55 em 2026).
 
 ### Quanto tempo dura o auxílio-doença?
 

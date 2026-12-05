@@ -1,15 +1,15 @@
-﻿---
+---
 title: "Benefícios Sociais Disponíveis em 2026: Guia Completo"
-description: "Veja todos os benefícios sociais de 2026 no Brasil: Bolsa Família, BPC/LOAS, Auxílio Gás e previdenciários, com regras de renda e como solicitar cada um."
+description: "Veja os benefícios sociais de 2026 no Brasil: Bolsa Família, BPC/LOAS, Gás do Povo e INSS, com limites de renda atualizados e como solicitar."
 pubDate: "2026-07-05"
-updatedDate: "2026-11-30"
-tags: ["Benefícios Sociais", "Guia Geral"]
+updatedDate: "2026-12-05"
+tags: ["Benefícios Sociais", "INSS"]
 keywords: ["beneficios sociais 2026", "beneficios sociais disponiveis", "quais beneficios posso receber", "guia beneficios sociais brasil"]
 heroImage: "../../assets/beneficios-sociais-disponiveis-2026.jpg"
 affiliate_cta:
-  title: "Quer entender melhor seus direitos previdenciários?"
-  description: "Orientação especializada pode te ajudar a entender exatamente o que você tem direito a receber."
-  buttonText: "Saiba mais"
+  title: "Quer organizar melhor o orçamento da casa?"
+  description: "O Manual do Dinheiro, da Dinheiro Falante, explica organização financeira e planejamento familiar de um jeito simples e ilustrado."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
@@ -29,7 +29,7 @@ Os benefícios assistenciais são pagos pelo governo federal sem exigir que o ci
 
 ### Bolsa Família
 
-O principal programa de transferência de renda do Brasil. Em 2026, paga um valor mínimo de **R$ 600 por família**, com adicionais de R$ 150 por criança de 0 a 6 anos e R$ 50 por gestante, nutriz e crianças/adolescentes de 7 a 18 anos.
+O principal programa de transferência de renda do Brasil. Em 2026, paga um valor mínimo de **R$ 600 por família**, com adicionais de R$ 150 por criança de 0 a 6 anos incompletos e R$ 50 por gestante, nutriz (até 6 meses incompletos) e crianças/adolescentes de 7 a 18 anos incompletos, conforme regras oficiais do [Bolsa Família no gov.br](https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia).
 
 **Quem pode receber:** famílias com renda por pessoa de até R$ 218 por mês, inscritas no Cadastro Único.
 
@@ -41,7 +41,7 @@ O principal programa de transferência de renda do Brasil. Em 2026, paga um valo
 
 ### BPC LOAS (Benefício de Prestação Continuada)
 
-Benefício assistencial que paga **1 salário mínimo (R$ 1.621,00 em 2026)** para idosos com 65 anos ou mais e pessoas com deficiência de qualquer idade que comprovem renda familiar per capita de até 1/4 do salário mínimo.
+Benefício assistencial que paga **1 salário mínimo (R$ 1.621,00 em 2026)** para idosos com 65 anos ou mais e pessoas com deficiência de qualquer idade que comprovem renda familiar per capita de até 1/4 do salário mínimo (R$ 405,25 por pessoa em 2026).
 
 **Quem pode receber:** idosos com 65+ e pessoas com deficiência (física, mental, intelectual ou sensorial) de baixa renda.
 
@@ -49,13 +49,13 @@ Benefício assistencial que paga **1 salário mínimo (R$ 1.621,00 em 2026)** pa
 
 **Diferença importante:** não exige contribuição ao INSS, mas não paga 13º salário nem gera pensão por morte.
 
-### Auxílio Gás
+### Programa Gás do Povo (substitui o antigo Auxílio Gás)
 
-Programa que paga o valor de um botijão de gás de 13kg a cada dois meses para as famílias inscritas no Cadastro Único com renda per capita de até meio salário mínimo.
+O [Programa Gás do Povo](https://www.gov.br/mds/pt-br/acoes-e-programas/gas-do-povo) substituiu gradualmente o modelo anterior, garantindo recarga gratuita do botijão de gás de cozinha de 13 kg para famílias de baixa renda.
 
-**Quem pode receber:** famílias do CadÚnico com renda per capita de até R$ 810,50 (meio salário mínimo em 2026). As famílias do Bolsa Família recebem automaticamente.
+**Quem pode receber:** famílias inscritas e atualizadas no CadÚnico com renda per capita de até meio salário mínimo (R$ 810,50 em 2026), com prioridade para beneficiários do Bolsa Família.
 
-**Como solicitar:** não precisa solicitar — o pagamento é automático para quem está no CadÚnico e se enquadra nos critérios.
+**Como acessar:** os vales de recarga são gerenciados pelos canais oficiais (como Meu Social — Gás do Povo e Caixa) e retirados nas revendas credenciadas.
 
 ### Programa de Erradicação do Trabalho Infantil (PETI)
 
@@ -105,17 +105,17 @@ Para quem fica permanentemente incapacitado para o trabalho. Exige carência de 
 
 Pago por **120 dias** à segurada gestante ou adotante. O valor é igual à sua remuneração habitual (para empregadas) ou à média das contribuições (para autônomas e facultativas).
 
-**Quem tem direito:** empregadas, trabalhadoras avulsas, contribuintes individuais, facultativas e seguradas especiais. Carência de 10 contribuições para autônomas e facultativas.
+**Quem tem direito:** empregadas, trabalhadoras avulsas, contribuintes individuais, facultativas e seguradas especiais. Após decisão do STF (ADIs 2110 e 2111), não há mais carência de 10 meses para autônomas, MEIs e facultativas: basta 1 contribuição em dia, mantendo a qualidade de segurada.
 
 ### Auxílio-Reclusão
 
-Benefício pago aos dependentes do segurado preso em regime fechado. Exige que o segurado tenha baixa renda (renda de até R$ 1.621,00 em 2026).
+Benefício pago aos dependentes do segurado preso em regime fechado. Pela Portaria MPS/MF nº 13/2026, exige média dos últimos 12 salários de contribuição de até **R$ 1.980,38** e carência de 24 contribuições ([serviço oficial no gov.br](https://www.gov.br/pt-br/servicos/solicitar-auxilio-reclusao-urbano)).
 
 **Valor:** não pode ultrapassar 1 salário mínimo. É dividido entre os dependentes.
 
 ### Salário-Família
 
-Valor pago ao trabalhador de baixa renda com filhos menores de 14 anos ou inválidos. A cota e o limite de renda são reajustados anualmente — confira a tabela vigente no portal gov.br antes de solicitar.
+Valor pago ao trabalhador de baixa renda com filhos menores de 14 anos ou inválidos. Pela Portaria MPS/MF nº 13/2026, a cota do [Salário-Família](https://www.gov.br/inss/pt-br/direitos-e-deveres/salario-familia) é de **R$ 67,54** por dependente até 14 anos ou inválido para quem recebe até **R$ 1.980,38** mensais.
 
 <!-- ADSENSE MEIO -->
 
@@ -133,7 +133,7 @@ Muitos municípios distribuem cestas básicas ou cartões alimentação para fam
 
 ### Tarifa Social de Energia Elétrica
 
-Desconto na conta de luz para famílias de baixa renda inscritas no Cadastro Único com renda per capita de até meio salário mínimo. O desconto varia de 10% a 65% dependendo do consumo mensal.
+Desconto na conta de luz para famílias de baixa renda inscritas no Cadastro Único com renda per capita de até meio salário mínimo. Pelas regras vigentes da [Tarifa Social de Energia Elétrica (ANEEL)](https://www.gov.br/aneel/pt-br/assuntos/tarifas/tarifa-social), famílias elegíveis contam com **isenção de 100% na tarifa de consumo de até 80 kWh/mês** (podendo permanecer cobranças estaduais e iluminação pública, além da tarifa normal sobre o que exceder 80 kWh).
 
 **Como solicitar:** basta estar no Cadastro Único e solicitar o desconto junto à distribuidora de energia da sua região.
 
@@ -155,7 +155,7 @@ Pessoas com doenças graves listadas em lei (câncer, HIV, cardiopatia grave, Pa
 
 ### Benefício de Prestação Continuada (BPC) no Trabalho
 
-Programa que permite que pessoas com deficiência que recebem BPC voltem ao mercado de trabalho sem perder imediatamente o benefício. Se o trabalho não der certo em até 4 meses, o BPC é retomado sem nova perícia.
+Programa que permite que pessoas com deficiência que recebem BPC voltem ao mercado de trabalho sem perder imediatamente o benefício. Enquanto estiver no emprego formal com remuneração de até 2 salários mínimos, o BPC fica suspenso e a pessoa recebe o **Auxílio-Inclusão** (50% do salário mínimo, R$ 810,50 em 2026). Se perder ou sair do emprego, o BPC pode ser reativado sem necessidade de nova perícia.
 
 ## Como saber quais benefícios você tem direito
 
@@ -198,17 +198,15 @@ Cada estado e município tem seus próprios programas. Consulte:
 
 <!-- ADSENSE FINAL -->
 
-<!-- AFILIADO: beneficios sociais 2026 -->
-
 ## Perguntas frequentes sobre benefícios sociais em 2026
 
 ### Quais benefícios sociais não exigem contribuição ao INSS?
 
-Os principais são: Bolsa Família, BPC LOAS, Auxílio Gás, PETI, Tarifa Social de Energia, programas municipais de cesta básica e auxílio funeral. Esses são benefícios assistenciais, baseados na renda familiar.
+Os principais são: Bolsa Família, BPC LOAS, Programa Gás do Povo, PETI, Tarifa Social de Energia, programas municipais de cesta básica e auxílio funeral. Esses são benefícios assistenciais, baseados na renda familiar.
 
 ### Uma pessoa pode receber mais de um benefício ao mesmo tempo?
 
-Depende. O BPC LOAS **não acumula** com outro benefício do INSS (aposentadoria, pensão, auxílio-doença). Mas o Bolsa Família pode acumular com BPC? Não — a família escolhe o mais vantajoso. Já a pensão por morte pode acumular com aposentadoria (com regras específicas de cálculo). O Auxílio Gás é automático para quem recebe Bolsa Família.
+Depende. O BPC LOAS **não acumula** com outro benefício do INSS (aposentadoria, pensão, auxílio-doença). É possível acumular BPC e Bolsa Família caso a soma da renda familiar por pessoa ainda fique dentro do teto de R$ 218,00 do Bolsa Família (lembrando que o Bolsa Família entra no cálculo da renda per capita para o BPC). Enquanto aguarda análise do BPC, quem já recebe Bolsa Família mantém o pagamento. Já a pensão por morte pode acumular com aposentadoria com redução escalonada no benefício de menor valor.
 
 ### Qual a diferença entre benefício assistencial e previdenciário?
 

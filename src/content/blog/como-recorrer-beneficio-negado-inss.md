@@ -1,16 +1,11 @@
-﻿---
+---
 title: "Como Recorrer de Benefício Negado pelo INSS (Passo a Passo)"
 description: "Teve seu benefício do INSS negado? Veja o passo a passo para recorrer da decisão, os prazos, os motivos de indeferimento e quando buscar ajuda jurídica."
 pubDate: "2026-07-06"
-updatedDate: "2026-12-02"
-tags: ["Benefícios Sociais", "Recurso INSS"]
+updatedDate: "2026-12-05"
+tags: ["INSS", "Benefícios Sociais"]
 keywords: ["beneficio negado inss", "como recorrer inss", "recurso inss negado", "beneficio inss indeferido", "recurso administrativo inss"]
 heroImage: "../../assets/como-recorrer-beneficio-negado-inss.jpg"
-affiliate_cta:
-  title: "Quer entender melhor seus direitos previdenciários?"
-  description: "Orientação especializada pode te ajudar a entender exatamente o que você tem direito a receber."
-  buttonText: "Saiba mais"
-  url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
 Semanas ou meses esperando a resposta do INSS. Acompanhou o processo pelo aplicativo, conferiu cada atualização, torceu para dar certo. Até que veio a notícia: **benefício indeferido**. A frustração é enorme — e o desespero vem junto, porque você conta com aquele dinheiro para viver.
@@ -88,7 +83,7 @@ Com base no motivo da negativa, junte documentos que possam reverter a decisão:
 
 O recurso é gratuito e pode ser feito sem advogado:
 
-1. Acesse o **Meu INSS** (site ou aplicativo)
+1. Acesse o **[Meu INSS](https://meu.inss.gov.br)** (site ou aplicativo)
 2. Clique em "Meus Pedidos"
 3. Selecione o benefício negado
 4. Clique em "Recorrer"
@@ -136,7 +131,7 @@ O recurso administrativo é gratuito, não exige advogado e pode resolver o prob
 ### Como funciona a ação judicial
 
 Se você optar pela Justiça:
-- **Juizados Especiais Federais (JEFs):** para causas de até 60 salários mínimos (cerca de R$ 91.080,00 em 2026). Não precisam de advogado, mas é recomendável ter um
+- **Juizados Especiais Federais (JEFs):** para causas de até 60 salários mínimos (R$ 97.260,00 em 2026, considerando o piso de R$ 1.621,00). Não precisam de advogado, mas é recomendável ter um
 - **Justiça Federal comum:** para causas acima de 60 salários mínimos. Exige advogado
 
 A Defensoria Pública da União oferece assistência jurídica gratuita para quem não pode pagar advogado.
@@ -173,8 +168,6 @@ Para benefícios assistenciais (Bolsa Família, BPC LOAS), o Cadastro Único pre
 Estatisticamente, cerca de 30% a 40% dos recursos administrativos são bem-sucedidos. Nos Juizados Especiais Federais, a taxa de sucesso ultrapassa 60% em algumas regiões. Se você tem direito, persista.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: beneficio negado inss -->
 
 ## Perguntas frequentes sobre recurso de benefício negado no INSS
 

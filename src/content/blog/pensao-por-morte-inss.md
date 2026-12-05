@@ -1,16 +1,11 @@
-﻿---
+---
 title: "Pensão por Morte INSS: Quem Tem Direito e Como Solicitar"
 description: "Entenda as regras da pensão por morte do INSS em 2026, quem são os dependentes com direito, o valor do benefício e o passo a passo para solicitar."
 pubDate: "2026-07-04"
-updatedDate: "2026-07-04"
-tags: ["Benefícios Sociais", "Pensão por Morte"]
+updatedDate: "2026-12-05"
+tags: ["INSS", "Benefícios Sociais"]
 keywords: ["pensao por morte inss", "pensao por morte quem tem direito", "como solicitar pensao por morte", "valor pensao por morte 2026"]
 heroImage: "../../assets/pensao-por-morte-inss.jpg"
-affiliate_cta:
-  title: "Quer entender melhor seus direitos previdenciários?"
-  description: "Orientação especializada pode te ajudar a entender exatamente o que você tem direito a receber."
-  buttonText: "Saiba mais"
-  url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
 Perder alguém da família é difícil. No meio do luto, ainda vem a preocupação financeira: como vai ficar a renda de casa? Quem dependia daquela pessoa para pagar as contas, sustentar os filhos, manter o aluguel em dia?
@@ -37,7 +32,7 @@ A lei define uma hierarquia de dependentes. Quem está na classe 1 exclui os das
 
 **Classe 1 — Dependentes preferenciais (não precisam provar dependência econômica):**
 
-- **Cônjuge ou companheiro(a):** casamento civil, união estável ou união homoafetiva comprovada. Se o casamento ou união começou nos 2 anos anteriores ao óbito ou durou menos de 2 anos, a pensão pode ser limitada a 4 meses, a menos que o segurado tenha deixado contribuições suficientes.
+- **Cônjuge ou companheiro(a):** casamento civil, união estável ou união homoafetiva comprovada. Se o casamento ou a união estável tiver menos de 2 anos **ou** o segurado não tiver completado 18 contribuições mensais até o óbito, a pensão dura apenas 4 meses (salvo morte por acidente de qualquer natureza ou doença profissional/do trabalho).
 - **Filhos menores de 21 anos:** inclui filhos biológicos, adotivos e enteados.
 - **Filhos inválidos de qualquer idade:** desde que a invalidez seja anterior ao óbito e comprovada por perícia médica.
 - **Equiparados a filhos:** menores sob tutela ou curatela, desde que comprovada a dependência econômica.
@@ -62,7 +57,7 @@ Para que os dependentes tenham direito à pensão, o falecido precisava ter **qu
 - Segurados em período de graça (até 12 ou 24 meses após a última contribuição)
 - Segurados especiais (trabalhadores rurais)
 
-**Quem não tem direito:** dependentes de quem nunca contribuiu para o INSS ou perdeu a qualidade de segurado antes de falecer. Nesse caso, a família pode recorrer ao BPC LOAS, se atender aos critérios de baixa renda.
+**Quem não tem direito:** dependentes de quem nunca contribuiu para o INSS ou perdeu a qualidade de segurado antes de falecer. Nesse caso, o dependente não recebe pensão por morte, mas um idoso (65+) ou pessoa com deficiência da família que cumpra o critério de baixa renda (até 1/4 do salário mínimo = R$ 405,25 em 2026) pode solicitar o BPC/LOAS.
 
 ## Regras atuais de cálculo do valor da pensão por morte
 
@@ -91,11 +86,12 @@ A duração da pensão varia conforme o tipo de dependente:
 
 | Dependente | Duração |
 |---|---|
-| Cônjuge com menos de 22 anos | 4 meses (se o casamento começou há menos de 2 anos e o falecido não tinha contribuições suficientes) |
-| Cônjuge com 22 a 27 anos | 3 anos |
-| Cônjuge com 28 a 30 anos | 6 anos |
-| Cônjuge com 31 a 41 anos | 10 anos |
-| Cônjuge com 42 a 44 anos | 15 anos |
+| Menos de 18 contribuições ou menos de 2 anos de união | 4 meses (qualquer idade, salvo morte por acidente) |
+| Cônjuge com menos de 22 anos | 3 anos |
+| Cônjuge com 22 a 27 anos | 6 anos |
+| Cônjuge com 28 a 30 anos | 10 anos |
+| Cônjuge com 31 a 41 anos | 15 anos |
+| Cônjuge com 42 a 44 anos | 20 anos |
 | Cônjuge com 45 anos ou mais | Vitalícia |
 | Filho menor de 21 anos | Até completar 21 anos (ou fim da invalidez, se inválido) |
 | Filho inválido | Vitalícia (enquanto durar a invalidez) |
@@ -144,7 +140,7 @@ Separe tudo antes de começar. Digitalize ou tire fotos nítidas de cada documen
 
 **2. Acesse o Meu INSS**
 
-Entre no site [meu.inss.gov.br](https://meu.inss.gov.br) ou baixe o aplicativo Meu INSS (Android e iOS). Faça login com CPF e senha. Se não tem conta, crie uma.
+Acesse o [Meu INSS](https://meu.inss.gov.br) (ou consulte o serviço [solicitar pensão por morte urbana](https://www.gov.br/pt-br/servicos/solicitar-pensao-por-morte-urbana) e a [Central 135](https://www.gov.br/inss/pt-br/canais_atendimento/central-135)). Faça login com CPF e senha. Se não tem conta, crie uma.
 
 **3. Solicite o benefício**
 
@@ -169,7 +165,7 @@ O prazo para solicitar a pensão por morte é um dos pontos mais importantes —
 
 ### Prazo ideal: 90 dias
 
-O ideal é solicitar a pensão em até **90 dias** (3 meses) a partir da data do óbito. Se você pedir dentro desse prazo, o benefício é pago desde a data do falecimento — ou seja, você recebe os valores retroativos.
+Pelo art. 74 da Lei nº 8.213/1991, o prazo para receber retroativamente desde a data do óbito é de **até 90 dias** para cônjuge, companheiro(a) e demais dependentes, e de **até 180 dias** para **filhos menores de 16 anos**.
 
 ### Prazo máximo: não há prazo de prescrição
 
@@ -177,9 +173,8 @@ Tecnicamente, não existe um prazo máximo para pedir a pensão por morte. Você
 
 ### E se passar de 90 dias sem solicitar?
 
-**Até 30 dias após o óbito:** o benefício é pago desde o óbito.
-**De 31 a 90 dias:** o benefício é pago desde o óbito, mas o INSS pode exigir justificativa.
-**Após 90 dias:** o benefício é pago apenas da data do pedido em diante.
+**Até 90 dias após o óbito (ou 180 dias para filho menor de 16 anos):** o benefício é pago desde a data do óbito.
+**Após esse prazo (90 ou 180 dias):** não há perda do direito ao pedido, mas o benefício passa a valer apenas da data do requerimento administrativo em diante.
 
 ### O que fazer se a pensão for negada
 
@@ -199,8 +194,6 @@ Se for negada, você pode:
 A via judicial é comum em casos de união estável não reconhecida ou dependência econômica contestada.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: pensao por morte inss -->
 
 ## Perguntas frequentes sobre a pensão por morte
 
