@@ -1,9 +1,9 @@
 ---
-title: "Reserva de Emergência para Família: Quanto Guardar e Onde Deixar"
+title: "Reserva de Emergência Familiar: Quanto Guardar e Onde"
 description: "Descubra quanto sua família precisa guardar de reserva de emergência em 2026 e onde deixar esse dinheiro com segurança para não perder rendimento."
 pubDate: "2026-06-24"
-updatedDate: "2026-06-24"
-tags: ["Finanças Familiares", "Reserva de Emergência"]
+updatedDate: "2026-12-05"
+tags: ["Finanças Familiares"]
 keywords: ["reserva de emergência", "quanto guardar de reserva de emergência", "onde investir reserva de emergência", "reserva de emergência para família"]
 heroImage: "../../assets/reserva-de-emergencia-para-familia.jpg"
 affiliate_cta:
@@ -90,19 +90,19 @@ Segurança significa que o dinheiro não pode oscilar. Liquidez significa que vo
 
 **Conta digital com rendimento automático**
 
-Contas digitais como Nubank, C6 Bank e PicPay oferecem rendimento automático de 100% do CDI. O dinheiro rende todo dia útil e pode ser sacado a qualquer momento via Pix, sem carência e sem perda do rendimento.
+Alguns bancos digitais remuneram saldo parado ou reservas separadas (como Caixinhas/Cofrinhos) a 100% do CDI, mas vale conferir a regra de cada aplicativo: no saldo comum da conta de pagamento do Nubank, por exemplo, o rendimento só passa a ser creditado após 30 dias sem movimentação, enquanto aplicações separadas em **RDB ou CDB com liquidez diária** rendem desde o primeiro dia útil (com incidência de IOF nos primeiros 30 dias e IR regressivo de 22,5% a 15% apenas sobre o lucro).
 
 Vantagem: liquidez imediata, zero burocracia, o dinheiro já está na conta. Ideal para a parte da reserva que você pode precisar ainda hoje.
 
 **CDB com liquidez diária**
 
-CDBs de bancos como Itaú, Santander, Bradesco e também de bancos digitais como Nubank e Banco Inter pagam de 100% a 110% do CDI e permitem resgate imediato. São garantidos pelo FGC (Fundo Garantidor de Créditos) até R$ 250 mil por CPF.
+CDBs de bancos (Itaú, Santander, Bradesco, C6, Banco Inter) e RDBs (como os das Caixinhas do Nubank) com liquidez diária costumam pagar cerca de 100% do CDI e permitem resgate rápido. São garantidos pelo [FGC (Fundo Garantidor de Créditos)](https://www.fgc.org.br/) até R$ 250 mil por CPF e por conglomerado financeiro, respeitado o teto global de R$ 1 milhão a cada 4 anos.
 
 Vantagem: rendimento ligeiramente maior que a conta digital e mesma segurança e liquidez.
 
 **Tesouro Selic (Tesouro Direto)**
 
-O Tesouro Selic é o título público mais seguro do país e tem liquidez diária — o dinheiro cai na conta em 1 dia útil. A rentabilidade acompanha a taxa Selic.
+O Tesouro Selic, emitido pelo [Tesouro Nacional](https://www.gov.br/tesouronacional/pt-br), é o título público mais conservador do país: pedidos de resgate feitos até as 13h em dias úteis são liquidados no mesmo dia (D+0; após 13h, em D+1). A garantia é do próprio Governo Federal (não entra no FGC), e a rentabilidade acompanha a taxa Selic.
 
 Vantagem: a segurança máxima do governo federal. Ideal para valores mais altos de reserva.
 
@@ -142,8 +142,6 @@ Quando você atingir o valor ideal, o dinheiro não precisa parar de render. Voc
 
 <!-- ADSENSE FINAL -->
 
-<!-- AFILIADO: curso reserva emergência -->
-
 ## Perguntas frequentes sobre reserva de emergência
 
 ### Reserva de emergência deve ser guardada junto com o dinheiro do dia a dia?
@@ -168,7 +166,7 @@ Sim. A reserva não é um gasto — é um adiantamento. Se você usou R$ 3.000 d
 
 ### O Nubank é seguro para guardar a reserva de emergência?
 
-Sim. O Nubank é registrado como banco múltiplo no Banco Central e tem garantia do FGC até R$ 250 mil. O dinheiro na NuConta rende 100% do CDI automaticamente e pode ser sacado via Pix a qualquer momento. Veja nossa análise completa sobre se o [Nubank vale a pena](/blog/melhor-conta-digital/) para entender todos os prós e contras.
+Sim, observando onde o dinheiro fica alocado. Embora o conglomerado tenha obtido autorização do Banco Central ligada à sua licença bancária, o saldo comum da conta de pagamento (Nu Pagamentos S.A.) é lastreado em títulos públicos federais sem cobertura do FGC e tem carência de 30 dias para render, enquanto os valores aplicados em **Caixinhas na modalidade RDB** (Nu Financeira S.A.) rendem 100% do CDI desde o 1º dia útil e contam com garantia do [FGC](https://www.fgc.org.br/) até R$ 250 mil por CPF/conglomerado (teto de R$ 1 milhão a cada 4 anos). Veja nossa análise completa sobre se o [Nubank vale a pena](/blog/melhor-conta-digital/) para entender todos os prós e contras.
 
 ## Conclusão
 
@@ -178,4 +176,4 @@ Com a reserva pronta, você ganha algo que dinheiro não compra: tranquilidade. 
 
 O valor ideal depende da sua realidade. O investimento certo é seguro e líquido. E o começo pode ser modesto — o importante é começar.
 
-Depois que sua reserva estiver no lugar, olhe para o futuro financeiro da sua família como um todo. Um bom próximo passo é envolver as crianças nessa jornada — leia nosso guia sobre [como ensinar educação financeira para filhos](/blog/como-ensinar-educacao-financeira-para-filhos/) e prepare a próxima geração para ter uma relação mais saudável com o dinheiro desde cedo.
+Depois que sua reserva estiver no lugar, olhe para o futuro financeiro da sua família como um todo. Um bom próximo passo é envolver as crianças nesse planejamento — leia nosso guia sobre [como ensinar educação financeira para filhos](/blog/como-ensinar-educacao-financeira-para-filhos/) e prepare a próxima geração para ter uma relação mais saudável com o dinheiro desde cedo.

@@ -2,8 +2,8 @@
 title: "Como Ensinar Educação Financeira para os Filhos (Por Idade)"
 description: "Filhos vão repetir seus erros financeiros? Aprenda como ensinar educação financeira para crianças com dicas práticas por idade, dos 6 aos 17 anos."
 pubDate: "2026-06-26"
-updatedDate: "2026-06-26"
-tags: ["Finanças Familiares", "Educação Financeira Infantil"]
+updatedDate: "2026-12-05"
+tags: ["Finanças Familiares"]
 keywords: ["educação financeira para filhos", "como ensinar dinheiro para crianças", "mesada educação financeira", "educação financeira infantil", "educação financeira infantil dicas"]
 heroImage: "../../assets/como-ensinar-educacao-financeira-para-filhos.jpg"
 affiliate_cta:
@@ -155,8 +155,6 @@ Incentive o filho a vender algo que ele mesmo produza — limonada, doces, artes
 
 <!-- ADSENSE FINAL -->
 
-<!-- AFILIADO: guia educação financeira infantil -->
-
 ## Perguntas frequentes sobre educação financeira para filhos
 
 ### Com que idade devo começar a dar mesada?
@@ -187,6 +185,6 @@ Você não precisa ser um expert. Pode aprender junto com seu filho. Sentem-se j
 
 Ensinar educação financeira para os filhos não é sobre transformá-los em pequenos investidores ou especialistas em economia. É sobre dar a eles ferramentas para tomar decisões conscientes com o próprio dinheiro — para que não repitam o ciclo de silêncio, endividamento e estresse financeiro que tantas famílias vivem.
 
-O mais importante é começar. Não precisa ser perfeito. Não precisa ter um plano completo. Use situações do dia a dia, converse sobre escolhas, deixe a criança errar com pouco e, acima de tudo, dê o exemplo — porque os filhos aprendem muito mais pelo que veem os pais fazerem do que pelo que ouvem eles dizerem.
+Para apoiar conversas por faixa etária, vale consultar também os materiais educativos gratuitos do programa [Cidadania Financeira do Banco Central](https://www.bcb.gov.br/cidadaniafinanceira). O mais importante é começar. Não precisa ser perfeito. Não precisa ter um plano completo. Use situações do dia a dia, converse sobre escolhas, deixe a criança errar com pouco e, acima de tudo, dê o exemplo — porque os filhos aprendem muito mais pelo que veem os pais fazerem do que pelo que ouvem eles dizerem.
 
 Antes de ensinar os filhos, certifique-se de que as finanças da casa estão organizadas. O orçamento familiar é a base de tudo — veja nosso guia completo sobre [como fazer um orçamento familiar do zero](/blog/como-fazer-orcamento-familiar/). E se você divide as finanças com um parceiro, vale a pena alinhar antes a estratégia com nosso artigo sobre [como organizar as finanças do casal](/blog/como-organizar-financas-do-casal/).

@@ -2,8 +2,8 @@
 title: "Como Fazer um Orçamento Familiar do Zero (Passo a Passo)"
 description: "Aprenda a montar um orçamento familiar simples e funcional, mesmo sem experiência com planilhas. Guia prático para organizar as contas da casa."
 pubDate: "2026-06-22"
-updatedDate: "2026-09-06"
-tags: ["Finanças Familiares", "Orçamento Familiar"]
+updatedDate: "2026-12-05"
+tags: ["Finanças Familiares"]
 keywords: ["como fazer orçamento familiar", "orçamento familiar passo a passo", "planilha de orçamento familiar", "como organizar as contas da casa", "controle financeiro familiar"]
 heroImage: "../../assets/como-fazer-orcamento-familiar.jpg"
 affiliate_cta:
@@ -158,7 +158,7 @@ Quem fatura R$ 8 mil num mês e R$ 2,5 mil no outro não pode orçar o mês bom.
 
 **Caderno:** uma página por semana, categorias na margem. Funciona para quem odeia app.
 
-Evite começar com dashboard colorido de 12 abas. Complexidade é inimiga da consistência.
+Evite começar com dashboard colorido de 12 abas. Complexidade é inimiga da consistência. Para apoio gratuito na organização das contas, consulte também as ferramentas de [Cidadania Financeira](https://www.bcb.gov.br/cidadaniafinanceira) e o portal [Meu BC](https://www.bcb.gov.br/meubc).
 
 ## Despesas anuais que destroem o mês “certo”
 
@@ -182,8 +182,6 @@ Se um parceiro resiste, comece 30 dias só com o seu controle e apresente o resu
 5. Desistir após um estouro — o mês seguinte é reset, não sentença
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: planilha orçamento familiar -->
 
 ## Perguntas frequentes
 

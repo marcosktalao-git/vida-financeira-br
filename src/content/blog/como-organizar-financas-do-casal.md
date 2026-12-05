@@ -1,9 +1,9 @@
-﻿---
+---
 title: "Como Organizar as Finanças do Casal Sem Brigar por Dinheiro"
 description: "Dinheiro é o maior motivo de briga entre casais. Veja como dividir contas, conversar sobre finanças e organizar a vida financeira a dois sem estresse."
 pubDate: "2026-06-23"
-updatedDate: "2026-06-23"
-tags: ["Finanças Familiares", "Finanças do Casal"]
+updatedDate: "2026-12-05"
+tags: ["Finanças Familiares"]
 keywords: ["finanças do casal", "como organizar dinheiro com o parceiro", "conta conjunta ou separada", "dividir contas no casamento", "planejamento financeiro do casal"]
 heroImage: "../../assets/como-organizar-financas-do-casal.jpg"
 affiliate_cta:
@@ -141,13 +141,11 @@ A melhor opção para quem quer controle total. Crie uma planilha com abas separ
 
 **Conta conjunta digital**
 
-Uma conta conjunta em banco digital pode ser aberta em minutos e facilita a gestão das despesas compartilhadas. Veja nosso guia sobre a [melhor conta digital](/blog/melhor-conta-digital/) para encontrar opções sem tarifa que funcionam bem para casais.
+Quando a instituição oferece conta conjunta oficial com dois CPFs titulares (mais comum em bancos tradicionais e cooperativas; em bancos digitais costuma aparecer como espaço compartilhado ou conta dedicada com autorização), ela facilita a gestão das despesas da casa. Veja regras oficiais no [FAQ do Banco Central sobre conta conjunta](https://www.bcb.gov.br/meubc/faqs/p/como-funciona-a-conta-conjunta), consulte orientações em [Cidadania Financeira](https://www.bcb.gov.br/cidadaniafinanceira) e compare alternativas no guia de [melhor conta digital](/blog/melhor-conta-digital/).
 
 O importante é que ambos tenham acesso e visibilidade. Se só um controla, o outro fica fora do jogo e a chance de desalinhamento cresce.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: curso finanças casal -->
 
 ## Perguntas frequentes sobre finanças do casal
 

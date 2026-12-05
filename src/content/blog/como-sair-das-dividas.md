@@ -1,19 +1,19 @@
-﻿---
+---
 title: "Como Sair das Dívidas em 2026: Guia Prático Passo a Passo"
-description: "Aprenda um método prático para sair das dívidas em 2026: organize suas contas, negocie com credores e crie um plano realista para nunca mais voltar ao vermelho."
+description: "Método prático para sair das dívidas em 2026: organize suas contas, negocie com credores e monte um plano realista para não voltar ao vermelho."
 pubDate: "2026-06-20"
-updatedDate: "2026-09-06"
-tags: ["Finanças Familiares", "Dívidas", "Organização Financeira"]
+updatedDate: "2026-12-05"
+tags: ["Finanças Familiares"]
 keywords: ["como sair das dividas", "sair do vermelho", "negociar dividas", "quitar dividas 2026", "organizar financas"]
 heroImage: "../../assets/como-sair-das-dividas.jpg"
 affiliate_cta:
-  title: "Sua dívida está te impedindo de dormir tranquilo?"
-  description: "Um curso completo de educação financeira pode te ensinar exatamente como organizar suas contas, negociar com credores e criar um plano realista para sair do vermelho em poucos meses."
-  buttonText: "Quero aprender a sair das dívidas"
+  title: "Quer organizar suas contas de um jeito simples e visual?"
+  description: "O Manual do Dinheiro, da Dinheiro Falante, explica orçamento, prioridades e controle financeiro de forma ilustrada e prática para quem está recomeçando."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
-Uma fatura de cartão de R$ 1.200 no rotativo brasileiro não “espera” você se organizar: com juros que frequentemente passam de **14% ao mês** (e, anualizados, podem superar **300% a.a.** em linhas caras), ela engorda sozinha. O [Banco Central](https://www.bcb.gov.br) publica periodicamente as taxas médias por modalidade — rotativo, parcelado, crédito pessoal, consignado — e a diferença entre elas é o que separa dívida administrável de dívida que come o salário inteiro.
+Uma fatura de cartão de R$ 1.200 no rotativo brasileiro não “espera” você se organizar: com juros que frequentemente passam de **14% ao mês** (e, anualizados, podem superar **300% a.a.** em linhas caras), ela engorda sozinha. O [Banco Central](https://www.bcb.gov.br/estabilidadefinanceira/txjuros/) publica periodicamente as taxas médias por modalidade (vale lembrar também que a [Lei nº 14.690/2023](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14690.htm) limitou os juros e encargos do rotativo a 100% do valor original da dívida) — rotativo, parcelado, crédito pessoal, consignado — e a diferença entre elas é o que separa dívida administrável de dívida que come o salário inteiro.
 
 Sair do vermelho em 2026 não exige motivação de coach. Exige inventário honesto, ordem de ataque (qual dívida mata primeiro), negociação com número na mão e um orçamento que sobreviva ao mês 2. Este guia é esse método, com exemplos em reais.
 
@@ -136,13 +136,12 @@ Procure Procon, Defensoria ou advogado do consumidor se:
 - Dívida prescrita ou valor que você não reconhece  
 - Juros/encargos com indício claro de abusividade  
 - Risco concreto de perder único imóvel ou ferramenta de trabalho  
-- Endividamento várias vezes maior que a renda anual, sem acordo viável
+- Endividamento várias vezes maior que a renda anual, sem acordo viável (casos em que se aplica a [Lei do Superendividamento — Lei nº 14.181/2021](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14181.htm))
+- Reclamações formais contra instituições financeiras podem ser registradas pelo [Consumidor.gov.br](https://www.consumidor.gov.br) ou no portal de [Cidadania Financeira do Banco Central](https://www.bcb.gov.br/cidadaniafinanceira)
 
 Consultoria financeira ajuda a priorizar; terapia ajuda se a dívida já virou crise de ansiedade — os dois não são luxo em casos graves.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: curso educação financeira -->
 
 ## Perguntas frequentes
 
@@ -164,7 +163,7 @@ Só se o CET do consignado for claramente menor e a margem consignável não suf
 
 ### Cartão ou empréstimo pessoal: o que atacar primeiro?
 
-Em geral o **rotativo/cheque especial**, porque a taxa efetiva costuma ser a mais alta do mercado de crédito às pessoas físicas (acompanhe médias no [Banco Central](https://www.bcb.gov.br)). Empréstimo pessoal intermediário fica no meio; consignado, no fim da fila de “caras”, salvo se estiver inadimplente e gerando desconto problemático na folha.
+Em geral o **rotativo/cheque especial**, porque a taxa efetiva costuma ser a mais alta do mercado de crédito às pessoas físicas (acompanhe médias no [Banco Central](https://www.bcb.gov.br/estabilidadefinanceira/txjuros/)). Empréstimo pessoal intermediário fica no meio; consignado, no fim da fila de “caras”, salvo se estiver inadimplente e gerando desconto problemático na folha.
 
 ### Quanto tempo leva para sair?
 
