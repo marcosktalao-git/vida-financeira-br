@@ -2,7 +2,7 @@
 title: "Auxílio-Doença INSS: Como Solicitar e Quem Tem Direito"
 description: "Saiba como funciona o auxílio-doença do INSS, quem pode solicitar, a documentação necessária e os erros mais comuns que levam ao indeferimento."
 pubDate: "2026-07-03"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-04"
 tags: ["Benefícios Sociais", "Auxílio-Doença"]
 keywords: ["auxilio doenca inss", "como solicitar auxilio doenca", "auxilio doenca quem tem direito", "pericia inss auxilio doenca"]
 heroImage: "../../assets/auxilio-doenca-inss.jpg"
@@ -17,7 +17,7 @@ Acordar sem conseguir levantar da cama, ou passar semanas com uma dor que não p
 
 Se você está passando por isso, saiba que existe um benefício do INSS que pode te ajudar: o auxílio-doença. Ele é pago para quem precisa se afastar do trabalho por mais de 15 dias por motivo de doença ou acidente. E você pode ter direito mesmo sem nunca ter pedido antes.
 
-Neste guia, vou explicar quem pode solicitar, como funciona a perícia médica, quais documentos levar e os erros que mais fazem o pedido ser negado — para você não perder tempo nem dinheiro.
+Neste guia, vou explicar quem pode solicitar, como funciona o pedido (ATESTMED e perícia presencial), quais documentos levar e os erros que mais fazem o pedido ser negado — para você não perder tempo nem dinheiro.
 
 ## Quem tem direito ao auxílio-doença do INSS
 
@@ -67,9 +67,9 @@ Você precisa ter pago pelo menos 12 meses de INSS antes de ficar doente. Não p
 - Doença profissional ou do trabalho
 - Doenças graves listadas em lei (tuberculose ativa, hanseníase, alienação mental, neoplasia maligna (câncer), cegueira, paralisia irreversível, cardiopatia grave, doença de Parkinson, esclerose múltipla, HIV/AIDS, entre outras)
 
-**3. Incapacidade temporária comprovada por perícia médica**
+**3. Incapacidade temporária avaliada por perícia médica**
 
-A incapacidade precisa ser comprovada por um perito médico do INSS. Não basta o atestado do seu médico particular — o INSS tem seus próprios peritos que avaliam se você está realmente incapacitado.
+A incapacidade é avaliada por um perito médico federal do INSS. O pedido pode ser feito totalmente online, com análise dos documentos anexados (ATESTMED); a perícia presencial só é exigida em algumas situações previstas em lei. Por isso o atestado do seu médico precisa estar completo, mas a decisão é do perito do INSS.
 
 **Quem pode solicitar:**
 - Empregados com carteira assinada
@@ -83,23 +83,31 @@ A incapacidade precisa ser comprovada por um perito médico do INSS. Não basta 
 - Quem nunca contribuiu para o INSS
 - Quem tem incapacidade menor que 15 dias (os primeiros 15 dias são pagos pelo empregador)
 
-## Como funciona a perícia médica do INSS e como se preparar
+## Como funciona o pedido do auxílio-doença e como se preparar
 
-A perícia médica é o momento mais importante do seu pedido. É ali que o perito decide se você tem ou não direito ao benefício. Uma preparação ruim pode negar um pedido que seria legítimo.
+O pedido do auxílio-doença pode ser feito totalmente online, por análise de documentos (ATESTMED). O INSS avalia o atestado, os exames e os laudos enviados, sem necessidade de perícia presencial. A perícia presencial só acontece em algumas situações previstas em lei. Quando o segurado está internado ou acamado, o INSS pode realizar perícia hospitalar ou domiciliar. Em caso de internação ou restrição ao leito, o representante vai a uma agência do INSS na data marcada com documentos que comprovem a condição; se aprovados, a perícia muda para hospitalar ou domiciliar.
 
-### Como agendar a perícia
+### Como solicitar o benefício
 
-1. Acesse o **Meu INSS** (site ou aplicativo)
-2. Clique em "Agendamento/Solicitação"
-3. Escolha "Perícia Médica"
-4. Selecione data, horário e local
-5. Leve todos os documentos no dia agendado
+1. Acesse o site ou aplicativo Meu INSS e faça login pelo Gov.br
+2. Solicite o auxílio por incapacidade temporária
+3. Anexe o atestado médico, exames e laudos que comprovem sua condição
+4. Aguarde a análise do perito médico federal
 
-Se preferir, ligue para a **Central 135** — o atendente agenda a perícia para você.
+O benefício concedido via ATESTMED dura até 90 dias. Se precisar de mais tempo, é preciso pedir a prorrogação.
 
-### Como se preparar para a perícia
+### O que o atestado precisa conter
 
-**Documentos que você precisa levar:**
+- Identificação do segurado
+- CID ou descrição da doença
+- Data de emissão
+- Tempo estimado de repouso
+- Assinatura e identificação do profissional
+
+Os documentos devem estar legíveis e sem rasuras.
+
+### Documentos que você precisa enviar ou levar
+
 - RG e CPF
 - Carteira de trabalho (todas que tiver)
 - Laudos médicos detalhados com CID (Código Internacional de Doenças)
@@ -108,7 +116,9 @@ Se preferir, ligue para a **Central 135** — o atendente agenda a perícia para
 - Receitas de medicamentos controlados
 - Comprovante de afastamento do trabalho
 
-**Dicas práticas para o dia da perícia:**
+Estas dicas valem se o INSS exigir perícia presencial.
+
+**Dicas práticas para o dia da perícia presencial:**
 
 - **Seja objetivo:** responda exatamente o que o perito perguntar. Não invente sintomas nem minimize sua condição.
 - **Descreva sua rotina:** explique como a doença ou lesão afeta seu dia a dia e sua capacidade de trabalhar.
@@ -116,8 +126,8 @@ Se preferir, ligue para a **Central 135** — o atendente agenda a perícia para
 - **Chegue cedo:** atraso pode cancelar seu agendamento e você perde a vez.
 - **Vá com roupa adequada:** se você tem problema na coluna, não vá de salto alto. Se tem problema no braço, não carregue peso. Parece óbvio, mas o perito observa tudo.
 
-**O que o perito avalia:**
-- Se a doença ou lesão realmente existe (com base nos documentos e exame físico)
+**O que é avaliado:**
+- Se a doença ou lesão realmente existe (com base nos documentos e, na perícia presencial, no exame físico)
 - Se ela te impede de trabalhar na sua função específica
 - Se a incapacidade é temporária ou permanente
 - Se você está em tratamento adequado
@@ -127,7 +137,7 @@ Se preferir, ligue para a **Central 135** — o atendente agenda a perícia para
 
 ## Erros comuns que levam ao indeferimento e como evitar
 
-Mais de 40% dos pedidos de auxílio-doença são negados na primeira tentativa. Conheça os erros mais comuns para não entrar nessa estatística.
+Muitos pedidos de auxílio-doença são negados na primeira tentativa. Conheça os erros mais comuns para não entrar nessa estatística.
 
 ### 1. Documentação médica insuficiente ou mal feita
 
@@ -143,9 +153,9 @@ Muita gente pede o benefício sem saber se está em dia com o INSS. Se você est
 
 ### 3. Faltar à perícia médica
 
-Parece básico, mas milhares de pessoas agendam a perícia e não comparecem. Sem justificativa, o processo é arquivado e você precisa começar tudo de novo.
+Parece básico, mas milhares de pessoas agendam a perícia e não comparecem. A remarcação é permitida uma única vez, pela Central 135 ou pelo Meu INSS, até 7 dias após a data marcada. Faltar, não remarcar ou cancelar o requerimento impede um novo pedido por 30 dias.
 
-**Como evitar:** anote a data em mais de um lugar (calendário do celular, agenda, bilhete na geladeira). Se não puder ir, cancele pelo Meu INSS com pelo menos 24 horas de antecedência.
+**Como evitar:** anote a data em mais de um lugar (calendário do celular, agenda, bilhete na geladeira) e, se precisar, remarque dentro do prazo.
 
 ### 4. Mentir ou exagerar os sintomas
 
@@ -163,7 +173,7 @@ Para empregados com carteira assinada, os primeiros 15 dias de afastamento são 
 
 Muita gente recebe o "não" do INSS e desiste. Mas a negativa administrativa não é o fim da linha.
 
-**Como evitar:** se o pedido foi negado, você tem **30 dias** para entrar com recurso no próprio Meu INSS. O recurso é analisado por outra junta médica, que pode reverter a decisão. Se o recurso for negado, ainda cabe ação judicial.
+**Como evitar:** se o pedido foi negado, você tem **30 dias** a contar da ciência da decisão para entrar com recurso pelo Meu INSS ou em uma agência, com agendamento de "Atendimento Específico" feito pela Central 135. O recurso é analisado por outra junta médica, que pode reverter a decisão. Se o recurso for negado, ainda cabe ação judicial.
 
 ### 7. Escolher o código errado no pedido
 
