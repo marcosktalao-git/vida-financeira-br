@@ -1,21 +1,16 @@
-﻿---
-title: "Como Consultar e Corrigir seu CNIS em 2026: Passo a Passo Completo"
+---
+title: "Como Consultar e Corrigir o CNIS em 2026: Passo a Passo"
 description: "Aprenda a consultar seu extrato CNIS pelo Meu INSS e descubra como corrigir erros e vínculos que podem atrasar ou negar a sua aposentadoria."
 pubDate: "2026-06-17"
-updatedDate: "2026-09-06"
-tags: ["INSS", "CNIS", "Aposentadoria"]
+updatedDate: "2026-12-05"
+tags: ["INSS", "Aposentadoria"]
 keywords: ["cnis", "consultar cnis", "corrigir cnis", "extrato inss", "como ver cnis"]
 heroImage: "../../assets/como-consultar-seu-cnis.jpg"
-affiliate_cta:
-  title: "Um erro no CNIS pode te custar anos de aposentadoria"
-  description: "Muita gente só descobre que tem vínculos faltando ou contribuições erradas na hora de pedir o benefício — e aí já é tarde. Nossa consultoria previdenciária revisa seu extrato agora e corrige o que for preciso, antes que isso te custe tempo e dinheiro."
-  buttonText: "Revisar meu CNIS agora"
-  url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
 Em 2024, um motorista de São José dos Campos pediu aposentadoria por idade com a certeza de ter 18 anos de contribuição. O INSS reconheceu 14. Faltavam quatro anos de uma transportadora que fechou em 2009 — vínculo que nunca entrou direito no Cadastro Nacional de Informações Sociais. Ele só descobriu depois do indeferimento. Com carteira antiga, holerites amarelados e duas testemunhas, o período foi incluído meses depois. O atraso custou benefício e nervos.
 
-O CNIS é o extrato que o INSS trata como verdade sobre a sua vida laboral. Consultar não é burocracia de quem “já está perto de se aposentar”: é o checkup que evita surpresa quando o pedido oficial entrar na fila. Abaixo, o caminho completo em 2026 — do login no [Meu INSS](https://meu.inss.gov.br) até correção online, documentos (incluindo militar e rural) e o que fazer quando a empresa sumiu do mapa.
+O CNIS é o extrato que o INSS trata como verdade sobre a sua vida laboral. Consultar não é burocracia de quem “já está perto de se aposentar”: é o checkup que evita surpresa quando o pedido oficial entrar na fila. Abaixo, o caminho completo em 2026 — do login no [Meu INSS](https://meu.inss.gov.br) até correção online, documentos (incluindo militar e rural) e o que fazer quando a empresa sumiu do mapa. O portal oficial do INSS fica em [gov.br/inss](https://www.gov.br/inss/pt-br).
 
 <!-- ADSENSE TOPO -->
 
@@ -51,7 +46,7 @@ Entre em [meu.inss.gov.br](https://meu.inss.gov.br) ou abra o app **Meu INSS** (
 Use CPF e senha. Conta com verificação em dois fatores reduz chance de invasão. Se ainda não tem cadastro, crie e eleve o nível da conta se o sistema pedir.
 
 **Passo 3 — Abra o Extrato de Contribuições (CNIS)**  
-No menu de serviços, busque por “CNIS”, “Extrato de Contribuições” ou “Extrato previdenciário”. Toque na opção oficial do INSS.
+No menu de serviços, procure **“Emitir Extrato de Contribuição (CNIS)”**. O serviço oficial também está descrito em [gov.br/servicos/emitir-extrato-de-contribuicao-cnis](https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis). Toque na opção oficial do INSS.
 
 **Passo 4 — Leia o extrato com calma**  
 A tela lista vínculos e competências. Observe:
@@ -103,12 +98,13 @@ Serviço militar, atividade rural e exposição a agentes nocivos muitas vezes *
 
 Na maior parte dos casos de vínculo CLT com documento em mãos, o caminho começa remoto.
 
-**1.** Acesse [meu.inss.gov.br](https://meu.inss.gov.br) → Extrato de Contribuições (CNIS)  
-**2.** Localize a opção de **atualizar**, **corrigir** ou **solicitar alteração** (a nomenclatura na interface pode variar; o serviço segue vinculado ao CNIS / atualização de vínculos)  
-**3.** Escolha o vínculo ou a competência com problema  
-**4.** Informe o que está errado (data, empregador, remuneração, inclusão de período)  
-**5.** Anexe os arquivos (PDF/JPG legíveis, preferencialmente coloridos, sem corte na margem da carteira)  
-**6.** Envie e **anote o número do protocolo**
+**1.** Acesse [meu.inss.gov.br](https://meu.inss.gov.br) → **“Emitir Extrato de Contribuição (CNIS)”**  
+**2.** Para dados cadastrais (nome, filiação, data de nascimento), use **“Atualizar Cadastro e/ou Benefício”** com documento oficial  
+**3.** Para acerto de vínculos e remunerações, reúna as provas e envie pelo próprio Meu INSS; se o serviço não abrir, use a [Central 135](https://www.gov.br/inss/pt-br/canais_atendimento/central-135) para orientação e agendamento  
+**4.** Escolha o vínculo ou a competência com problema  
+**5.** Informe o que está errado (data, empregador, remuneração, inclusão de período)  
+**6.** Anexe os arquivos (PDF/JPG legíveis, preferencialmente coloridos, sem corte na margem da carteira)  
+**7.** Envie e **anote o número do protocolo**
 
 Acompanhe em **Meus Pedidos**. Se o INSS pedir documento complementar, responda pelo próprio canal dentro do prazo — pedido sem resposta vira indeferimento por falta de prova.
 
@@ -119,7 +115,7 @@ Acompanhe em **Meus Pedidos**. Se o INSS pedir documento complementar, responda 
 - Documentos que o digitalização não resolveu (ilegibilidade, autenticidade)  
 - Casos de tempo rural, militar ou especial com análise mais complexa  
 
-Agende pelo Meu INSS / Central 135 e leve originais + cópias organizadas por vínculo (uma pasta por emprego ajuda o servidor e você).
+Agende pelo Meu INSS / [Central 135](https://www.gov.br/inss/pt-br/canais_atendimento/central-135) e leve originais + cópias organizadas por vínculo (uma pasta por emprego ajuda o servidor e você).
 
 ## Documentos que realmente funcionam (CLT, militar, rural)
 
@@ -172,7 +168,7 @@ Ainda dá para comprovar. Ordem sugerida:
 
 ## Prazos: quanto tempo a correção leva
 
-Os prazos variam conforme a fila e a complexidade:
+Os prazos abaixo são **estimativas práticas** de fila e complexidade, **não prazos legais fixos** — podem variar conforme a unidade e o volume de pedidos:
 
 | Tipo de pedido | Prazo típico (estimativa) |
 | --- | --- |
@@ -181,13 +177,11 @@ Os prazos variam conforme a fila e a complexidade:
 | Justificação administrativa / prova testemunhal | 60 a 120 dias úteis (ou mais) |
 | Controvérsia com indeferimento e recurso | meses — depende da via |
 
-Se o prazo informado no protocolo estourou, ligue na **Central 135** com CPF e número do pedido. Ouvidoria do INSS e canais de atendimento ao cidadão existem para cobrança de andamento — use com o protocolo em mãos, não só com reclamação genérica.
+Se o prazo informado no protocolo estourou, ligue na [Central 135](https://www.gov.br/inss/pt-br/canais_atendimento/central-135) com CPF e número do pedido. Ouvidoria do INSS e canais de atendimento ao cidadão existem para cobrança de andamento — use com o protocolo em mãos, não só com reclamação genérica.
 
 **Não espere o dia do requerimento da aposentadoria para iniciar correção demorada.** Quem precisa de JA deve começar com antecedência de vários meses.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: consultoria previdenciária -->
 
 ## Perguntas frequentes
 

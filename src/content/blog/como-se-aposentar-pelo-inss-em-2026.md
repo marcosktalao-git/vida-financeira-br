@@ -1,19 +1,19 @@
-﻿---
-title: "Como se Aposentar pelo INSS em 2026: Guia Completo e Atualizado"
-description: "Descubra o passo a passo para se aposentar pelo INSS em 2026. Regras atualizadas, tipos de aposentadoria, documentos necessários e como dar entrada no pedido."
+---
+title: "Como se Aposentar pelo INSS em 2026: Guia Completo"
+description: "Passo a passo para se aposentar pelo INSS em 2026: regras de transição, valores de contribuição, documentos e como pedir no Meu INSS."
 pubDate: "2026-06-16"
-updatedDate: "2026-11-30"
-tags: ["INSS", "Aposentadoria", "Previdência Social"]
+updatedDate: "2026-12-05"
+tags: ["INSS", "Aposentadoria"]
 keywords: ["aposentadoria", "inss", "como se aposentar", "previdencia social", "regras aposentadoria 2026"]
 heroImage: "../../assets/como-se-aposentar-pelo-inss-em-2026.jpg"
 affiliate_cta:
-  title: "Precisa de ajuda com sua aposentadoria?"
-  description: "Nossa consultoria previdenciária analisa seu histórico, calcula o melhor benefício e acompanha todo o processo no INSS."
-  buttonText: "Falar com especialista"
+  title: "Quer organizar suas finanças antes de se aposentar?"
+  description: "O Manual do Dinheiro ajuda você a planejar o orçamento, quitar dívidas e adaptar os gastos de casa para a fase da aposentadoria."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
-Em setembro de 2026, o piso previdenciário está em R$ 1.621 e o teto do INSS em cerca de R$ 8.475. Entre esses dois extremos, o valor que você vai receber — e *quando* pode pedir — depende de uma combinação de idade, tempo de contribuição e da regra que se aplica ao seu histórico. Quem já contribuía antes da Reforma de 13 de novembro de 2019 ainda pode usar regras de transição; quem entrou depois segue a regra permanente. Misturar as duas na cabeça é o erro mais caro que existe nesse assunto.
+Em setembro de 2026, o piso previdenciário está em R$ 1.621,00 e o teto do INSS em R$ 8.475,55, conforme o Decreto nº 12.797/2025 e a Portaria Interministerial MPS/MF nº 13/2026. Entre esses dois extremos, o valor que você vai receber — e *quando* pode pedir — depende de uma combinação de idade, tempo de contribuição e da regra que se aplica ao seu histórico. Quem já contribuía antes da Reforma de 13 de novembro de 2019 ainda pode usar regras de transição; quem entrou depois segue a regra permanente. Misturar as duas na cabeça é o erro mais caro que existe nesse assunto.
 
 Este texto é um mapa operacional: o que conferir no [Meu INSS](https://meu.inss.gov.br), quais números valem em 2026, que documentos o pedido exige e como evitar negativa por falha no CNIS. Não substitui simulação oficial nem análise de um especialista em caso complexo, mas organiza o caminho para você não dar entrada no escuro.
 
@@ -77,7 +77,7 @@ No pedágio 100%, o coeficiente pode ser mais favorável. Por isso a simulação
 
 O valor do benefício depende do que entrou no sistema — e quanto entra depende do seu vínculo.
 
-**Empregado com carteira assinada (CLT):** o desconto é progressivo por faixa, não uma alíquota única sobre o salário inteiro.
+**Empregado com carteira assinada (CLT):** o desconto é progressivo por faixa, não uma alíquota única sobre o salário inteiro. A tabela oficial está em [gov.br/inss — Tabela de contribuição mensal](https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal).
 
 | Faixa de salário | Alíquota |
 |------------------|----------|
@@ -113,7 +113,7 @@ Cada um tem regra própria de carência e de renda; os guias específicos estão
 No Meu INSS, emita o extrato do Cadastro Nacional de Informações Sociais. Confira vínculos, salários e períodos sem remuneração. Erro aqui é a causa nº 1 de atraso e negativa. Guia completo: [como consultar seu CNIS](/blog/como-consultar-seu-cnis/).
 
 **2. Simule todas as regras**  
-Use “Simular Aposentadoria”. Anote data estimada e valor de cada opção. Se alguma regra não aparecer e você acha que tem direito, o CNIS provavelmente está incompleto.
+Use o serviço **Simular Aposentadoria** no Meu INSS ([gov.br/servicos/simular-aposentadoria](https://www.gov.br/pt-br/servicos/simular-aposentadoria)). Anote data estimada e valor de cada opção. Se alguma regra não aparecer e você acha que tem direito, o CNIS provavelmente está incompleto.
 
 **3. Separe documentos antes de clicar em “Pedir”**  
 CPF, documento com foto, comprovante de residência, CTPS (todas), carnês GPS/DAE se houver, PPP se for especial, provas rurais se for o caso.
@@ -127,7 +127,7 @@ Se o INSS pedir complemento, o relógio do processo depende da sua resposta. Ign
 **6. Agende perícia só se o sistema exigir**  
 Incapacidade permanente e alguns casos de deficiência passam por avaliação presencial ou teleperícia, conforme disponibilidade.
 
-Telefone **135** continua sendo canal oficial para dúvidas e protocolo.
+Telefone [135 (Central de Atendimento do INSS)](https://www.gov.br/inss/pt-br/canais_atendimento/central-135) continua sendo canal oficial para dúvidas e protocolo.
 
 <!-- ADSENSE MEIO -->
 
@@ -169,8 +169,6 @@ Se o processo parado sem resposta:
 5. **Casos mistos (CLT + MEI + rural + especial)** — vale parecer técnico. Um pedido “simples” mal montado custa mais que uma consulta bem feita.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: consultoria previdenciária -->
 
 ## Perguntas frequentes
 

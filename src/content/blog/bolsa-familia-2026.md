@@ -1,19 +1,19 @@
-﻿---
-title: "Bolsa Família 2026: Valores Atualizados, Regras e Como Consultar"
+---
+title: "Bolsa Família 2026: Valores, Regras e Como Consultar"
 description: "Veja os valores atualizados do Bolsa Família em 2026, quem tem direito, como consultar o pagamento, as regras de proteção e o calendário do benefício."
 pubDate: "2026-06-24"
-updatedDate: "2026-09-06"
-tags: ["Benefícios Sociais", "Bolsa Família", "Finanças Familiares"]
+updatedDate: "2026-12-05"
+tags: ["Benefícios Sociais", "Finanças Familiares"]
 keywords: ["bolsa familia 2026", "valor bolsa familia", "calendario bolsa familia", "quem tem direito bolsa familia", "consultar bolsa familia"]
 heroImage: "../../assets/bolsa-familia-2026.jpg"
 affiliate_cta:
-  title: "Quer aumentar sua renda além do benefício?"
-  description: "Conheça um guia prático e gratuito de como formalizar um pequeno negócio e gerar renda extra sem perder o direito ao Bolsa Família."
-  buttonText: "Quero aumentar minha renda"
+  title: "Quer organizar o orçamento da família e sair das dívidas?"
+  description: "O Manual do Dinheiro é um guia prático para controlar os gastos de casa, fugir dos juros altos e planejar o mês sem aperto."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
-O número que decide quem entra no Bolsa Família em 2026 continua sendo **R$ 218 de renda por pessoa por mês**. Não é rumor de rede social: é o critério oficial de elegibilidade usado pelo Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome ([MDS](https://www.gov.br/mds)). Em cima disso, o programa soma um piso de **R$ 600 por família** e adicionais por criança, gestante e adolescente — e ainda existe a [Regra de Proteção](https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia/regra-de-protecao/regras-de-protecao) para quem consegue emprego e a renda sobe um pouco acima do limite.
+O número que decide quem entra no Bolsa Família em 2026 continua sendo **R$ 218 de renda por pessoa por mês**. Não é rumor de rede social: é o critério oficial de elegibilidade usado pelo Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome ([MDS](https://www.gov.br/mds)). O programa é regido pela [Lei nº 14.601/2023](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14601.htm). Em cima disso, o programa soma um piso de **R$ 600 por família** e adicionais por criança, gestante e adolescente — e ainda existe a [Regra de Proteção](https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia) para quem consegue emprego e a renda sobe um pouco acima do limite.
 
 Este guia organiza valores, quem pode receber, como consultar sem cair em golpe e o que realmente bloqueia o benefício. Regras de programas sociais mudam; na dúvida, priorize o app Bolsa Família, o [gov.br/mds](https://www.gov.br/mds) e o CRAS do município.
 
@@ -50,7 +50,7 @@ Some **todos** os rendimentos da casa (salário, bico declarado, pensão, aposen
 
 ### CadÚnico atualizado
 
-Inscrição e atualização são gratuitas no CRAS (ou posto de cadastramento do município). Leve documentos de todos os moradores: RG/CPF, comprovante de endereço, certidões. Há fluxo de pré-cadastro digital em alguns municípios, mas a entrevista presencial costuma ser exigida para validar o cadastro.
+Inscrição e atualização são gratuitas no CRAS (ou posto de cadastramento do município). Leve documentos de todos os moradores: RG/CPF, comprovante de endereço, certidões. Há fluxo de pré-cadastro digital em alguns municípios, mas a entrevista presencial costuma ser exigida para validar o cadastro. As regras oficiais do CadÚnico estão em [gov.br/mds/cadastro-unico](https://www.gov.br/mds/pt-br/acoes-e-programas/cadastro-unico).
 
 Atualize sempre que mudar renda, endereço, nascimento, saída ou entrada de alguém na casa. Cadastro parado **mais de 24 meses** é motivo clássico de bloqueio.
 
@@ -63,7 +63,7 @@ Estrutura vigente (confirme no extrato do app, porque adicionais dependem da com
 | Benefício de renda / piso familiar | Família elegível | **R$ 600** (mínimo por família) |
 | Benefício Primeira Infância (BPI) | Criança de 0 a 6 anos incompletos | **R$ 150** por criança |
 | Benefício Variável Familiar (BVF) | Gestante, nutriz e criança/adolescente de 7 a 18 anos incompletos | **R$ 50** por pessoa enquadrada |
-| Auxílio Gás | Famílias do programa (calendário bimestral) | Valor próximo ao botijão de 13 kg (varia; use o extrato oficial) |
+| Gás do Povo | Famílias do programa (vales para recarga) | Vale para botijão de 13 kg em revenda credenciada (calendário por tamanho da família) |
 
 **Exemplo de composição:** casal + filho de 4 anos + filha de 10 anos:
 
@@ -71,7 +71,7 @@ Estrutura vigente (confirme no extrato do app, porque adicionais dependem da com
 - BPI (4 anos): + R$ 150  
 - BVF (10 anos): + R$ 50  
 - **Total mensal: R$ 800**  
-- Auxílio Gás: a cada dois meses (media mensal depende do valor vigente do botijão)
+- Gás do Povo: vales para recarga gratuita do botijão de 13 kg, conforme calendário e tamanho da família (veja abaixo)
 
 Família só com adultos elegíveis: em regra, o piso de R$ 600. Família com duas crianças pequenas: R$ 600 + R$ 150 + R$ 150 = R$ 900, antes de outros variáveis.
 
@@ -81,7 +81,7 @@ Esses valores são a referência usada em 2026; reajustes e redesenhos de adicio
 
 ## Regra de Proteção: o que acontece se a renda subir
 
-Segundo o MDS, se a renda por pessoa passa de R$ 218 mas fica **até R$ 706**, a família pode permanecer no programa recebendo **50% do benefício** por até **18 meses** (parâmetros atualizados a partir de julho de 2025). Quem entrou na proteção **até junho de 2025** manteve regras anteriores (teto e prazo diferentes — até 24 meses / referência de R$ 759, conforme a norma vigente na época).
+Segundo o MDS, se a renda por pessoa passa de R$ 218 mas fica **até R$ 706**, a família pode permanecer no programa recebendo **50% do benefício** por até **12 meses** (parâmetros da Portaria MDS nº 1.084/2025, para ingressos a partir de julho de 2025). Rendas estáveis ou permanentes (aposentadoria, pensão, BPC) têm transição menor, de até 2 meses, com regras próprias para BPC de pessoa com deficiência. Quem entrou na proteção **até junho de 2025** manteve regras anteriores (até 24 meses e referência de R$ 759, conforme a norma vigente na época). O programa também prevê o **Retorno Garantido**, que assegura a volta imediata ao benefício a quem sair da Regra de Proteção e voltar a se enquadrar no critério de renda.
 
 Na prática: conseguir um emprego formal não deve ser escondido no CadÚnico. Omitir renda é risco de bloqueio por inconsistência e de cobrança de valores indevidos. O caminho correto é atualizar o cadastro e deixar a Regra de Proteção operar.
 
@@ -91,10 +91,10 @@ Quem tem pessoa com deficiência recebendo BPC na família também precisa olhar
 
 O programa exige contrapartidas:
 
-- **Educação:** frequência escolar mínima (referência usual: 60% para 4–5 anos; 75% para 6–18 anos incompletos — confirme no app/CRAS se houver comunicado local).
+- **Educação:** frequência escolar mínima (referência usual: 60% para 4 a 6 anos incompletos; 75% para 6 a 18 anos incompletos — confirme no app/CRAS se houver comunicado local).
 - **Saúde:** vacinação de crianças, pré-natal de gestantes, acompanhamento de nutrizes e nutrição conforme calendário do SUS/estratégia do programa.
 
-O descumprimento costuma seguir escala: advertência → bloqueio → cancelamento se persistir. Escola e posto de saúde reportam; o responsável familiar acompanha pendências no aplicativo Bolsa Família.
+O descumprimento costuma seguir escala: advertência → bloqueio → cancelamento se persistir. Escola e posto de saúde reportam; o responsável familiar acompanha pendências no aplicativo Bolsa Família. Dúvidas sobre pagamento pelo telefone **111** (Caixa) e sobre o programa pelo **121** (MDS).
 
 ## Calendário de pagamentos (lógica do NIS)
 
@@ -122,8 +122,6 @@ Se a família está no limite de renda e o benefício não cobre o essencial, or
 
 <!-- ADSENSE FINAL -->
 
-<!-- AFILIADO: renda extra guia -->
-
 ## Perguntas frequentes
 
 ### Quem recebe Bolsa Família pode ter carteira assinada?
@@ -144,11 +142,11 @@ Não. Inscrição e atualização são gratuitas. Cobrança de “despachante do
 
 ### Renda passou de R$ 218 — perco tudo no mês seguinte?
 
-Não necessariamente. Se ficar até R$ 706 por pessoa, a [Regra de Proteção](https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia/regra-de-protecao/regras-de-protecao) pode manter 50% do benefício por até 18 meses (regras atuais pós-jul/2025). Acima disso, a saída do programa é o cenário esperado. Sempre atualize o cadastro com a renda real.
+Não necessariamente. Se ficar até R$ 706 por pessoa, a [Regra de Proteção](https://www.gov.br/mds/pt-br/acoes-e-programas/bolsa-familia) pode manter 50% do benefício por até 12 meses (regras atuais pós-jul/2025, para rendas de trabalho). Rendas estáveis ou permanentes, como aposentadoria, pensão e BPC, têm transição menor e regras próprias. Acima disso, a saída do programa é o cenário esperado, mas o Retorno Garantido permite voltar se a renda cair de novo. Sempre atualize o cadastro com a renda real.
 
-### Auxílio Gás entra todo mês?
+### Gás do Povo entra todo mês?
 
-Não. É pagamento **bimestral** (a cada dois meses) para quem está no Bolsa Família, com valor atrelado à referência do botijão. O extrato no Caixa Tem mostra a competência. Não misture Auxílio Gás com o piso mensal de R$ 600 na conta do orçamento.
+Não. O antigo repasse em dinheiro do Auxílio Gás deu lugar ao [Gás do Povo](https://www.gov.br/mds/pt-br/acoes-e-programas/gas-do-povo), com **vales para recarga gratuita de botijão de 13 kg** em revendas credenciadas — não é depósito em dinheiro junto à parcela mensal. A regra é de **1 vale a cada 3 meses** para famílias de 2 a 3 pessoas e **1 vale a cada 2 meses** para famílias de 4 ou mais pessoas. A consulta é feita no app **Meu Social**. Não misture o Gás do Povo com o piso mensal de R$ 600 na conta do orçamento.
 
 ## Fechando com o que importa
 
