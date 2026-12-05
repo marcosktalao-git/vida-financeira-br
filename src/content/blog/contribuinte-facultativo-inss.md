@@ -1,16 +1,11 @@
-﻿---
+---
 title: "Contribuinte Facultativo INSS Vale a Pena em 2026?"
 description: "Entenda o que é contribuinte facultativo do INSS, quem pode ser, quanto custa e se realmente vale a pena contribuir para garantir sua aposentadoria."
 pubDate: "2026-06-27"
-updatedDate: "2026-11-30"
-tags: ["INSS", "Aposentadoria", "Previdência Social"]
+updatedDate: "2026-12-05"
+tags: ["INSS", "Aposentadoria"]
 keywords: ["contribuinte facultativo", "facultativo inss", "contribuinte facultativo vale a pena", "como ser facultativo inss", "contribuir inss sem trabalhar"]
 heroImage: "../../assets/contribuinte-facultativo-inss.jpg"
-affiliate_cta:
-  title: "Quer garantir sua aposentadoria mesmo sem emprego formal?"
-  description: "Nossa consultoria previdenciária avalia seu histórico e te mostra a estratégia ideal de contribuição para chegar à aposentadoria no menor tempo e com o maior benefício possível."
-  buttonText: "Quero planejar minha aposentadoria"
-  url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
 Estar desempregado ou trabalhar por conta própria sem renda fixa traz uma preocupação: ficar sem proteger a aposentadoria? Existe uma alternativa que muita gente desconhece: o contribuinte facultativo do INSS.
@@ -120,11 +115,11 @@ Disponível apenas para quem já era filiado ao INSS antes de 13/11/2019 e contr
 
 **Auxílio-doença (incapacidade temporária)**
 
-Se você ficar doente ou sofrer um acidente que o impeça de trabalhar, pode pedir o auxílio-doença. Esse benefício exige carência de 12 meses de contribuição e vale para todos os planos, mas no de 11% ou 5% o valor fica limitado ao salário mínimo.
+Se você ficar doente ou sofrer um acidente que o impeça de trabalhar, pode pedir o auxílio-doença. Esse benefício exige em regra carência de 12 meses de contribuição (dispensada em caso de acidente de qualquer natureza ou doença grave prevista em lei) e vale para todos os planos, ficando limitado ao salário mínimo no de 11% ou 5%.
 
 **Salário-maternidade**
 
-Mulheres contribuintes facultativas têm direito ao salário-maternidade por 120 dias, desde que tenham pelo menos 10 contribuições pagas.
+Mulheres contribuintes facultativas têm direito ao salário-maternidade por 120 dias. Após decisão do STF nas ADIs 2110 e 2111, não há mais carência de 10 meses: basta ter 1 contribuição em dia e manter a qualidade de segurada.
 
 **Pensão por morte**
 
@@ -173,7 +168,7 @@ O processo é simples e totalmente online. Você não precisa sair de casa.
 
 **Passo 1 — Faça login no Meu INSS**
 
-Acesse [meu.inss.gov.br](https://meu.inss.gov.br) ou abra o aplicativo Meu INSS. Faça login com seu CPF e senha do Gov.br. Se não tiver conta, crie uma — é rápido e gratuito.
+Acesse [meu.inss.gov.br](https://meu.inss.gov.br) (e confira as alíquotas vigentes na [tabela oficial do INSS](https://www.gov.br/inss/pt-br/direitos-e-deveres/inscricao-e-contribuicao/tabela-de-contribuicao-mensal)) ou abra o aplicativo Meu INSS. Faça login com seu CPF e senha do Gov.br. Se não tiver conta, crie uma — é rápido e gratuito.
 
 **Passo 2 — Solicite a inscrição**
 
@@ -206,8 +201,6 @@ Depois de alguns dias, a contribuição aparece no seu extrato CNIS. Confira se 
 **Dica importante:** guarde todos os comprovantes de pagamento. Se houver algum problema de processamento, você tem como comprovar que pagou.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: consultoria previdenciária -->
 
 ## Perguntas frequentes sobre contribuinte facultativo
 

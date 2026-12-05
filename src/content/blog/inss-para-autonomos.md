@@ -1,16 +1,11 @@
-﻿---
+---
 title: "INSS para Autônomos em 2026: Como Funciona e Como Contribuir"
 description: "Entenda como funciona o INSS para trabalhadores autônomos em 2026, quais alíquotas pagar, como contribuir e quais benefícios você tem direito."
 pubDate: "2026-06-30"
-updatedDate: "2026-12-02"
-tags: ["INSS", "Autônomo", "Previdência Social"]
+updatedDate: "2026-12-05"
+tags: ["INSS", "Aposentadoria"]
 keywords: ["inss para autonomos", "contribuição autonomo inss", "autonomo inss 2026", "como pagar inss autonomo", "aliquota inss autonomo"]
 heroImage: "../../assets/inss-para-autonomos.jpg"
-affiliate_cta:
-  title: "Trabalha por conta própria e não sabe quanto pagar de INSS?"
-  description: "Nossa consultoria previdenciária analisa seu perfil de autônomo e te mostra a alíquota certa, como pagar corretamente e como garantir sua aposentadoria sem gastar mais do que precisa."
-  buttonText: "Quero entender meu INSS"
-  url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
 Se você trabalha por conta própria, tem uma notícia boa e uma ruim. A ruim: ninguém desconta o INSS do seu salário automaticamente. Você precisa fazer isso sozinho. A boa: você pode escolher o valor sobre o qual contribui, tem flexibilidade para pagar quando quiser e, se contribuir direitinho, tem direito a todos os benefícios do INSS.
@@ -132,7 +127,7 @@ Se você atrasar o pagamento, pode pagar depois com juros e multa. O sistema cal
 **Códigos de complementação**
 
 - **1907** — para quem teve 11% retido pela empresa e quer completar os 20% do plano integral
-- **1910** — para o MEI que quer reforçar a contribuição e melhorar o benefício
+- **1910** — para o MEI completar 15% sobre 1 salário mínimo (alcançando 20% sobre o piso) para regras de transição e CTC; ele não eleva o valor acima de 1 salário mínimo
 
 O complemento é calculado sobre a diferença, com os acréscimos legais, e o mês passa a contar no plano integral depois do processamento.
 
@@ -164,11 +159,11 @@ Homens com 35 anos de contribuição e mulheres com 30 anos, dentro das regras d
 
 **Auxílio-doença**
 
-Se você ficar doente ou sofrer um acidente que o impeça de trabalhar, pode pedir o auxílio-doença. Exige carência de 12 meses de contribuição. O valor é calculado com base na sua média de contribuições.
+Se você ficar doente ou sofrer um acidente que o impeça de trabalhar, pode pedir o auxílio-doença. Exige em regra carência de 12 meses de contribuição (dispensada em acidentes de qualquer natureza ou doenças graves previstas em lei). O valor é calculado com base na sua média de contribuições.
 
 **Salário-maternidade**
 
-Autônomas contribuintes têm direito a 120 dias de salário-maternidade. Exige carência de 10 meses de contribuição.
+Autônomas contribuintes têm direito a 120 dias de salário-maternidade. Após decisão do STF nas ADIs 2110 e 2111, não há mais carência de 10 meses: basta 1 contribuição em dia e qualidade de segurada.
 
 **Pensão por morte**
 
@@ -246,8 +241,6 @@ Calcule quanto tempo falta para você se aposentar, quanto você vai pagar de co
 Exemplo simples: contribuir por 20 anos pelo plano de 11% custa cerca de R$ 42.794 no total (R$ 178,31 × 12 × 20). Depois, você recebe um salário mínimo por mês pelo resto da vida. Se viver 20 anos após se aposentar, recebe R$ 389.040 (20 anos × 12 × R$ 1.621, sem contar os reajustes anuais). O retorno é de mais de 9 vezes o valor investido. Para a mulher, a carência cai para 15 anos; para o homem que já era segurado antes da reforma, também.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: consultoria previdenciária -->
 
 ## Perguntas frequentes sobre INSS para autônomos
 

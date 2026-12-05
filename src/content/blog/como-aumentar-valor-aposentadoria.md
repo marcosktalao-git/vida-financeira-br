@@ -1,16 +1,11 @@
-﻿---
+---
 title: "Como Aumentar o Valor da Aposentadoria pelo INSS em 2026"
 description: "Descubra estratégias legais para aumentar o valor da sua aposentadoria pelo INSS em 2026, desde contribuir mais até escolher a regra certa na hora certa."
 pubDate: "2026-06-29"
-updatedDate: "2026-11-30"
-tags: ["INSS", "Aposentadoria", "Previdência Social"]
+updatedDate: "2026-12-05"
+tags: ["INSS", "Aposentadoria"]
 keywords: ["como aumentar aposentadoria", "aumentar valor aposentadoria", "aposentadoria maior inss", "aumentar beneficio inss", "melhorar aposentadoria 2026"]
 heroImage: "../../assets/como-aumentar-valor-aposentadoria.jpg"
-affiliate_cta:
-  title: "Descubra quanto você poderia receber a mais na aposentadoria"
-  description: "Uma análise previdenciária completa pode mostrar estratégias que aumentam seu benefício em centenas de reais por mês. Nossa consultoria faz essa conta por você."
-  buttonText: "Quero aumentar minha aposentadoria"
-  url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
 Milhares de brasileiros se aposentam todo mês recebendo menos do que poderiam. Não por erro do INSS, mas porque pedem o benefício antes do momento ideal ou escolhem a regra errada.
@@ -96,19 +91,19 @@ Nem sempre a regra mais rápida é a melhor. O Pedágio 100%, por exemplo, exige
 
 **4. Trabalhe mais alguns anos**
 
-Como vimos, cada ano adicional acima do mínimo aumenta o percentual em 2%. Se você tem 50 anos e está saudável, trabalhar até os 55 ou 60 pode praticamente dobrar o valor do benefício em relação a se aposentar o mais cedo possível.
+Como vimos, cada ano adicional acima do mínimo aumenta o percentual em 2%. Cada 5 anos extras acima do tempo mínimo acrescentam 10 pontos percentuais no coeficiente (e 10 anos extras acrescentam 20 pontos percentuais), além de poder melhorar a média se os novos salários forem mais altos.
 
 **5. Inclua períodos especiais com conversão**
 
-Se você trabalhou em condições insalubres, esse tempo pode ser convertido com acréscimo. Por exemplo, 5 anos de atividade especial podem se transformar em 7 anos de tempo comum (dependendo do agente). Isso aumenta seu tempo total e pode melhorar o percentual.
+Se você trabalhou em condições insalubres ou perigosas **até 13/11/2019** (antes da Reforma da Previdência), esse período pode ser convertido em tempo comum com acréscimo (por exemplo, 5 anos especiais podem virar 7 anos comuns para homens no fator 1,4). Períodos especiais após 13/11/2019 não permitem mais conversão. Isso aumenta seu tempo total e pode melhorar o percentual.
 
 **6. Inclua tempo de serviço militar e rural**
 
-Períodos que você nem lembrava podem ser contados. Serviço militar obrigatório, trabalho rural antes de 1991, tempo de estudante em escola técnica — tudo isso pode ser somado ao seu tempo de contribuição.
+Períodos que você nem lembrava podem ser contados. Serviço militar obrigatório, trabalho rural antes de 1991 e período como aluno-aprendiz em escola técnica pública com comprovação de retribuição pecuniária à conta do orçamento público (Súmula 96 do TCU) podem ser averbados no seu tempo de contribuição.
 
 **7. Descarte contribuições baixas (se a regra permitir)**
 
-Nas regras pós-reforma, o INSS permite descartar contribuições que prejudicam sua média. Por exemplo, se você contribuiu alguns meses com valores muito baixos, pode excluí-los do cálculo. Isso aumenta a média e, consequentemente, o valor do benefício.
+Nas regras pós-reforma, é possível descartar contribuições baixas que reduzam a média, desde que você mantenha o tempo mínimo exigido na regra e respeite o divisor mínimo de 108 contribuições (60% do período desde julho de 1994, conforme a Lei nº 14.331/2022).
 
 <!-- ADSENSE MEIO -->
 
@@ -193,7 +188,7 @@ Não. O INSS calcula a média de todas as suas contribuições desde julho de 19
 
 **Mito: contribuir como MEI aumenta o valor igual a contribuir como autônomo**
 
-O MEI contribui com 5% do salário mínimo (R$ 81,05). Essa contribuição não conta para tempo de contribuição e limita o benefício ao mínimo. Não adianta ser MEI esperando construir um benefício alto. Se você é MEI, entenda melhor no guia sobre [aposentadoria do MEI](/blog/aposentadoria-do-mei/) como funciona a contagem desse tempo.
+O MEI contribui no DAS com 5% de INSS sobre o salário mínimo (R$ 81,05, somado ao ICMS/ISS até R$ 82,05 a R$ 87,05). A guia 1910 (15%) completa 20% no piso para regras de transição e CTC, mas não eleva o valor acima de 1 salário mínimo — para isso é preciso exercer atividade concomitante fora do MEI no código 1007. Se você é MEI, entenda melhor no guia sobre [aposentadoria do MEI](/blog/aposentadoria-do-mei/) como funciona a contagem desse tempo.
 
 **Mito: existe uma fórmula secreta para receber o teto do INSS**
 
@@ -205,8 +200,6 @@ O INSS é obrigado a reajustar todos os benefícios anualmente pela inflação (
 
 <!-- ADSENSE FINAL -->
 
-<!-- AFILIADO: consultoria previdenciária -->
-
 ## Perguntas frequentes sobre como aumentar o valor da aposentadoria
 
 ### Se eu receber por fora, meu salário de contribuição aumenta?
@@ -215,7 +208,7 @@ Não. O INSS só considera o valor que está registrado como salário de contrib
 
 ### Posso descartar contribuições baixas para aumentar a média?
 
-Sim, nas regras pós-reforma o INSS permite descartar contribuições que reduzem sua média, desde que você mantenha o tempo mínimo de contribuição exigido. O próprio sistema do INSS faz esse descarte automaticamente na simulação e na concessão.
+Sim, nas regras pós-reforma o cálculo permite descartar contribuições que reduzem a média, respeitando o tempo mínimo de contribuição da regra escolhida e o divisor mínimo de 108 competências (Lei nº 14.331/2022).
 
 ### Adiar a aposentadoria sempre aumenta o valor?
 

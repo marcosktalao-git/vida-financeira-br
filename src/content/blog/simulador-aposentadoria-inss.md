@@ -1,16 +1,11 @@
-﻿---
-title: "Simulador de Aposentadoria INSS 2026: Como Usar e o Que Observar"
+---
+title: "Simulador de Aposentadoria INSS 2026: Como Usar e Entender"
 description: "Aprenda a usar o simulador de aposentadoria do Meu INSS em 2026, entenda os resultados e saiba como se planejar para pedir o benefício no momento certo."
 pubDate: "2026-06-28"
-updatedDate: "2026-11-30"
-tags: ["INSS", "Aposentadoria", "Previdência Social"]
+updatedDate: "2026-12-05"
+tags: ["INSS", "Aposentadoria"]
 keywords: ["simulador aposentadoria", "simular aposentadoria inss", "calcular aposentadoria online", "simulador meu inss", "quando vou me aposentar"]
 heroImage: "../../assets/simulador-aposentadoria-inss.jpg"
-affiliate_cta:
-  title: "A simulação mostrou algo que não faz sentido?"
-  description: "O simulador do INSS nem sempre considera todos os períodos corretamente. Nossa consultoria previdenciária faz uma análise manual completa e encontra a data e regra mais vantajosa para você."
-  buttonText: "Quero uma análise completa"
-  url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
 Antes de pedir a aposentadoria, todo trabalhador deveria fazer uma coisa: usar o simulador do Meu INSS. É uma ferramenta gratuita que calcula quanto tempo de contribuição você já tem e mostra em que data você pode se aposentar em cada regra disponível.
@@ -48,7 +43,7 @@ Abra o site [meu.inss.gov.br](https://meu.inss.gov.br) no seu computador ou o ap
 
 **Passo 2 — Encontre o simulador**
 
-No menu principal, clique em "Simular Aposentadoria". Você também pode buscar diretamente por "Simulador de Aposentadoria" na barra de pesquisa do Meu INSS.
+No menu principal (ou pelo serviço oficial [Simular Aposentadoria no gov.br](https://www.gov.br/pt-br/servicos/simular-aposentadoria) e [emitir extrato CNIS](https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis)), clique em "Simular Aposentadoria". Você também pode buscar diretamente por "Simulador de Aposentadoria" na barra de pesquisa do Meu INSS.
 
 **Passo 3 — Confira seus dados**
 
@@ -219,8 +214,6 @@ Salve o PDF da simulação. Anote a data em que foi gerada. Se o INSS mudar a in
 
 <!-- ADSENSE FINAL -->
 
-<!-- AFILIADO: consultoria previdenciária -->
-
 ## Perguntas frequentes sobre o simulador de aposentadoria
 
 ### O valor que o simulador mostra é o que vou receber?
@@ -241,7 +234,7 @@ Sim. Se você é contribuinte facultativo e tem contribuições registradas no C
 
 ### O simulador considera o descarte de contribuições para aumentar o valor?
 
-Nas regras pós-reforma, a lei permite descartar contribuições muito baixas para melhorar a média do salário de benefício. O simulador mais recente do Meu INSS já faz esse descarte automaticamente, mas vale conferir se o valor final faz sentido com seu histórico de contribuições.
+Nas regras pós-reforma, o cálculo permite descartar contribuições baixas para melhorar a média, desde que se mantenha o tempo mínimo da regra e se respeite o divisor mínimo de 108 contribuições (Lei nº 14.331/2022). Confira sempre o extrato CNIS para validar se o simulador considerou todas as competências.
 
 ## Conclusão
 

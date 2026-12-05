@@ -1,16 +1,11 @@
-﻿---
+---
 title: "Como Calcular seu Tempo de Contribuição no INSS em 2026"
 description: "Aprenda a calcular seu tempo de contribuição no INSS em 2026, entenda o que conta e o que não conta, e veja como se planejar para a aposentadoria."
 pubDate: "2026-06-25"
-updatedDate: "2026-06-25"
-tags: ["INSS", "Aposentadoria", "Previdência Social"]
+updatedDate: "2026-12-05"
+tags: ["INSS", "Aposentadoria"]
 keywords: ["tempo de contribuição inss", "calcular tempo contribuição", "como calcular aposentadoria", "tempo contribuição 2026", "contagem tempo inss"]
 heroImage: "../../assets/como-calcular-tempo-de-contribuicao-inss.jpg"
-affiliate_cta:
-  title: "Quer saber exatamente quando você pode se aposentar?"
-  description: "Nossa consultoria previdenciária analisa seu histórico completo no CNIS, calcula seu tempo real de contribuição e aponta a data mais vantajosa para pedir o benefício."
-  buttonText: "Calcular minha aposentadoria"
-  url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
 Antes de pedir a aposentadoria, você precisa saber uma coisa: quanto tempo você já contribuiu para o INSS. Pode parecer óbvio, mas milhares de brasileiros pedem o benefício sem fazer essa conta e descobrem só na resposta do INSS que não cumpriram o tempo mínimo.
@@ -45,7 +40,7 @@ Se você trabalha por conta própria e paga o carnê (GPS), cada mês pago conta
 
 **Microempreendedor Individual (MEI)**
 
-O MEI contribui com um valor fixo mensal (5% do salário mínimo). Esse período conta para aposentadoria por idade e, com complementação, para aposentadoria por tempo de contribuição.
+O MEI contribui com 5% de INSS sobre o salário mínimo no DAS. Esse período conta para aposentadoria por idade e, com complementação de 15% pela GPS 1910, também para regras de transição e emissão de CTC.
 
 **Contribuição como facultativo**
 
@@ -111,7 +106,7 @@ Entre no site [meu.inss.gov.br](https://meu.inss.gov.br) ou baixe o aplicativo M
 
 **Passo 2 — Baixe seu extrato CNIS**
 
-No menu, clique em "Extrato de Contribuições (CNIS)". Você vai ver a lista completa de todos os vínculos e contribuições registrados no seu nome. Baixe o PDF e também o arquivo XML.
+No menu (ou pelo serviço [emitir extrato CNIS no gov.br](https://www.gov.br/pt-br/servicos/emitir-extrato-de-contribuicao-cnis)), clique em "Extrato de Contribuições (CNIS)". Você vai ver a lista completa de todos os vínculos e contribuições registrados no seu nome. Baixe o PDF e também o arquivo XML.
 
 **Passo 3 — Some os períodos manualmente**
 
@@ -119,7 +114,7 @@ Pegue cada vínculo e anote a data de início e fim. Some todos os períodos par
 
 **Passo 4 — Use a ferramenta de simulação do INSS**
 
-Dentro do próprio Meu INSS, vá em "Simular Aposentadoria". O sistema faz a conta automaticamente com base nos dados do seu CNIS. Ele mostra:
+Dentro do próprio Meu INSS (ou no serviço [simular aposentadoria no gov.br](https://www.gov.br/pt-br/servicos/simular-aposentadoria)), vá em "Simular Aposentadoria". O sistema faz a conta automaticamente com base nos dados do seu CNIS. Ele mostra:
 
 - Quanto tempo total de contribuição você tem
 - Qual regra de aposentadoria é mais vantajosa
@@ -160,7 +155,7 @@ Se você trabalhou e não contribuiu em algum período — mesmo como autônomo 
 
 **Continue contribuindo como facultativo**
 
-Se você está desempregado mas perto de completar o tempo mínimo, vale a pena pagar o carnê como contribuinte facultativo. O valor é baseado no salário mínimo (de 5% a 20%, dependendo do plano).
+Se você está desempregado mas perto de completar o tempo mínimo, vale a pena pagar o carnê como contribuinte facultativo. O valor varia conforme o plano (5% baixa renda exclusivo com CadÚnico sem renda própria, 11% simplificado ou 20% completo para contar em todas as regras).
 
 **Peça o reconhecimento de tempo rural**
 
@@ -183,8 +178,6 @@ Erros no CNIS são mais comuns do que você imagina. Um vínculo de trabalho que
 Não existe compra de tempo de contribuição. Qualquer pessoa ou empresa que prometer aumentar seu tempo de contribuição mediante pagamento está oferecendo um esquema fraudulento. Você pode perder dinheiro e ainda ser processado por tentativa de fraude contra o INSS.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: consultoria previdenciária -->
 
 ## Perguntas frequentes sobre tempo de contribuição
 
