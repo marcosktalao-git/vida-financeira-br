@@ -1,21 +1,21 @@
-﻿---
-title: "Aposentadoria do MEI em 2026: Como Funciona e o que Você Precisa Saber"
+---
+title: "Aposentadoria do MEI em 2026: Regras e Como Funciona"
 description: "Entenda como funciona a aposentadoria do MEI em 2026, qual o valor do benefício, o que conta como tempo de contribuição e como garantir uma aposentadoria maior."
 pubDate: "2026-07-07"
-updatedDate: "2026-12-02"
+updatedDate: "2026-12-05"
 tags: ["MEI", "Aposentadoria", "INSS"]
 keywords: ["aposentadoria do mei", "mei conta para aposentadoria", "mei aposentadoria valor", "mei inss aposentadoria", "aposentadoria microempreendedor"]
 heroImage: "../../assets/aposentadoria-do-mei.jpg"
 affiliate_cta:
-  title: "Quer uma aposentadoria maior do que o salário mínimo sendo MEI?"
-  description: "Nossa consultoria previdenciária mostra como complementar a contribuição do MEI para garantir um benefício maior na aposentadoria."
-  buttonText: "Quero aumentar minha aposentadoria"
+  title: "Quer construir sua reserva financeira complementar além do INSS?"
+  description: "O Manual do Dinheiro ajuda você a organizar o orçamento do MEI e montar uma reserva paralela para não depender só do benefício."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
 Ter um MEI é a forma mais barata de contribuir para o INSS. Com R$ 81,05 de contribuição previdenciária dentro do DAS, você mantém seus direitos previdenciários ativos. Mas essa contribuição reduzida tem um preço: a aposentadoria do MEI tem limitações importantes.
 
-O valor que você receberá na aposentadoria será de um salário mínimo — a menos que você complemente a contribuição. Além disso, o tempo como MEI só conta para aposentadoria por tempo de contribuição se a contribuição for complementada. Muitos MEIs só descobrem isso quando vão pedir o benefício.
+O valor que você receberá na aposentadoria será de um salário mínimo — a menos que você tenha contribuições maiores por fora do MEI. A aposentadoria pura por tempo de contribuição foi extinta pela EC 103/2019; restaram regras de transição. Muitos MEIs só descobrem essas diferenças quando vão pedir o benefício.
 
 Neste guia, vou explicar exatamente como funciona a aposentadoria do MEI em 2026, qual o valor que você pode esperar receber e o que fazer para garantir uma aposentadoria maior no futuro.
 
@@ -104,7 +104,7 @@ O MEI não tem direito à aposentadoria especial (atividades insalubres ou perig
 
 **Aposentadoria por tempo de contribuição**
 
-O MEI não tem direito a este tipo de aposentadoria com a contribuição de 5% sobre o mínimo. Esse plano dá direito a aposentadoria por idade, auxílio-doença, salário-maternidade, pensão e auxílio-reclusão, mas não conta para tempo de contribuição. Explico em detalhes na seção específica abaixo.
+A aposentadoria pura por tempo de contribuição foi extinta pela EC 103/2019. Restaram apenas regras de transição para quem já estava no sistema. O MEI com a contribuição de 5% sobre o mínimo não se aposenta por tempo de contribuição; o tempo conta para carência e para a aposentadoria por idade. Explico em detalhes na seção específica abaixo.
 
 **Tabela resumo**
 
@@ -120,105 +120,64 @@ O MEI não tem direito a este tipo de aposentadoria com a contribuição de 5% s
 
 ## Como aumentar o valor da aposentadoria sendo MEI
 
-Se você quer receber mais que um salário mínimo na aposentadoria, precisa complementar a contribuição. A boa notícia é que o processo é simples.
+A contribuição do MEI é de 5% sobre o salário mínimo e, por isso, o benefício padrão fica em um salário mínimo. Existem dois caminhos diferentes, que costumam ser confundidos: a GPS 1910 e a contribuição como autônomo no código 1007.
 
-**Complemento via GPS 1910**
+**GPS 1910: complemento de 15% sobre o salário mínimo**
 
-O código 1910 é a Guia da Previdência Social para complementação do MEI. Funciona assim:
+A GPS com código 1910 recolhe 15% sobre o salário mínimo (R$ 243,15 em 2026). Somada aos 5% do DAS (R$ 81,05), ela totaliza 20% sobre um piso, ou seja, R$ 324,20 por mês.
 
-- Você paga o DAS normalmente todo mês (5% sobre o mínimo)
-- Emite uma GPS complementar com código 1910
-- O valor é de 15% sobre a diferença entre o valor desejado e o salário mínimo
+O código 1910 serve para completar a contribuição de um piso e atender a regras de transição (como a extinta aposentadoria por tempo de contribuição) e a emissão de Certidão de Tempo de Contribuição (CTC). Ele **não** eleva o valor do benefício acima do salário mínimo.
 
-**Exemplo prático**
+**Contribuir acima do piso: código 1007**
 
-Você quer contribuir sobre R$ 3.000 por mês:
-- DAS normal: R$ 81,05 (5% de R$ 1.621)
-- Complemento: 15% de R$ 1.379 (diferença entre R$ 3.000 e R$ 1.621)
-- Complemento: R$ 206,85 via GPS 1910
-- Total mensal: R$ 287,90
-
-**Quando fazer o complemento**
-
-Mensalmente: emite a GPS 1910 todo mês junto com o DAS. É o ideal para manter a média alta.
-
-Ocasionalmente: se você teve meses de faturamento alto, pode complementar apenas aqueles meses específicos.
-
-No fim do ano: alguns MEIs fazem o complemento de uma vez, mas o ideal é mensal para espalhar o custo.
+Para contribuir sobre valores acima do salário mínimo — até o teto do INSS de R$ 8.475,55 em 2026 — é necessário ter atividade concomitante fora do MEI, com contribuição no código 1007 (20% sobre o valor da contribuição que você declarar). Isso exige planejamento previdenciário, porque o MEI e a atividade concomitante têm regras próprias de cálculo e de cumulação.
 
 **Vale a pena complementar?**
 
-Depende do seu plano para a aposentadoria. Se você quer receber apenas um salário mínimo, não precisa complementar. Se quer um benefício maior, o complemento é o caminho.
+Depende do objetivo. Se a meta é apenas a aposentadoria por idade no valor de um salário mínimo, o DAS já cumpre o papel. Se você quer usar regras de transição ou emitir CTC, a GPS 1910 organiza esse tempo. Se quer um benefício acima do mínimo, o caminho é a atividade concomitante no 1007, com orientação profissional.
 
-**Cálculo de quanto complementar**
-
-Use a seguinte lógica:
-
-- Defina quanto quer receber de aposentadoria (ex: R$ 3.000)
-- Calcule 15% sobre o valor que excede o salário mínimo
-- Esse é o valor extra que você precisa pagar por mês
-
-**Cuidado: não ultrapasse o teto do INSS**
+**Cuidado com o teto do INSS**
 
 O teto do INSS em 2026 é R$ 8.475,55. Contribuir sobre valores acima do teto não aumenta o benefício.
 
-**Tabela de complemento**
-
-| Valor desejado | INSS do DAS | Complemento 1910 | Total mensal |
-|---------------|-------------|-----------------|-------------|
-| 1 salário mínimo | R$ 81,05 | R$ 0 | R$ 81,05 |
-| R$ 2.000 | R$ 81,05 | R$ 56,85 | R$ 137,90 |
-| R$ 3.000 | R$ 81,05 | R$ 206,85 | R$ 287,90 |
-| R$ 5.000 | R$ 81,05 | R$ 506,85 | R$ 587,90 |
-
 ## MEI conta para aposentadoria por tempo de contribuição?
 
-Esta é uma das perguntas que mais geram confusão. A resposta é: **depende**.
+A aposentadoria pura por tempo de contribuição foi extinta pela EC 103/2019. Quem já estava no sistema antes da reforma pode ter acesso a regras de transição, com requisitos de idade e tempo que variam conforme o caso.
 
 **O tempo de MEI conta como tempo de contribuição**
 
 Sim, o período em que você foi MEI conta como tempo de contribuição para o INSS. As competências pagas em dia são registradas no seu CNIS.
 
-**Mas o MEI não pode usar esse tempo para se aposentar por tempo de contribuição**
+**O que o MEI não consegue com a contribuição de 5%**
 
-Aqui está a confusão. O tempo de MEI **conta como tempo de contribuição**, mas o MEI **não pode se aposentar por tempo de contribuição** usando apenas a contribuição de 5%.
-
-Se você foi MEI por 20 anos e depois trabalhou como CLT por 15 anos, você pode:
-- Somar os 20 anos de MEI + 15 anos de CLT = 35 anos de contribuição
-- Usar esse tempo para se aposentar por tempo de contribuição (nas regras aplicáveis)
+O tempo de MEI **conta como tempo de contribuição**, mas a contribuição de 5% sobre o mínimo **não** permite usar esse período para as regras de transição que exigem contribuição maior. Para isso, entra a GPS 1910, que completa 20% sobre um piso e pode ser usada para regras de transição e CTC.
 
 **Exemplo**
 
-Carlos foi MEI de 2010 a 2025 (15 anos). Em 2025, arrumou um emprego CLT e trabalhou mais 10 anos. Total: 25 anos de contribuição.
-
-Carlos não pode se aposentar por tempo de contribuição, pois precisa de 35 anos (homem) e tem só 25.
-
-Mas seu tempo de MEI conta normalmente para a carência da aposentadoria por idade.
+Carlos foi MEI de 2010 a 2025 (15 anos) e depois trabalhou como CLT por 10 anos. Total: 25 anos de contribuição. Ele pode usar esse tempo para a aposentadoria por idade; para uma regra de transição por tempo de contribuição, precisaria cumprir os requisitos específicos da EC 103/2019.
 
 **Outro exemplo**
 
-Ana foi CLT de 2000 a 2015 (15 anos). Depois abriu MEI e continuou contribuindo até 2026 (mais 11 anos). Total: 26 anos de contribuição.
-
-Ana pode se aposentar por idade (62 anos) usando todo o período, mas não por tempo de contribuição (precisa de 30 anos como mulher).
+Ana foi CLT de 2000 a 2015 (15 anos) e depois abriu MEI, contribuindo até 2026 (mais 11 anos). Total: 26 anos de contribuição. Ela pode se aposentar por idade (62 anos) usando todo o período. Para uma regra de transição por tempo de contribuição, precisaria atender aos requisitos da reforma.
 
 **Resumindo**
 
 - O tempo de MEI **conta** como tempo de contribuição no seu histórico
-- O tempo de MEI **não serve** para aposentadoria por tempo de contribuição usando apenas 5%
-- O tempo de MEI **soma** com outros períodos para completar o tempo necessário
+- A aposentadoria pura por tempo de contribuição **foi extinta** pela EC 103/2019
+- Restam **regras de transição** para quem já estava no sistema
 - O tempo de MEI **conta** para carência e para aposentadoria por idade
 
 ## O que fazer se você foi MEI por anos e quer uma aposentadoria maior
 
 Se você já foi MEI por muito tempo e agora quer melhorar o valor da aposentadoria, ainda dá tempo de agir.
 
-**1. Complemente as contribuições antigas**
+**1. Complemente as contribuições antigas para transição ou CTC**
 
-Você pode complementar contribuições de meses anteriores como MEI usando o código 1910. O sistema calcula os valores com correção. Consulte um contador ou especialista para fazer isso corretamente.
+Você pode usar a GPS 1910 para completar meses anteriores como MEI, com correção, quando o objetivo é atender a regras de transição ou emitir CTC. A GPS 1910 não eleva o valor do benefício acima do mínimo. Consulte um contador ou especialista para fazer isso corretamente.
 
-**2. Mude para autônomo 20%**
+**2. Contribua acima do piso com atividade concomitante**
 
-Se você pode pagar mais, cancele o MEI e passe a contribuir como autônomo com código 1007 (20% sobre o valor desejado). Isso aumenta a média dos salários de contribuição e o valor do benefício futuro.
+Para contribuir sobre valores acima do salário mínimo, é necessário ter atividade concomitante fora do MEI no código 1007 (20% sobre o valor da contribuição que você declarar), com planejamento previdenciário. Alternativamente, quem deixa de ser MEI pode contribuir como autônomo no 1007, avaliando a perda dos benefícios do MEI.
 
 **3. Some com períodos de CLT**
 
@@ -236,9 +195,12 @@ Cada caso é único. O ideal é consultar um especialista em direito previdenci�
 
 Se o INSS não for suficiente, a previdência privada (PGBL ou VGBL) pode complementar sua renda na aposentadoria. É uma opção para quem quer um benefício acima do teto do INSS.
 
-<!-- ADSENSE FINAL -->
+**Onde consultar**
 
-<!-- AFILIADO: consultoria previdenciária -->
+- [Meu INSS](https://meu.inss.gov.br/)
+- [Pagamento de contribuição mensal do MEI](https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/pagamento-de-contribuicao-mensal)
+
+<!-- ADSENSE FINAL -->
 
 ## Perguntas frequentes sobre aposentadoria do MEI
 
@@ -248,11 +210,11 @@ Homem MEI se aposenta aos 65 anos. Mulher MEI se aposenta aos 62 anos. A mulher 
 
 ### Qual o valor da aposentadoria do MEI?
 
-Em 2026, o valor é de R$ 1.621,00 (um salário mínimo). Se você complementou a contribuição com o código 1910, o valor pode ser maior.
+Em 2026, o valor é de R$ 1.621,00 (um salário mínimo). A GPS 1910 não eleva o valor acima do mínimo; para isso, é preciso atividade concomitante fora do MEI no código 1007, com planejamento previdenciário.
 
 ### MEI pode se aposentar por tempo de contribuição?
 
-Não. O MEI não pode se aposentar por tempo de contribuição usando a contribuição de 5% do DAS. A aposentadoria do MEI é apenas por idade.
+A aposentadoria pura por tempo de contribuição foi extinta pela EC 103/2019. Restaram regras de transição para quem já estava no sistema. O MEI com a contribuição de 5% do DAS não se aposenta por tempo de contribuição; o tempo conta para carência e para a aposentadoria por idade.
 
 ### O tempo de MEI conta para aposentadoria?
 
@@ -260,11 +222,11 @@ Sim, o tempo de MEI conta como tempo de contribuição. Ele soma com períodos d
 
 ### Como aumentar a aposentadoria sendo MEI?
 
-Emitindo uma GPS complementar com código 1910. Você paga 15% sobre o valor que exceder o salário mínimo. O total da sua contribuição mensal passa a ser de 20% sobre o valor escolhido.
+A GPS 1910 complementa 15% sobre o salário mínimo (R$ 243,15 em 2026), totalizando 20% sobre um piso (R$ 324,20), e serve para regras de transição e CTC — não eleva o benefício acima do mínimo. Para contribuir acima do piso, é preciso atividade concomitante fora do MEI no código 1007 (20%), com planejamento previdenciário.
 
 ## Conclusão
 
-A aposentadoria do MEI é simples: contribuição baixa, benefício de um salário mínimo. Se isso é suficiente para você, o MEI é um excelente caminho. Se você quer mais, o complemento via código 1910 resolve.
+A aposentadoria do MEI é simples: contribuição baixa, benefício de um salário mínimo. Se isso é suficiente para você, o MEI é um caminho acessível. Se você quer mais, o complemento via GPS 1910 organiza regras de transição e CTC, mas o aumento acima do mínimo exige atividade concomitante no código 1007, com planejamento previdenciário.
 
 O mais importante é manter o DAS em dia e planejar com antecedência. Quanto antes você começar a se preparar, melhor será sua aposentadoria.
 
