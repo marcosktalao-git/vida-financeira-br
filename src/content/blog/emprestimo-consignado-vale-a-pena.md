@@ -1,15 +1,15 @@
-﻿---
+---
 title: "Empréstimo Consignado Vale a Pena em 2026? Guia Completo"
 description: "Entenda como funciona o empréstimo consignado em 2026, quem pode contratar, as taxas praticadas e quando realmente vale a pena usar esse crédito."
 pubDate: "2026-06-23"
-updatedDate: "2026-09-06"
-tags: ["Empréstimos", "Consignado", "INSS"]
+updatedDate: "2026-12-05"
+tags: ["Empréstimos", "INSS"]
 keywords: ["emprestimo consignado", "consignado vale a pena", "consignado inss", "consignado 2026", "taxa consignado"]
 heroImage: "../../assets/emprestimo-consignado-vale-a-pena.jpg"
 affiliate_cta:
-  title: "Quer simular seu consignado sem compromisso?"
-  description: "Faça uma simulação gratuita e descubra as melhores taxas disponíveis para o seu perfil, seja você aposentado, pensionista ou servidor público."
-  buttonText: "Simular consignado gratuito"
+  title: "Quer organizar suas dívidas antes de comprometer a renda?"
+  description: "No Manual do Dinheiro você aprende a comparar parcelas, evitar armadilhas de crédito caro e retomar o controle do orçamento."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
@@ -27,13 +27,13 @@ Como o risco de inadimplência para o banco é baixo, a taxa fica bem abaixo do 
 
 ### Margem consignável
 
-Há limite legal para quanto da renda pode ser comprometida. No consignado do INSS, a regra prática vigente trabalha com margem na casa dos **35%** do benefício, sendo tipicamente **até 30% para empréstimos** e **até 5% para cartão consignado / cartão benefício** (percentuais definidos na regulamentação do INSS e resoluções do CNPS — confirme no [Meu INSS](https://www.gov.br/inss/pt-br) e no extrato de empréstimos antes de assinar, pois a norma pode ser atualizada).
+Há limite legal para quanto da renda pode ser comprometida. Para **aposentados e pensionistas do INSS**, a margem total vigente é de **45%** do benefício: **35%** para empréstimo consignado, **5%** para cartão de crédito consignado (RMC) e **5%** para cartão consignado de benefício (RCC) — arranjo que voltou a valer após a MP nº 1.355/2026 perder validade em agosto de 2026. Para o **BPC/LOAS**, a margem segue em **35%** (**30%** para empréstimo + **5%** para cartão). A confirmação da contratação exige **biometria facial no [Meu INSS](https://meu.inss.gov.br/)**. Confirme sempre no extrato de empréstimos antes de assinar, pois a norma pode ser atualizada.
 
 Estourar a margem não é “esperteza”: é ficar sem folga para remédio, conserto ou outro crédito emergencial.
 
 ### Prazos
 
-Prazos longos (muitas vezes até **84 ou 96 meses**, conforme produto, idade e regras do convênio) reduzem a parcela e **aumentam o juro total pago**. Parcela confortável ≠ crédito barato.
+Prazos longos (no INSS, o teto de parcelamento foi ampliado de 96 para **108 meses** em 2026, variando conforme convênio e idade; servidores federais têm regras próprias) reduzem a parcela e **aumentam o juro total pago**. Parcela confortável ≠ crédito barato.
 
 ## Quem pode (e quem não pode) contratar em 2026
 
@@ -49,11 +49,11 @@ Prazos longos (muitas vezes até **84 ou 96 meses**, conforme produto, idade e r
 
 ## Taxas em 2026: teto não é sugestão
 
-Para o consignado de beneficiários do INSS, o teto de juros do **empréstimo consignado** está em **1,85% ao mês**, conforme Resolução do CNPS aplicável (marcos recentes: Resolução CNPS/MPS nº 1.368/2025). Para **cartão de crédito consignado** e **cartão consignado de benefício**, o teto vigente nas mesmas regras gira em torno de **2,46% ao mês**.
+Para o consignado de beneficiários do INSS, o teto de juros do **empréstimo consignado** está em **1,85% ao mês** e o do **cartão de crédito consignado** e do **cartão consignado de benefício** em **2,46% ao mês**, conforme a Resolução CNPS nº 1.368/2025.
 
-O Supremo Tribunal Federal, em julgamento de 2026 (ADI sobre a competência do arranjo INSS/CNPS), manteve a lógica de que esses tetos podem ser fixados nesse âmbito — ou seja, a proteção de teto segue no radar do beneficiário. Ainda assim: **teto é o máximo permitido**, não a taxa boa. Bancos podem (e devem ser cobrados a) oferecer abaixo do teto.
+O Supremo Tribunal Federal, no julgamento da **ADI 7759** encerrado em **28 de agosto de 2026**, confirmou por unanimidade a competência do INSS/CNPS para fixar esses tetos, prevista no art. 6º da [Lei nº 10.820/2003](https://www.planalto.gov.br/ccivil_03/LEIS/2003/L10.820.htm). Ainda assim: **teto é o máximo permitido**, não a taxa boa. Bancos podem (e devem ser cobrados a) oferecer abaixo do teto.
 
-Compare com outras linhas (ordens de grandeza de mercado em 2026):
+Compare com outras linhas (ordens de grandeza de mercado em 2026; taxas médias oficiais em [Banco Central](https://www.bcb.gov.br/estatisticas/txjuros/)):
 
 | Modalidade | Taxa mensal típica / teto |
 |---|---|
@@ -62,13 +62,13 @@ Compare com outras linhas (ordens de grandeza de mercado em 2026):
 | Consignado servidor (faixa comum) | ~1,0% a 1,6% a.m. |
 | Crédito pessoal bancário | ~3% a 6%+ a.m. |
 | Rotativo do cartão | frequentemente **>10%** a.m. |
-| Cheque especial | faixas altas, muitas vezes **>7%** a.m. |
+| Cheque especial | teto legal de **até 8%** a.m. ([Resolução CMN nº 4.765/2019](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=4765&tipo=Resolu%C3%A7%C3%A3o)) |
 
 Sempre peça o **CET (Custo Efetivo Total)** — ele inclui tarifas e encargos além da taxa “de propaganda”.
 
 ### Conta que o comercial não faz
 
-Empréstimo de **R$ 10.000** a **1,85% a.m.** em **84 meses** gera parcela na casa de poucos reais acima de R$ 200 (simule no app do banco; a tabela Price muda com seguros). O **total pago** facilmente passa de **R$ 17 mil a R$ 19 mil** conforme CET e seguros embutidos. “Parcela baixa” em 7 anos ainda pode significar quase dobrar o principal.
+Empréstimo de **R$ 10.000** a **1,85% a.m.** em **84 meses** gera parcela em torno de **R$ 235,50** pela Tabela Price (sem IOF nem seguros), com **total pago de cerca de R$ 19.782** — valor que facilmente passa de **R$ 20 mil** quando entram IOF e eventuais seguros. “Parcela baixa” em 7 anos ainda pode significar quase dobrar o principal.
 
 Compare com usar o mesmo crédito a 4% a.m. no pessoal: a diferença de juro é enorme — o consignado vence no preço. A pergunta certa vira outra: **você precisa desse dinheiro o bastante para prender a renda até 2033?**
 
@@ -108,18 +108,16 @@ Se a alternativa é crédito pessoal sem desconto em folha, compare lado a lado 
 ## Como contratar com menos risco
 
 1. **Simule em pelo menos 3 instituições** autorizadas. Compare CET, prazo e valor total.
-2. **Confira autorização** no Banco Central e averbação/consulta no Meu INSS.
+2. **Confira autorização** na lista de instituições autorizadas do [Banco Central](https://www.bcb.gov.br/meubc/encontreinstituicao) e a averbação/consulta no Meu INSS.
 3. **Leia o contrato** offline: taxa, CET, IOF, seguro, multa, regras de quitação antecipada.
 4. **Nunca passe senha, SMS ou cartão** a “correspondente” no WhatsApp.
 5. **Pegue o menor valor e o menor prazo** que resolvam o problema.
 6. **Guarde PDF do contrato** e do cronograma.
 7. **Calcule a vida depois do desconto** — faça um mini [orçamento](/blog/como-fazer-orcamento-familiar/) com a renda líquida já reduzida pela parcela.
 
-Quitação antecipada: por regra de proteção ao consumidor/crédito, dá para pagar antes com redução proporcional de juros futuros. Peça o boleto de quitação atualizado; não aceite número “de cabeça” do atendente.
+Quitação antecipada: o [art. 52, § 2º do CDC](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm) garante o pagamento antecipado com redução proporcional dos juros futuros. Peça o boleto de quitação atualizado; não aceite número “de cabeça” do atendente.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: simulador consignado -->
 
 ## Perguntas frequentes
 
