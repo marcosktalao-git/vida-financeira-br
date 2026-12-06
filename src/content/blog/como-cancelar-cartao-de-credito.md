@@ -2,14 +2,14 @@
 title: "Como Cancelar Cartão de Crédito sem Prejudicar seu Score"
 description: "Veja o passo a passo para cancelar um cartão de crédito com segurança, sem prejudicar seu score de crédito e sem deixar pendências ou tarifas."
 pubDate: "2026-07-11"
-updatedDate: "2026-07-11"
-tags: ["Cartões", "Cancelamento", "Finanças Pessoais"]
+updatedDate: "2026-12-05"
+tags: ["Cartões", "Finanças Familiares"]
 keywords: ["como cancelar cartao de credito", "cancelar cartao prejudica score", "cancelar cartao sem anuidade", "encerrar cartao credito", "cancelar cartao de credito passo a passo"]
 heroImage: "../../assets/como-cancelar-cartao-de-credito.jpg"
 affiliate_cta:
-  title: "Quer comparar opções de cartão antes de decidir?"
-  description: "Entenda suas opções com mais clareza antes de escolher o cartão certo pro seu perfil."
-  buttonText: "Saiba mais"
+  title: "Quer organizar melhor seus cartões e contas?"
+  description: "O Manual do Dinheiro, da Dinheiro Falante, traz conceitos práticos de organização financeira e controle do orçamento sem complicação."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
@@ -95,7 +95,7 @@ Na fatura seguinte, confirme que não vieram novas cobranças. Se vierem, ligue 
 
 **Passo 6 — Acompanhe seu score**
 
-Consulte seu CPF no Serasa 30 e 60 dias após o cancelamento para ver se houve alteração no score. Uma queda pequena é normal e temporária.
+Consulte seu CPF gratuitamente no [Serasa](https://www.serasa.com.br/) 30 e 60 dias após o cancelamento e confirme o encerramento do vínculo no [Registrato do BC](https://www.bcb.gov.br/meubc/registrato). Uma queda pequena é normal e temporária.
 
 <!-- ADSENSE MEIO -->
 
@@ -123,8 +123,6 @@ Se você ainda não tem certeza do que fazer, vale a pena conferir como está se
 
 <!-- ADSENSE FINAL -->
 
-<!-- AFILIADO: cancelar cartao credito -->
-
 ## Perguntas frequentes sobre cancelar cartão de crédito
 
 ### Cancelar cartão de crédito diminui o score?
@@ -137,7 +135,7 @@ Use ou transfira os pontos e milhas antes de solicitar o cancelamento. Verifique
 
 ### O banco pode se recusar a cancelar meu cartão?
 
-Não. O cancelamento é um direito seu como consumidor. O banco pode tentar oferecer benefícios para evitar o cancelamento, mas não pode se recusar a fazer. Se o atendente dificultar, peça para falar com o supervisor e registre reclamação no Banco Central se necessário.
+Não. O cancelamento é um direito seu como consumidor. O banco pode tentar oferecer benefícios para reter você, mas não pode impedir o cancelamento (normas como a [Resolução BCB nº 96/2021](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=96&tipo=Resolu%C3%A7%C3%A3o+BCB) garantem o direito de encerrar sem novas anuidades após o pedido, mantendo apenas a cobrança de compras/parcelas já assumidas). Se houver dificuldade, registre reclamação no [Consumidor.gov.br](https://www.consumidor.gov.br) ou no Banco Central.
 
 ### Cancelar cartão sem anuidade vale a pena?
 

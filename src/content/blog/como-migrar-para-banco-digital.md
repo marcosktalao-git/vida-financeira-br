@@ -1,15 +1,15 @@
 ---
 title: "Como Migrar do Banco Tradicional para o Banco Digital"
-description: "Veja o passo a passo para migrar do banco tradicional para uma conta digital sem perder histórico, evitar tarifas e manter os débitos automáticos organizados."
+description: "Passo a passo para migrar do banco tradicional para uma conta digital sem perder histórico, evitar tarifas e organizar débitos automáticos."
 pubDate: "2026-07-16"
-updatedDate: "2026-07-16"
-tags: ["Bancos Digitais", "Migração Bancária", "Contas Digitais"]
+updatedDate: "2026-12-05"
+tags: ["Bancos Digitais", "Finanças Familiares"]
 keywords: ["como migrar para banco digital", "trocar banco tradicional por digital", "mudar de banco", "fechar conta banco tradicional", "portabilidade salarial"]
 heroImage: "../../assets/como-migrar-para-banco-digital.jpg"
 affiliate_cta:
-  title: "Quer comparar contas digitais antes de decidir?"
-  description: "Entenda suas opções com mais clareza antes de escolher onde abrir sua conta."
-  buttonText: "Saiba mais"
+  title: "Quer organizar suas contas e finanças pessoais?"
+  description: "O Manual do Dinheiro, da Dinheiro Falante, explica de forma simples e ilustrada como estruturar seu orçamento e cuidar melhor do dinheiro."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
@@ -37,7 +37,7 @@ Bancos tradicionais cobram entre R$ 20 e R$ 80 por mês em pacotes de serviços.
 
 **Rendimento automático**
 
-No banco tradicional, o dinheiro parado na conta corrente não rende nada. Nos bancos digitais, o saldo rende automaticamente 100% do CDI. Em 2026, com a Selic em torno de 13% ao ano, isso significa que seu dinheiro rende mais de 12% ao ano sem você fazer absolutamente nada.
+No banco tradicional, o dinheiro parado na conta corrente não rende nada. Nos bancos digitais, o saldo rende automaticamente 100% do CDI. Com a Selic em 13,75% ao ano (meta mantida pelo Copom em novembro de 2026), reservas em CDB/RDB de liquidez diária próximas a 100% do CDI acompanham esse patamar (sempre verificando se o rendimento vale desde o 1º dia em Caixinhas/CDB ou exige 30 dias em conta de pagamento, além de IOF/IR).
 
 **Praticidade do app**
 
@@ -76,13 +76,13 @@ Para cada um, acesse o site ou app da empresa e altere a forma de pagamento para
 
 **Passo 4 — Porte o salário para a nova conta**
 
-Se você recebe salário, benefício do INSS ou pensão, solicite a portabilidade para a nova conta digital. O processo é gratuito por lei e pode ser feito diretamente no banco digital — eles resolvem a papelada com o banco antigo.
+Se você recebe salário em conta-salário, pode pedir a portabilidade gratuitamente pelo banco de destino, com conclusão em poucos dias úteis, conforme o [FAQ de portabilidade do Banco Central](https://www.bcb.gov.br/meubc/faqs/p/como-fazer-portabilidade-de-salario). Já para benefícios do INSS, a troca do banco pagador deve ser solicitada diretamente pelo Meu INSS ou pela Central 135.
 
 A portabilidade de salário não transfere todo o seu relacionamento bancário — apenas o depósito mensal. Você pode manter a conta antiga para outros serviços mesmo depois de portar o salário.
 
 **Passo 5 — Porte a chave Pix para a nova conta**
 
-Você só pode ter uma chave Pix principal (CPF) registrada em um banco por vez. Quando você cadastra o CPF no banco digital, o sistema automaticamente remove a chave do banco antigo.
+Você só pode ter uma chave Pix principal (CPF) registrada em um banco por vez. Ao cadastrar uma chave já vinculada a outra instituição, o sistema abre uma **portabilidade de chave Pix**: você precisa confirmar a transferência no aplicativo do banco antigo em **até 7 dias corridos** (caso contrário, o pedido expira — veja regras no [portal do Pix do BC](https://www.bcb.gov.br/estabilidadefinanceira/pix)).
 
 Mas atenção: se você tem chaves Pix de e-mail ou telefone no banco antigo, elas não são transferidas automaticamente. Você precisa registrar novas chaves no banco digital e, depois, apagar as antigas — ou mantê-las ativas se quiser receber Pix por elas no banco antigo.
 
@@ -136,13 +136,11 @@ Extratos antigos, contratos de financiamento, comprovantes de pagamento — se v
 
 **Erro 6 — Manter chave Pix vinculada ao banco antigo sem querer**
 
-Se você cadastrou o CPF como chave Pix no banco antigo e depois cadastra no banco digital, a chave antiga é cancelada automaticamente (o Pix permite apenas uma conta por chave CPF). Mas chaves de telefone e e-mail podem ficar ativas nos dois bancos, causando confusão.
+Se você solicitar a portabilidade da chave CPF, lembre-se de aprovar a notificação no app antigo dentro de 7 dias corridos para concluir a transferência. Já chaves diferentes (e-mail, telefone) não mudam sozinhas: é preciso pedir portabilidade de cada uma ou removê-las da conta antiga.
 
 *Como evitar:* depois de migrar, confira suas chaves Pix no banco antigo e remova as que não pretende mais usar.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: migrar banco digital -->
 
 ## Perguntas frequentes sobre migração bancária
 
@@ -156,7 +154,7 @@ Sim, você perde o histórico de relacionamento com aquela instituição. Isso p
 
 ### Como portar o salário para o banco digital?
 
-Entre em contato com o banco digital e solicite a portabilidade de salário. Eles vão pedir os dados da sua conta antiga e resolver a papelada com o banco tradicional. O processo é gratuito e, por lei, o banco antigo não pode recusar ou dificultar a portabilidade.
+Solicite a portabilidade pelo aplicativo do banco digital informando os dados da conta-salário e do empregador. O procedimento é gratuito, o banco de origem tem poucos dias úteis para processar e, em regra, não pode recusar (conforme orienta o [Banco Central](https://www.bcb.gov.br/meubc/faqs/p/como-fazer-portabilidade-de-salario)).
 
 ### Como transferir débitos automáticos para a nova conta?
 

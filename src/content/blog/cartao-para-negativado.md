@@ -1,15 +1,15 @@
-﻿---
+---
 title: "Cartão de Crédito para Negativado: Como Conseguir em 2026"
 description: "Veja as opções reais de cartão de crédito para quem está negativado, os cuidados necessários e como reconstruir seu score usando o cartão certo."
 pubDate: "2026-07-08"
-updatedDate: "2026-07-08"
-tags: ["Cartões", "Negativado", "Finanças Pessoais"]
+updatedDate: "2026-12-05"
+tags: ["Cartões", "Empréstimos"]
 keywords: ["cartao para negativado", "cartao de credito nome sujo", "como conseguir cartao negativado", "cartao pre-pago negativado", "cartao garantia negativado"]
 heroImage: "../../assets/cartao-para-negativado.jpg"
 affiliate_cta:
-  title: "Quer comparar opções de cartão antes de decidir?"
-  description: "Entenda suas opções com mais clareza antes de escolher o cartão certo pro seu perfil."
-  buttonText: "Saiba mais"
+  title: "Quer organizar suas finanças para sair do aperto?"
+  description: "O Manual do Dinheiro, da Dinheiro Falante, traz um guia ilustrado sobre orçamento, prioridades e controle do dinheiro no dia a dia."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
@@ -72,7 +72,7 @@ Existem algumas linhas de cartão que costumam aprovar pessoas com restrição n
 Vinculado a benefícios do INSS ou folha de pagamento. As parcelas da fatura são descontadas diretamente do benefício ou salário. Como o risco de calote é baixíssimo, os bancos aprovam mesmo com nome sujo.
 
 - Ideal para: aposentados, pensionistas do INSS e servidores públicos.
-- Taxas: juros mais baixos que cartão tradicional, mas ainda altos comparados a outras modalidades de crédito consignado.
+- Taxas: juros menores que o rotativo comum, mas maiores que os do empréstimo consignado tradicional (no INSS, o cartão consignado usa margem própria separada, limitada por lei — acompanhe médias no [Banco Central](https://www.bcb.gov.br/estabilidadefinanceira/txjuros/)).
 
 **2. Cartão de loja (private label)**
 
@@ -95,7 +95,7 @@ Conseguir o cartão é só o primeiro passo. O objetivo principal é usar essa f
 
 **Passo 1 — Escolha um cartão que reporte ao birô de crédito**
 
-Cartões pré-pagos não aparecem no seu histórico de crédito. Para reconstruir o score, você precisa de um cartão que registre seus pagamentos no Serasa e no SPC. Cartões com garantia e cartões consignados fazem isso. Cartões de loja também.
+Cartões pré-pagos não aparecem no seu histórico de crédito. Para reconstruir o score, você precisa de um cartão cujas faturas pagas em dia alimentem seu **Cadastro Positivo** nos birôs (como Serasa, SPC e Boa Vista). Cartões com garantia e cartões consignados fazem isso. Cartões de loja também.
 
 **Passo 2 — Use pouco e pague tudo em dia**
 
@@ -107,15 +107,13 @@ Um atraso de 1 dia já é registrado. Se você atrasar, o efeito é contrário: 
 
 **Passo 4 — Acompanhe seu score mensalmente**
 
-Consulte seu CPF no Serasa (gratuito) a cada 30 dias. Você vai ver o score subindo aos poucos. Quando chegar na faixa dos 500–600 pontos, já pode tentar pedir um cartão melhor.
+Consulte gratuitamente seu CPF no [Serasa](https://www.serasa.com.br/) e acompanhe seus vínculos e operações de crédito no [Registrato do Banco Central](https://www.bcb.gov.br/meubc/registrato). Você vai ver o score subindo aos poucos. Quando chegar na faixa dos 500–600 pontos, já pode tentar pedir um cartão melhor.
 
 **Passo 5 — Negocie as dívidas antigas**
 
 De nada adianta ter um cartão novo se as dívidas antigas continuam abertas. O ideal é negociar e pagar ou renegociar os débitos. Se precisar de ajuda, veja nosso guia sobre [crédito para negativado](/blog/credito-para-negativado/) — ele explica as opções de crédito mesmo para quem está com o nome sujo.
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: cartao para negativado -->
 
 ## Perguntas frequentes sobre cartão para negativado
 

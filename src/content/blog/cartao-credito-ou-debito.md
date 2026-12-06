@@ -1,15 +1,15 @@
-﻿---
+---
 title: "Cartão de Crédito ou Débito: Qual Usar em Cada Situação"
 description: "Entenda as diferenças entre cartão de crédito e débito, quando usar cada um e como evitar armadilhas financeiras e juros com o cartão errado."
 pubDate: "2026-07-10"
-updatedDate: "2026-07-10"
-tags: ["Cartões", "Crédito vs Débito", "Finanças Pessoais"]
+updatedDate: "2026-12-05"
+tags: ["Cartões", "Finanças Familiares"]
 keywords: ["cartao de credito ou debito", "diferenca cartao credito debito", "quando usar cartao credito", "qual cartao usar", "credito vs debito"]
 heroImage: "../../assets/cartao-credito-ou-debito.jpg"
 affiliate_cta:
-  title: "Quer comparar opções de cartão antes de decidir?"
-  description: "Entenda suas opções com mais clareza antes de escolher o cartão certo pro seu perfil."
-  buttonText: "Saiba mais"
+  title: "Quer organizar melhor o cartão e o orçamento?"
+  description: "O Manual do Dinheiro, da Dinheiro Falante, explica orçamento, uso do crédito e organização financeira de um jeito simples e visual."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
@@ -58,7 +58,7 @@ O cartão de crédito funciona como um empréstimo de curto prazo. O banco paga 
 
 - **Pagamento futuro:** você compra hoje e paga no mês seguinte (ou em parcelas).
 - **Fatura mensal:** todos os gastos são consolidados em uma única conta.
-- **Juros altos no atraso:** se não pagar o valor integral, os juros do rotativo estão entre os mais altos do mercado.
+- **Juros altos no atraso:** se não pagar o valor integral, os juros do rotativo estão entre os mais altos do mercado (confira as taxas no [Banco Central](https://www.bcb.gov.br/estabilidadefinanceira/txjuros/), mesmo após o teto de 100% da [Lei nº 14.690/2023](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14690.htm)).
 - **Benefícios:** cashback, milhas, descontos em parceiros e proteção contra fraudes.
 
 **Vantagens:**
@@ -124,8 +124,6 @@ Imprevistos acontecem. Se o carro quebra ou o cachorro precisa de veterinário, 
 
 <!-- ADSENSE FINAL -->
 
-<!-- AFILIADO: cartao credito ou debito -->
-
 ## Perguntas frequentes sobre cartão de crédito ou débito
 
 ### Qual a principal diferença entre cartão de crédito e débito?
@@ -142,7 +140,7 @@ Sim. O uso responsável do cartão de crédito — com pagamento em dia e uso mo
 
 ### Cartão de débito tem proteção contra fraudes?
 
-Tem, mas é mais limitada. No crédito, você pode contestar uma cobrança antes de pagar a fatura (chargeback). No débito, o dinheiro já saiu da sua conta, e o processo de reembolso é mais lento e burocrático.
+Tem, mas é mais limitada. No crédito, você pode contestar uma cobrança antes de pagar a fatura (chargeback), com respaldo do [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm). No débito, o dinheiro já saiu da sua conta, e o processo de reembolso é mais lento e burocrático.
 
 ### Vale a pena parcelar compras no cartão de crédito?
 
