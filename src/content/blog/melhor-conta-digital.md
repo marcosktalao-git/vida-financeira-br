@@ -1,5 +1,5 @@
 ---
-title: "Melhor Conta Digital em 2026: Comparativo Completo e Imparcial"
+title: "Melhor Conta Digital em 2026: Comparativo Completo"
 description: "Qual a melhor conta digital em 2026? Compare Nu, Inter, C6, PicPay e Mercado Pago por rendimento, tarifas, cartão e segurança para escolher pelo seu perfil."
 pubDate: "2026-06-22"
 updatedDate: "2026-12-05"

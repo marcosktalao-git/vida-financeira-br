@@ -23,6 +23,7 @@ interface Props {
 
 const { title, description, headline, image, type, keywords, article, breadcrumbs, faqItems, noindex } =
 	Astro.props;
+const adsenseClient = import.meta.env.PUBLIC_ADSENSE_CLIENT || 'ca-pub-4958345829639335';
 ---
 
 <!doctype html>
@@ -31,6 +32,7 @@ const { title, description, headline, image, type, keywords, article, breadcrumb
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width,initial-scale=1" />
 		<meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow'} />
+		<meta name="google-adsense-account" content={adsenseClient} />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<link rel="sitemap" href="/sitemap-index.xml" />
@@ -56,7 +58,31 @@ const { title, description, headline, image, type, keywords, article, breadcrumb
 			breadcrumbs={breadcrumbs}
 			faqItems={faqItems}
 		/>
-	</head>
+	<script is:inline>
+(function () {
+var loaded = false;
+function loadAdSense(consent) {
+if (loaded || !consent || !consent.ads) return;
+var meta = document.querySelector('meta[name="google-adsense-account"]');
+var client = meta && meta.getAttribute('content');
+if (!client) return;
+loaded = true;
+var s = document.createElement('script');
+s.async = true;
+s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(client);
+s.crossOrigin = 'anonymous';
+document.head.appendChild(s);
+}
+try {
+var raw = localStorage.getItem('vf_cookie_consent');
+if (raw) loadAdSense(JSON.parse(raw));
+} catch (e) {}
+window.addEventListener('vf:consent', function (ev) {
+loadAdSense(ev && ev.detail);
+});
+})();
+</script>
+</head>
 	<body class="min-h-screen flex flex-col">
 		<Header />
 		<main class="flex-1 pt-16">

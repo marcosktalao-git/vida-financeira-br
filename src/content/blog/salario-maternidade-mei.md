@@ -1,6 +1,6 @@
 ---
 title: "Salário-Maternidade MEI em 2026: Como Funciona e Como Pedir"
-description: "Entenda como funciona o salário-maternidade para MEI em 2026, quem tem direito, qual o valor, a contribuição mínima e o passo a passo para solicitar o benefício."
+description: "Entenda o salário-maternidade para MEI em 2026: quem tem direito, valor, regras atuais e o passo a passo para pedir pelo Meu INSS."
 pubDate: "2026-07-08"
 updatedDate: "2026-12-05"
 tags: ["MEI", "INSS"]

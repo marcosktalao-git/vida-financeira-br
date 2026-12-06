@@ -1,5 +1,5 @@
 ---
-title: "Refinanciamento de Dívidas: Como Funciona e Quando Vale a Pena"
+title: "Refinanciamento de Dívidas: Quando Vale a Pena e Cuidados"
 description: "Entenda como funciona o refinanciamento de dívidas, quando essa estratégia compensa e os cuidados pra não trocar uma dívida cara por outra ainda mais cara."
 pubDate: "2026-06-30"
 updatedDate: "2026-12-05"

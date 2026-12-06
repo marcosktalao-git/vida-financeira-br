@@ -1,5 +1,5 @@
 ---
-title: "Como Simular um Empréstimo Antes de Contratar (Passo a Passo)"
+title: "Como Simular Empréstimo Antes de Contratar (Passo a Passo)"
 description: "Aprenda a simular um empréstimo corretamente antes de assinar: compare taxas, CET e parcelas em diferentes bancos para não cair em pegadinhas."
 pubDate: "2026-07-01"
 updatedDate: "2026-12-05"
