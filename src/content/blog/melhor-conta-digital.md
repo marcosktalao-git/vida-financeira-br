@@ -2,8 +2,8 @@
 title: "Melhor Conta Digital em 2026: Comparativo Completo e Imparcial"
 description: "Qual a melhor conta digital em 2026? Compare Nu, Inter, C6, PicPay e Mercado Pago por rendimento, tarifas, cartão e segurança para escolher pelo seu perfil."
 pubDate: "2026-06-22"
-updatedDate: "2026-09-06"
-tags: ["Bancos Digitais", "Finanças Pessoais"]
+updatedDate: "2026-12-05"
+tags: ["Bancos Digitais", "Finanças Familiares"]
 keywords: ["melhor conta digital", "conta digital 2026", "conta digital gratuita", "qual conta digital escolher", "banco digital comparativo"]
 heroImage: "../../assets/melhor-conta-digital.jpg"
 affiliate_cta:
@@ -135,17 +135,17 @@ A falha mais comum em 2026 não é “o banco digital quebrou”; é golpe de en
 
 ## Números que importam no bolso
 
-Com Selic ainda elevada em 2026, o rendimento do dinheiro parado deixa de ser detalhe. Ilustração (aproxime com a taxa do seu produto no momento):
+Com a Selic em 13,75% ao ano (meta mantida pelo Copom em novembro de 2026), o rendimento do dinheiro parado deixa de ser detalhe. Ilustração, antes do imposto de renda (aproxime com a taxa do seu produto no momento):
 
-| Saldo médio parado | ~12% a.a. (ordem de grandeza CDI 100%) | Em 12 meses (bruto, ilustrativo) |
+| Saldo médio parado | ~13,75% a.a. (referência: CDI próximo da Selic) | Em 12 meses (bruto, ilustrativo) |
 |---|---|---|
-| R$ 3.000 | 12% | ~R$ 360 |
-| R$ 10.000 | 12% | ~R$ 1.200 |
-| R$ 25.000 | 12% | ~R$ 3.000 |
+| R$ 3.000 | 13,75% | ~R$ 410 |
+| R$ 10.000 | 13,75% | ~R$ 1.375 |
+| R$ 25.000 | 13,75% | ~R$ 3.440 |
 
 Na conta corrente tradicional sem rendimento, esses valores tendem a zero. Por isso muita gente mantém a reserva de emergência na conta digital — desde que o valor esteja sob a cobertura correta (FGC ou segregação) e com liquidez diária.
 
-Economia de tarifa + rendimento juntos: pacote antigo de R$ 40/mês (R$ 480/ano) + R$ 10 mil rendendo ~R$ 1.200 = diferença de cerca de **R$ 1.680/ano** em relação a “salário parado e tarifa ativa”. Números arredondados; use o extrato real.
+Economia de tarifa + rendimento juntos: pacote antigo de R$ 40/mês (R$ 480/ano) + R$ 10 mil rendendo ~R$ 1.375 (antes do IR) = diferença de cerca de **R$ 1.855/ano** em relação a “salário parado e tarifa ativa”. Números arredondados; use o extrato real.
 
 ## Erros que fazem a “melhor conta” virar dor de cabeça
 
@@ -168,8 +168,6 @@ Conta digital não precisa ser exclusividade. Faz sentido manter o banco antigo 
 A combinação mais comum em 2026: salário no digital (rendimento + Pix) e linha de crédito longa no tradicional. Empréstimo pessoal avulso, quando necessário, merece comparação à parte — veja [empréstimo pessoal vale a pena](/blog/emprestimo-pessoal-vale-a-pena/).
 
 <!-- ADSENSE FINAL -->
-
-<!-- AFILIADO: conta digital gratuita -->
 
 ## Perguntas frequentes
 

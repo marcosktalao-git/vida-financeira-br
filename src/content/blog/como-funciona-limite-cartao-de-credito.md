@@ -132,8 +132,6 @@ E se o seu limite caiu e você quer entender como reverter isso pedindo um aumen
 
 <!-- ADSENSE FINAL -->
 
-<!-- AFILIADO: como funciona limite do cartao de credito -->
-
 ## Perguntas frequentes sobre como funciona o limite do cartão de crédito
 
 ### Com que frequência o banco revisa o limite do cartão?

@@ -1,15 +1,15 @@
-﻿---
+---
 title: "Como Simular um Empréstimo Antes de Contratar (Passo a Passo)"
 description: "Aprenda a simular um empréstimo corretamente antes de assinar: compare taxas, CET e parcelas em diferentes bancos para não cair em pegadinhas."
 pubDate: "2026-07-01"
-updatedDate: "2026-07-01"
-tags: ["Empréstimos", "Simulação de Crédito"]
+updatedDate: "2026-12-05"
+tags: ["Empréstimos", "Finanças Familiares"]
 keywords: ["como simular emprestimo", "simulador de emprestimo", "CET emprestimo", "comparar emprestimo bancos", "simular emprestimo passo a passo"]
 heroImage: "../../assets/como-simular-emprestimo-antes-de-contratar.jpg"
 affiliate_cta:
-  title: "Quer comparar opções antes de decidir?"
-  description: "Entenda suas opções de crédito com mais clareza antes de assinar qualquer contrato."
-  buttonText: "Saiba mais"
+  title: "Quer organizar o orçamento antes de contratar crédito?"
+  description: "O Manual do Dinheiro, da Dinheiro Falante, é um guia ilustrado para montar o orçamento e usar o crédito com mais consciência."
+  buttonText: "Conhecer o Manual do Dinheiro"
   url: "https://cakto.app/AQVQPJY/?affiliate=qbWLFHdj"
 ---
 
@@ -72,10 +72,12 @@ O CET (Custo Efetivo Total) é o indicador mais importante de qualquer operaçã
 
 Olhando só a taxa, o Banco C parece o mais barato (2,9%). Mas com as tarifas embutidas, o CET vai para 4,5% e o total a pagar é R$ 264 maior que o Banco A. Quem compara só a taxa de juros cai nessa armadilha.
 
+*Valores ilustrativos, apenas para mostrar como as tarifas elevam o custo total.*
+
 **Como encontrar o CET:**
-- O banco é obrigado por lei (Resolução CMN 4.690) a fornecer o CET antes da contratação.
+- O banco é obrigado a informar o CET antes da contratação (regra do Conselho Monetário Nacional, na Resolução CMN nº 4.881/2020).
 - Ele aparece no resumo da simulação, geralmente em letras menores que a parcela.
-- Se não aparecer, peça por escrito. Se o banco não fornecer, denuncie ao Banco Central.
+- Se não aparecer, peça por escrito. Se o banco não fornecer, registre reclamação no [Consumidor.gov.br](https://www.consumidor.gov.br) ou no Banco Central.
 
 ## Passo a passo para simular em mais de um banco
 
@@ -91,7 +93,7 @@ Simule em uma mistura de:
 - Bancos onde você já é correntista (costumam oferecer taxas melhores para clientes)
 - Bancos digitais (Nubank, Inter, C6 Bank) — processos 100% online
 - Fintechs de crédito (Creditas, Simplic, Geru)
-- Plataformas de comparação (Simule, Warren)
+- Plataformas de comparação de crédito (confira se a empresa é autorizada e se mostra o CET completo)
 
 **Passo 3: Faça a simulação com seu CPF**
 
@@ -120,8 +122,8 @@ Duas ofertas com a mesma parcela podem ter CETs muito diferentes por causa do pr
 **Passo 7: Leia o contrato simulado antes de assinar**
 
 A simulação detalhada mostra todas as cláusulas. Verifique:
-- Multa por atraso (max 2%)
-- Juros de mora (max 1% ao mês)
+- Multa por atraso (máximo de 2%, conforme o [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm))
+- Juros de mora (em regra, de até 1% ao mês)
 - Seguro prestamista (deve ser opcional)
 - Possibilidade de portabilidade futura
 
@@ -131,7 +133,7 @@ Evite estes erros que custam caro:
 
 **1. Ignorar o IOF**
 
-O IOF é um imposto federal incidente sobre operações de crédito. Ele é cobrado na hora e aumenta o custo efetivo. Para pessoa física, a alíquota é de 0,38% sobre o valor total + 0,0082% ao dia. Em um empréstimo de R$ 10.000 em 12 meses, o IOF pode chegar a R$ 700. Se você não inclui o IOF na conta, está simulando errado.
+O IOF é um imposto federal incidente sobre operações de crédito. Ele é cobrado na hora e aumenta o custo efetivo. Para pessoa física, a alíquota é de 0,38% sobre o valor + 0,0082% ao dia, limitada a 365 dias, o que dá no máximo cerca de 3,38% do valor contratado. Em um empréstimo de R$ 10.000, o IOF fica em até cerca de R$ 338 e costuma ser menor quando há parcelas, porque a parte diária incide sobre o saldo devedor. Mesmo assim, ele entra no CET e precisa estar na sua conta.
 
 **2. Não verificar seguro prestamista embutido**
 
@@ -157,8 +159,6 @@ Mesmo que a primeira oferta pareça boa, simule em outros lugares. A diferença 
 
 Salve o PDF ou print da simulação com CET, parcelas e tarifas. Se o banco mudar as condições na hora de contratar, você tem como comprovar a oferta original.
 
-<!-- AFILIADO: simulacao de emprestimo -->
-
 <!-- ADSENSE FINAL -->
 
 ## Perguntas frequentes sobre simulação de empréstimo
@@ -169,7 +169,7 @@ Simular não afeta. A consulta feita por você mesmo (como "cliente") nos aplica
 
 ### Qual a melhor ferramenta para simular empréstimo?
 
-Não existe uma melhor — existe a combinação de várias. Use os simuladores dos próprios bancos (Nubank, Inter, C6), plataformas agregadoras (Simule, Creditas, Warren) e o simulador do Banco Central. Cada um mostra uma fatia do mercado. Quanto mais você simular, melhor sua base de comparação.
+Não existe uma melhor — existe a combinação de várias. Use os simuladores dos próprios bancos (Nubank, Inter, C6), plataformas de comparação autorizadas e a Calculadora do Cidadão do Banco Central para conferir o cálculo das parcelas. Cada um mostra uma fatia do mercado. Quanto mais você simular, melhor sua base de comparação.
 
 ### O simulador do banco mostra o valor real das parcelas?
 
@@ -177,15 +177,15 @@ Mostra, mas com ressalvas. O simulador considera seu perfil de crédito e renda 
 
 ### Como saber se a taxa do empréstimo está justa?
 
-Compare com as taxas médias divulgadas mensalmente pelo Banco Central para a mesma modalidade. Em junho de 2026, a média do crédito pessoal está entre 3% e 6% ao mês. Se a taxa oferecida estiver acima de 6%, questione. Se estiver acima de 10%, é abusiva. Veja nosso guia sobre [como evitar juros abusivos](/blog/como-evitar-juros-abusivos/) para mais detalhes.
+Compare com as taxas médias divulgadas mensalmente pelo Banco Central para a mesma modalidade. Taxas muito acima dessa média merecem questionamento e uma nova simulação em outras instituições. Acompanhe as [taxas médias do Banco Central](https://www.bcb.gov.br/estabilidadefinanceira/txjuros/) antes de decidir. Veja nosso guia sobre [como evitar juros abusivos](/blog/como-evitar-juros-abusivos/) para mais detalhes.
 
 ### Vale a pena simular empréstimo com garantia?
 
-Sim, sempre. O empréstimo com garantia (home equity ou veicular) tem taxas muito menores que o pessoal — entre 1% e 2% ao mês. Se você tem imóvel ou veículo quitado, inclua essa modalidade nas suas simulações. O processo é um pouco mais burocrático, mas a economia compensa.
+Sim, sempre. O empréstimo com garantia (home equity ou veicular) tem taxas em geral bem menores que as do pessoal sem garantia. Se você tem imóvel ou veículo quitado, inclua essa modalidade nas suas simulações. O processo é um pouco mais burocrático, mas a economia compensa.
 
 ### Posso confiar em simuladores de sites terceiros?
 
-Simuladores de sites terceiros (como Simule, Buscapé, ComparaOnline) são úteis para ter uma primeira visão do mercado, mas nem sempre refletem as taxas exatas para seu perfil. Use-os como filtro inicial e depois confirme a simulação diretamente no site do banco ou fintech.
+Simuladores de sites terceiros são úteis para ter uma primeira visão do mercado, mas nem sempre refletem as taxas exatas para seu perfil. Use-os como filtro inicial e depois confirme a simulação diretamente no site do banco ou fintech.
 
 ## Conclusão
 
